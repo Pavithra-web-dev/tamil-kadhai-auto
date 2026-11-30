@@ -93,10 +93,16 @@ def youtube():
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
-    info = os.environ.get("YT_TOKEN_JSON")
+    info = (os.environ.get("YT_TOKEN_JSON") or "").strip().lstrip("﻿")
     if not info:
         raise SystemExit("YT_TOKEN_JSON secret is missing")
-    creds = Credentials.from_authorized_user_info(json.loads(info), SCOPES)
+    try:
+        data = json.loads(info)
+    except ValueError:  # say what's wrong without printing the secret
+        raise SystemExit(f"YT_TOKEN_JSON is not the token.json file's text: {len(info)} characters, "
+                         f"starts with '{{': {info.startswith('{')}, "
+                         f"has refresh_token: {'refresh_token' in info}")
+    creds = Credentials.from_authorized_user_info(data, SCOPES)
     if not creds.valid:
         creds.refresh(Request())
     return build("youtube", "v3", credentials=creds, cache_discovery=False)

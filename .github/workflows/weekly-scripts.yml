@@ -34,6 +34,14 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
+          set -o pipefail
+          # tidy the token (stray spaces/newlines/BOM) and check its shape without printing it
+          CLAUDE_CODE_OAUTH_TOKEN="$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | sed 's/^\xEF\xBB\xBF//' | tr -d ' \r\n\t')"
+          export CLAUDE_CODE_OAUTH_TOKEN
+          case "$CLAUDE_CODE_OAUTH_TOKEN" in
+            sk-ant-oat*) echo "token shape OK (${#CLAUDE_CODE_OAUTH_TOKEN} chars)";;
+            *) echo "token WRONG: ${#CLAUDE_CODE_OAUTH_TOKEN} chars, does not start with sk-ant-oat"; exit 1;;
+          esac
           git config user.name "tamil-kadhai-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           export TZ=Asia/Kolkata

@@ -1,0 +1,977 @@
+{
+ "format": "long",
+ "series": "சிவன் கதைகள் • நடராஜர்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "இந்த மார்கழியில ஆருத்ரா தரிசனம் பாக்குறதுக்கு முன்னாடி, தில்லையில சிவன் ஏன் ஆடினாருன்னு நீங்க தெரிஞ்சுக்கணும்.",
+   "mood": "suspense",
+   "screen": "Wide night shot of a dark forest clearing, a huge sacrificial fire roaring, silhouette of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) rising inside the flames, low angle",
+   "chapter": "மார்கழி இரவின் ரகசியம்"
+  },
+  {
+   "text": "ஏன்னா, அவரைக் கொல்ல முனிவர்கள் ஏவின புலியோட தோல் தான், இன்னிக்கும் அவர் இடுப்புல இருக்கு!",
+   "mood": "reveal",
+   "screen": "Close-up of a snarling striped tiger leaping out of sacrificial flames toward Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads), sparks flying, red fire-lit night"
+  },
+  {
+   "text": "இந்த வீடியோவில, சிதம்பரம் நடராஜர் எவ்வாறு தோன்றினாருங்கிற முழு கதையையும் பாக்கப் போறோம்.",
+   "mood": "calm",
+   "screen": "Wide dawn shot of the Chidambaram temple towers rising above coconut palms, golden roof glinting, mist over the tank"
+  },
+  {
+   "text": "கர்வம் பிடிச்ச தாருகாவனத்து முனிவர்கள், பிக்ஷாடனரா வந்த சிவன், மோகினியா வந்த விஷ்ணு...",
+   "mood": "calm",
+   "screen": "Medium shot of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) walking through a forest path beside Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile), soft morning light filtering through trees"
+  },
+  {
+   "text": "பாதி பாம்பு உருவத்துல ஒரு முனிவர், புலிக் காலோட இன்னொரு முனிவர், அவங்க ரெண்டு பேரோட காத்திருப்பு.",
+   "mood": "emotional",
+   "screen": "Medium shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) and Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) sitting side by side in meditation under tall Thillai mangrove trees, dusk light"
+  },
+  {
+   "text": "அப்புறம் பொன்னம்பலத்துல நடந்த ஆனந்த தாண்டவம், திரைக்குப் பின்னாடி ஒளிஞ்சிருக்கிற சிதம்பர ரகசியம்.",
+   "mood": "suspense",
+   "screen": "Close-up of a dark curtain inside a temple sanctum lit by a single camphor flame, a priest's hand about to draw it aside"
+  },
+  {
+   "text": "நடராஜர் கையில இருக்கிற டமருகம், நெருப்பு, தூக்கின கால், ஒவ்வொண்ணுக்கும் என்ன அர்த்தம்னும் பாக்கப் போறோம்.",
+   "mood": "calm",
+   "screen": "Medium shot of a bronze Nataraja idol on a temple pedestal, soft oil-lamp glow highlighting the drum, flame and raised foot"
+  },
+  {
+   "text": "கடைசி வரைக்கும் பாருங்க. அந்த திரைக்குப் பின்னாடி என்ன இருக்குன்னு தெரிஞ்சா, நீங்க அசந்து போயிடுவீங்க.",
+   "mood": "reveal",
+   "screen": "Extreme close-up of a brass oil lamp flame trembling in front of a black-and-red curtain, deep shadows"
+  },
+  {
+   "text": "ரொம்ப காலத்துக்கு முன்னாடி, தாருகாவனம்னு ஒரு அடர்ந்த காடு இருந்துச்சு.",
+   "mood": "calm",
+   "screen": "Wide aerial shot of a dense ancient forest with deodar trees, thin smoke of many sacrificial fires rising, early morning mist",
+   "chapter": "தாருகாவனத்து கர்வ முனிவர்கள்"
+  },
+  {
+   "text": "அங்க நிறைய முனிவர்கள் குடும்பத்தோட ஆசிரமம் கட்டி வாழ்ந்துட்டு இருந்தாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of thatched hermitage huts in a forest clearing, the sages' wives (women in simple ochre-and-white cotton sarees, hair in buns, brass water pots) drawing water from a stream, soft sunlight"
+  },
+  {
+   "text": "காலையில இருந்து ராத்திரி வரைக்கும் யாகம், ஹோமம், மந்திரம். அவங்களுக்கு வேற எதுவுமே தெரியாது.",
+   "mood": "calm",
+   "screen": "Wide shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) seated in rows around square fire altars, pouring ghee into flames, smoky golden light"
+  },
+  {
+   "text": "அவங்க தவத்துக்கு சக்தியும் இருந்துச்சு. ஆனா அந்த சக்தியோட கூடவே ஒரு கர்வமும் வளர்ந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of the face of the eldest of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces), eyes half closed with pride, fire reflected in his eyes"
+  },
+  {
+   "text": "அவங்க என்ன நினைச்சாங்க தெரியுமா? கர்மா மட்டும் போதும். சரியா யாகம் பண்ணா பலன் தானா வரும்.",
+   "mood": "suspense",
+   "screen": "Medium shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) arguing confidently around palm-leaf manuscripts, one raising a finger, oil-lamp glow"
+  },
+  {
+   "text": "அதுக்கு கடவுளே தேவையில்லைன்னு சொன்னாங்க. மந்திரம் தான் எல்லாம், அதுக்கு மேல ஒண்ணும் இல்லன்னு நம்பினாங்க.",
+   "mood": "suspense",
+   "screen": "Low angle shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) standing proudly before a huge fire altar, backs turned to a small neglected Shiva shrine, dusk"
+  },
+  {
+   "text": "இதை மீமாம்சை வழின்னு சொல்லுவாங்க. கர்மாவே எல்லாம், அதைக் குடுக்கிறவன்னு தனியா யாரும் தேவையில்லங்கிற எண்ணம்.",
+   "mood": "calm",
+   "screen": "Close-up of old palm-leaf manuscripts spread on a deer-skin mat, a sage's finger tracing the lines, oil-lamp glow"
+  },
+  {
+   "text": "அவங்க மனைவிங்களுக்கும் ஒரு பெருமை இருந்துச்சு. எங்க கற்புக்கும் விரதத்துக்கும் ஈடே இல்லன்னு நினைச்சாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of the sages' wives (women in simple ochre-and-white cotton sarees, hair in buns, brass water pots) performing a ritual at a sacred basil plant, chins raised with quiet pride, morning light"
+  },
+  {
+   "text": "நீங்க யோசிச்சு பாருங்க. வழிபாடு இருக்கு, ஆனா அன்பு இல்ல. சடங்கு இருக்கு, ஆனா பணிவு இல்ல.",
+   "mood": "emotional",
+   "screen": "Close-up of an unlit, dusty oil lamp before a small stone Shivalinga covered in dry leaves, grey light"
+  },
+  {
+   "text": "பக்தி இல்லாத சடங்கு, உயிர் இல்லாத உடம்பு மாதிரின்னு நம்ம பெரியவங்க சொல்லுவாங்க. இல்லையா?",
+   "mood": "calm",
+   "screen": "Medium shot of an empty fire altar with ritual vessels neatly arranged but no one present, cold grey morning"
+  },
+  {
+   "text": "கயிலாயத்துல இருந்து இதை எல்லாம் சிவன் அமைதியா பாத்துட்டு இருந்தாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of snowy Mount Kailash at twilight, Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) seated on a tiger skin on a rock, gazing down with a calm smile"
+  },
+  {
+   "text": "அவங்களுக்கு ஒரு பாடம் கத்துக் குடுக்கணும்னு முடிவு பண்ணாரு. ஆனா அது தண்டனை இல்ல, கருணை.",
+   "mood": "reveal",
+   "screen": "Close-up of the face of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads), third eye softly glowing, a gentle knowing smile, moonlight on snow"
+  },
+  {
+   "text": "அதுக்கு அவர் விஷ்ணுவையும் கூப்பிட்டாரு. ரெண்டு பேரும் சேர்ந்து ஒரு திட்டம் போட்டாங்க.",
+   "mood": "suspense",
+   "screen": "Medium shot of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) and Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment) standing together on a Himalayan peak, clouds swirling, golden twilight"
+  },
+  {
+   "text": "ஒரு நாள் காலையில, தாருகாவனத்துக்குள்ள ஒரு வித்தியாசமான பிச்சைக்காரர் நுழைஞ்சாரு.",
+   "mood": "suspense",
+   "screen": "Wide shot of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) walking alone into the misty forest at sunrise, his shadow long on the path",
+   "chapter": "பிக்ஷாடனரும் மோகினியும்"
+  },
+  {
+   "text": "உடம்பு முழுக்க திருநீறு, கையில கபாலம், கால்ல மரக் கட்டை. ஆனா முகத்துல ஒரு தெய்வீக அழகு.",
+   "mood": "calm",
+   "screen": "Medium full-body shot of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) pausing beside a stream, sunlight glowing on his ash-covered body"
+  },
+  {
+   "text": "அவர் கூடவே ஒரு மான் துள்ளிக் குதிச்சு வந்துச்சு. பின்னாடி பூதகணங்கள் பாட்டுப் பாடிட்டு வந்தாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) walking with a small spotted deer leaping beside him and tiny pot-bellied goblin attendants playing drums, dappled light"
+  },
+  {
+   "text": "அவர் தான் பிக்ஷாடனர். சிவனே பிச்சைக்காரர் வேஷத்துல வந்திருக்காருன்னு யாருக்குமே தெரியல.",
+   "mood": "reveal",
+   "screen": "Close-up of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) smiling, holding out the skull begging bowl, warm morning glow"
+  },
+  {
+   "text": "அவர் வாயில இருந்து ஒரு இனிமையான பாட்டு வந்துச்சு. அந்த குரல் காடு முழுக்க எதிரொலிச்சுது.",
+   "mood": "emotional",
+   "screen": "Wide shot of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) singing as he walks, birds and deer turning to listen, sunbeams through the canopy"
+  },
+  {
+   "text": "முனிவர்கள் யாகத்துக்குப் போயிருந்த நேரம். அவரு ஆசிரமம் ஆசிரமமா போய் பிச்சை கேட்டாரு.",
+   "mood": "calm",
+   "screen": "Medium shot of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) standing at the doorway of a thatched hut, bowl outstretched, the sages' wives (women in simple ochre-and-white cotton sarees, hair in buns, brass water pots) peeking out"
+  },
+  {
+   "text": "அவரைப் பாத்த முனிவர்களோட மனைவிங்க, அப்படியே சிலை மாதிரி நின்னுட்டாங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of the sages' wives (women in simple ochre-and-white cotton sarees, hair in buns, brass water pots) frozen in wonder, a brass pot slipping from one woman's hands, soft sunlight"
+  },
+  {
+   "text": "அவர் யாரையும் கூப்பிடல, யாரையும் தொடல. அந்த தெய்வீக அழகே அவங்க மனசைக் கலைச்சுது.",
+   "mood": "suspense",
+   "screen": "Medium shot of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) standing still and smiling, the sages' wives (women in simple ochre-and-white cotton sarees, hair in buns, brass water pots) drawn toward him as if pulled by light, soft haze"
+  },
+  {
+   "text": "கையில இருந்த சோறு கீழே விழுந்துச்சு. வீட்டு வேலை எல்லாம் மறந்து போச்சு.",
+   "mood": "action",
+   "screen": "Close-up of rice spilling from a brass vessel onto the mud floor of a hut, motion blur"
+  },
+  {
+   "text": "அவர் போற வழி எல்லாம் அவங்க பின்னாடியே போனாங்க. அவருடைய பாட்டுலயே மயங்கிட்டாங்க.",
+   "mood": "action",
+   "screen": "Wide shot of the sages' wives (women in simple ochre-and-white cotton sarees, hair in buns, brass water pots) following Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) through the forest in a long line, golden sunbeams through trees"
+  },
+  {
+   "text": "அதே நேரம், காட்டோட இன்னொரு பக்கம், இன்னொரு அதிசயம் நடந்துட்டு இருந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Wide shot of the far side of the forest where smoke rises from fire altars, a glowing feminine figure approaching through the trees"
+  },
+  {
+   "text": "விஷ்ணு மோகினியா மாறி, முனிவர்கள் யாகம் பண்ணுற இடத்துக்கு வந்தாரு.",
+   "mood": "reveal",
+   "screen": "Medium shot of Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile) stepping into the clearing of fire altars, jasmine petals falling, warm golden light"
+  },
+  {
+   "text": "அவ கால் சலங்கை ஒலி கேட்டதும், மந்திரம் சொல்லிட்டு இருந்த நாக்குகள் எல்லாம் அப்படியே நின்னுச்சு.",
+   "mood": "suspense",
+   "screen": "Extreme close-up of the jingling silver anklets on the feet of Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile) stepping on fallen leaves, warm light"
+  },
+  {
+   "text": "அவ்வளவு நாள் புலனை அடக்கினோம்னு பெருமைப்பட்ட முனிவர்கள், அவளைப் பாத்த உடனே மந்திரத்தையே மறந்துட்டாங்க.",
+   "mood": "action",
+   "screen": "Medium shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) dropping their ghee ladles, mouths open, staring sideways, fire flaring untended"
+  },
+  {
+   "text": "யாக நெருப்பு அணைஞ்சு போச்சு. தவம் எல்லாம் காத்துல பறந்துச்சு. அவளைத் தேடி ஓடினாங்க.",
+   "mood": "action",
+   "screen": "Wide shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) running after Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile) through the forest, abandoned smoking altars behind them, dusk"
+  },
+  {
+   "text": "இங்க தான் பாருங்க ஒரு பெரிய உண்மை இருக்கு. சடங்கு மட்டும் மனசை அடக்காது.",
+   "mood": "emotional",
+   "screen": "Close-up of a smoking, extinguished fire altar with scattered sacred grass, quiet grey light"
+  },
+  {
+   "text": "சாயங்காலம் முனிவர்கள் ஆசிரமத்துக்குத் திரும்பி வந்தாங்க. அங்க அவங்க பாத்தது அவங்களை கொதிக்க வச்சுது.",
+   "mood": "suspense",
+   "screen": "Wide shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) returning to their huts at sunset, faces darkening as they see the sages' wives (women in simple ochre-and-white cotton sarees, hair in buns, brass water pots) gathered around Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile)"
+  },
+  {
+   "text": "தங்க மனைவிங்க ஒரு பிச்சைக்காரர் பின்னாடி மயங்கிப் போயிருக்காங்க! முனிவர்களுக்கு கோபம் தலைக்கு ஏறுச்சு.",
+   "mood": "action",
+   "screen": "Close-up of the eldest of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) shaking with rage, veins on his temple, red sunset behind"
+  },
+  {
+   "text": "இவன் யாருன்னு யோசிக்கவே இல்ல. நம்ம சக்தியால இவனை அழிச்சிடுவோம்னு முடிவு பண்ணாங்க.",
+   "mood": "suspense",
+   "screen": "Medium shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) huddled together whispering, eyes narrowed, firelight flickering on their faces"
+  },
+  {
+   "text": "ஆனா அவங்க தொடுக்கப் போற ஒவ்வொரு ஆயுதமும், கடைசியில சிவனுக்கே அலங்காரமா மாறப் போகுது.",
+   "mood": "reveal",
+   "screen": "Close-up of the cobra coiled around the neck of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads), hood raised calmly, moonlit"
+  },
+  {
+   "text": "அன்னிக்கு ராத்திரி முனிவர்கள் ஒரு பயங்கரமான யாகத்தை ஆரம்பிச்சாங்க. அதுக்குப் பேரு அபிசார யாகம்.",
+   "mood": "suspense",
+   "screen": "Wide night shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) around a huge black-stone fire pit, flames leaping high, dark storm clouds",
+   "chapter": "யாக நெருப்புல வந்த ஆபத்துகள்"
+  },
+  {
+   "text": "அவங்க சொன்ன ஒவ்வொரு மந்திரமும், நெருப்புக்குள்ள இருந்து ஒரு உயிரா எழுந்து வந்துச்சு.",
+   "mood": "action",
+   "screen": "Close-up of shapes of beasts forming inside roaring flames as the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) chant, fire-lit night"
+  },
+  {
+   "text": "அது எதிரியை அழிக்கிறதுக்காக செய்யுற யாகம். மந்திரத்துல விஷம், நெருப்புல வெறி.",
+   "mood": "suspense",
+   "screen": "Close-up of a sage's hand throwing dark offerings into roaring flames, sparks spiralling upward"
+  },
+  {
+   "text": "முதல்ல நெருப்புல இருந்து ஒரு பெரிய புலி கர்ஜிச்சுட்டு வெளிய பாஞ்சுச்சு!",
+   "mood": "action",
+   "screen": "Low angle shot of a massive striped tiger bursting out of the sacrificial fire, mouth open in a roar, fire-lit night"
+  },
+  {
+   "text": "அது நேரா சிவன் மேல பாஞ்சுச்சு. ஆனா சிவன் ஒரு சின்ன சிரிப்போட அதைப் பிடிச்சாரு.",
+   "mood": "action",
+   "screen": "Medium shot of Bhikshatana (Shiva as a wandering mendicant: tall, ash-smeared blue-grey skin, matted hair with a crescent moon, third eye, nearly unclothed with only a serpent belt, skull begging bowl in hand, wooden sandals, enchanting smile) catching the leaping tiger mid-air with one hand, calm smile, embers swirling"
+  },
+  {
+   "text": "ஒரு நொடியில அதோட தோலை உரிச்சு, அதையே தன் இடுப்புல ஆடையா கட்டிக்கிட்டாரு.",
+   "mood": "reveal",
+   "screen": "Medium shot of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist) standing calmly, adjusting the tiger-skin at his waist, firelight glowing"
+  },
+  {
+   "text": "அதனால தான் சிவனை புலித்தோல் போர்த்தியவர்னு சொல்றோம். இது தான் அந்த தோலோட கதை.",
+   "mood": "calm",
+   "screen": "Close-up of the striped tiger-skin draped at the waist of a bronze Nataraja idol, soft lamp light"
+  },
+  {
+   "text": "முனிவர்கள் விடல. அடுத்து விஷப் பாம்புகளை ஏவினாங்க. சீறிக்கிட்டே அவரை நோக்கி ஊர்ந்து வந்துச்சு.",
+   "mood": "action",
+   "screen": "Wide shot of dozens of hissing cobras slithering out of the fire toward Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist), dark smoky night"
+  },
+  {
+   "text": "சிவன் அந்தப் பாம்புகளை எடுத்து கழுத்துல மாலையா, கையில வளையலா, காதுல குண்டலமா போட்டுக்கிட்டாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist) draping cobras around his neck and wrists like jewellery, serene face, golden firelight"
+  },
+  {
+   "text": "அடுத்து ஒரு மான் வந்துச்சு. அதை அவர் தன் இடது கையில தூக்கி வச்சுக்கிட்டாரு.",
+   "mood": "calm",
+   "screen": "Medium shot of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist) holding a small leaping deer gently in his raised left hand, warm glow"
+  },
+  {
+   "text": "கூர்மையான மழு ஆயுதம் வந்துச்சு. அதுவும் அவர் கையில ஒரு ஆயுதமா தங்கிடுச்சு.",
+   "mood": "action",
+   "screen": "Close-up of a gleaming battle-axe flying through the air into the open palm of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist), sparks trailing"
+  },
+  {
+   "text": "பூதங்கள் வந்துச்சு. அவங்க சிவனோட கணங்களா மாறி, அவருக்கு முன்னால வாத்தியம் வாசிக்க ஆரம்பிச்சாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of pot-bellied goblin ganas forming a ring around Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist), beating drums and blowing conches, fire-lit night"
+  },
+  {
+   "text": "சில கதைகள்ல யாக நெருப்பையே அவங்க ஏவினாங்கன்னு வருது. அந்த நெருப்பையும் அவர் தன் கையில ஏந்திக்கிட்டாரு.",
+   "mood": "reveal",
+   "screen": "Medium shot of a stream of fire flying from the altar into the open left palm of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist), where it settles into a calm flame"
+  },
+  {
+   "text": "ஒவ்வொண்ணா தோக்க தோக்க, முனிவர்களுக்கு பயமும் கோபமும் சேர்ந்து வளர்ந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces), sweat on their brows, eyes wide with fear and fury, flames reflected"
+  },
+  {
+   "text": "கடைசியா தங்க மொத்த சக்தியையும் சேர்த்து, ஒரு கொடூரமான உருவத்தை ஏவினாங்க.",
+   "mood": "suspense",
+   "screen": "Wide shot of the fire pit erupting into a towering column of black smoke and flame, the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) chanting with raised arms"
+  },
+  {
+   "text": "அவன் தான் முயலகன். அறியாமையோட மொத்த உருவம். சமஸ்கிருதத்துல அவனை அபஸ்மாரன்னும் சொல்லுவாங்க.",
+   "mood": "reveal",
+   "screen": "Low angle shot of Muyalakan (small dark dwarf demon with wild curly hair, bulging eyes, potbelly, holding a snake) emerging from black smoke, grinning wickedly, red glow behind him"
+  },
+  {
+   "text": "அவன் சிவனை நோக்கி வெறியோட ஓடி வந்தான். முனிவர்கள் இவன் கண்டிப்பா ஜெயிப்பான்னு நினைச்சாங்க.",
+   "mood": "action",
+   "screen": "Medium shot of Muyalakan (small dark dwarf demon with wild curly hair, bulging eyes, potbelly, holding a snake) charging across the clearing toward Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist), dust flying, firelight"
+  },
+  {
+   "text": "ஆனா சிவன் அசையவே இல்ல. தன் வலது காலை தூக்கி, அவனை அப்படியே தரையில அழுத்தினாரு.",
+   "mood": "reveal",
+   "screen": "Low angle close shot of the right foot of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist) pressing Muyalakan (small dark dwarf demon with wild curly hair, bulging eyes, potbelly, holding a snake) flat to the ground, dust bursting, golden glow"
+  },
+  {
+   "text": "அவன் எழுந்திருக்க முடியல. அந்தக் கால் இன்னிக்கும் அவன் மேல தான் இருக்கு. ஏன்னு அப்புறம் சொல்றேன்.",
+   "mood": "suspense",
+   "screen": "Close-up of the face of Muyalakan (small dark dwarf demon with wild curly hair, bulging eyes, potbelly, holding a snake) pinned under a foot, struggling, eyes bulging, dim red light"
+  },
+  {
+   "text": "அந்த நொடியில, சிவனுக்குள்ள இருந்து ஒரு தாளம் எழுந்துச்சு. அது தான் எல்லாத்தையும் மாத்தப் போகுது.",
+   "mood": "suspense",
+   "screen": "Extreme close-up of a damaru drum in the hand of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist), beginning to swing, sparks in the air"
+  },
+  {
+   "text": "முயலகன் மேல கால் வச்ச அதே நொடியில, சிவன் ஆட ஆரம்பிச்சாரு. டமருகம் முழங்குச்சு. காடே அதிர்ந்துச்சு.",
+   "mood": "action",
+   "screen": "Wide shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) dancing in the forest clearing, trees bending, embers swirling, fire-lit night",
+   "chapter": "தாருகாவனத்து முதல் நடனம்"
+  },
+  {
+   "text": "ஜடாமுடி நாலு பக்கமும் பறக்குது. கங்கை துள்ளுது. பிறை நிலா மின்னுது.",
+   "mood": "action",
+   "screen": "Close-up of the flying matted locks of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him), the tiny figure of Ganga and the crescent moon glittering, motion streaks"
+  },
+  {
+   "text": "ஆனா கவனிங்க. சுத்தி புயல் அடிச்சாலும், அவரோட முகம் மட்டும் அமைதியா, சாந்தமா இருந்துச்சு.",
+   "mood": "calm",
+   "screen": "Close-up of the calm serene face of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) amid swirling fire and flying hair, soft golden light on his features"
+  },
+  {
+   "text": "மலைகளும் மரங்களும் நட்சத்திரங்களும் அந்த தாளத்துக்கு ஏத்த மாதிரி ஆடுற மாதிரி இருந்துச்சு.",
+   "mood": "action",
+   "screen": "Wide cosmic shot of stars and mountains swirling in rhythm around Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him), deep blue night with golden light"
+  },
+  {
+   "text": "முனிவர்கள் வாயடைச்சுப் போய் நின்னாங்க. அவங்க கர்வம் அந்த ஒளியில உருகிப் போச்சு.",
+   "mood": "emotional",
+   "screen": "Medium shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) standing stunned, ghee ladles fallen, faces lit by golden divine light"
+  },
+  {
+   "text": "யாரை அழிக்க நினைச்சோமோ, அவர் தான் எல்லா யாகத்துக்கும் மூலம்னு அவங்களுக்குப் புரிஞ்சுது.",
+   "mood": "reveal",
+   "screen": "Close-up of the eldest of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces), tears welling in his eyes, golden light on his face"
+  },
+  {
+   "text": "ஒவ்வொருத்தரா கீழே விழுந்து வணங்கினாங்க. எங்க கர்வத்தை மன்னிச்சிடுங்க சுவாமின்னு கண்ணீரோட கதறினாங்க.",
+   "mood": "emotional",
+   "screen": "Wide shot of the Darukavanam sages (elderly rishis with long white beards, grey hair buns, saffron loincloths, sacred threads, holy-ash stripes on foreheads, proud stern faces) and the sages' wives (women in simple ochre-and-white cotton sarees, hair in buns, brass water pots) prostrating on the ground before Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him), soft dawn light breaking"
+  },
+  {
+   "text": "சிவன் கோபப்படல. கருணையோட அபயக் கையைக் காட்டினாரு. பயப்படாதீங்கன்னு சொல்ற மாதிரி.",
+   "mood": "calm",
+   "screen": "Medium shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) pausing, lower right hand raised in blessing over the bowed sages, warm sunrise"
+  },
+  {
+   "text": "அன்னிக்கு அவங்க கத்துக்கிட்ட பாடம் இது தான். சடங்கு வழி மட்டும் தான், சேர வேண்டிய இடம் இறைவன்.",
+   "mood": "emotional",
+   "screen": "Close-up of an old sage placing a single bilva leaf on a small Shivalinga, morning light"
+  },
+  {
+   "text": "இந்த பிக்ஷாடனர் கோலத்தை இன்னிக்கும் தமிழ்நாட்டுல நிறைய சிவன் கோவில்கள்ல அழகான சிலையா பாக்கலாம்.",
+   "mood": "calm",
+   "screen": "Medium shot of an ancient bronze Bhikshatana idol with a deer at his side in a temple corridor, oil lamps"
+  },
+  {
+   "text": "இந்த நடனத்தை பார்த்த சிலர்ல விஷ்ணுவும் ஒருத்தர். அவரால அதை மறக்கவே முடியல.",
+   "mood": "suspense",
+   "screen": "Medium shot of Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile) transforming back into Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment), watching the dance with rapt joy, golden mist"
+  },
+  {
+   "text": "அந்த ஞாபகம் தான், பல காலம் கழிச்சு, சிதம்பரத்துல நடராஜர் தோன்றக் காரணமா ஆகப் போகுது.",
+   "mood": "reveal",
+   "screen": "Wide shot of a cosmic ocean of milk under a starry sky, a faint golden glow on the horizon"
+  },
+  {
+   "text": "பாற்கடல். ஆதிசேஷன் மேல விஷ்ணு படுத்திருக்காரு. எப்பவும் போல அமைதியான யோக நித்திரை.",
+   "mood": "calm",
+   "screen": "Wide shot of Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment) reclining on Adisesha (vast white cosmic serpent with a thousand jewelled hoods) floating on a calm milky ocean, Lakshmi at his feet, soft pearl light",
+   "chapter": "ஆதிசேஷனின் ஏக்கம்"
+  },
+  {
+   "text": "ஆனா ஒரு நாள், விஷ்ணுவோட உடம்பு திடீர்னு ரொம்ப கனமாச்சு. ஆதிசேஷனால தாங்கவே முடியல.",
+   "mood": "suspense",
+   "screen": "Close-up of the jewelled hoods of Adisesha (vast white cosmic serpent with a thousand jewelled hoods) straining and bending under weight, ripples on the milky ocean"
+  },
+  {
+   "text": "விஷ்ணு கண் மூடி, முகம் முழுக்க ஆனந்தத்தோட சிரிச்சுட்டு இருந்தாரு. உடம்பு லேசா அசையுது.",
+   "mood": "emotional",
+   "screen": "Close-up of the face of Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment), eyes closed, blissful smile, a tear of joy, soft glowing light"
+  },
+  {
+   "text": "ஆதிசேஷன் கேட்டாரு, சுவாமி, என்ன ஆச்சு? உங்க முகத்துல இவ்வளவு சந்தோஷம் எதனால?",
+   "mood": "calm",
+   "screen": "Medium shot of Adisesha (vast white cosmic serpent with a thousand jewelled hoods) turning its hoods toward Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment), curious, pearl-white light"
+  },
+  {
+   "text": "விஷ்ணு சொன்னாரு, தாருகாவனத்துல சிவன் ஆடின ஆனந்த நடனத்தை நினைச்சுப் பாத்தேன். அதான் இந்த பாரம்.",
+   "mood": "reveal",
+   "screen": "Medium shot of Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment) gesturing gently as a vision of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) dancing appears in golden clouds above the ocean"
+  },
+  {
+   "text": "அந்த அழகை வார்த்தையால சொல்லவே முடியாது ஆதிசேஷா, கண்ணால பாத்தா தான் புரியும்னு சொன்னாரு.",
+   "mood": "emotional",
+   "screen": "Close-up of Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment) speaking softly with half-closed eyes, a faint golden reflection of a dancing figure in his eyes"
+  },
+  {
+   "text": "அந்த நடனத்தோட கதையை கேக்க கேக்க, ஆதிசேஷன் மனசுல ஒரு ஏக்கம் பொங்குச்சு.",
+   "mood": "emotional",
+   "screen": "Close-up of one great hood of Adisesha (vast white cosmic serpent with a thousand jewelled hoods), eyes glistening with longing, golden vision reflected"
+  },
+  {
+   "text": "நானும் அதைப் பாக்கணும் சுவாமி. இல்லாட்டி என் வாழ்க்கைக்கே அர்த்தம் இல்லன்னு கெஞ்சினாரு.",
+   "mood": "emotional",
+   "screen": "Medium shot of Adisesha (vast white cosmic serpent with a thousand jewelled hoods) bowing all its hoods low before Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment), soft dawn colours on the ocean"
+  },
+  {
+   "text": "விஷ்ணு ஆசீர்வதிச்சாரு. பூமியில பிறந்து, தில்லை வனத்துல தவம் பண்ணு. சிவன் உனக்கு அந்த நடனத்தைக் காட்டுவாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of the raised blessing hand of Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment) glowing over the bowed hoods of Adisesha (vast white cosmic serpent with a thousand jewelled hoods)"
+  },
+  {
+   "text": "அங்க ஏற்கனவே ஒரு முனிவர் அதே நடனத்துக்காக தவம் இருக்காரு. அவரோட சேர்ந்துக்கோன்னும் விஷ்ணு சொன்னாருன்னு கதை.",
+   "mood": "calm",
+   "screen": "Medium shot of Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment) pointing toward a distant vision of a green forest by the sea, Adisesha (vast white cosmic serpent with a thousand jewelled hoods) listening, soft light"
+  },
+  {
+   "text": "அப்படித்தான், அந்த நடனத்தைப் பாக்கணுங்கிற ஒரே ஆசையோட, ஆதிசேஷன் பூமியில பதஞ்சலி முனிவரா பிறந்தாரு.",
+   "mood": "reveal",
+   "screen": "Medium shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) appearing in a burst of soft light on a riverbank, dawn"
+  },
+  {
+   "text": "இடுப்புக்கு மேல மனுஷ உருவம், கீழே பாம்பு உருவம், தலைக்கு மேல ஐந்து தலை நாகம் குடையா.",
+   "mood": "calm",
+   "screen": "Full-body medium shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) on a rock, serpent coils resting on the stone, morning light"
+  },
+  {
+   "text": "யோக சூத்திரம் எழுதின பதஞ்சலின்னு மரபு சொல்லுது. அவர் நேரா தில்லைக்கு வந்தாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) gliding along a forest path toward a grove of Thillai mangrove trees by backwaters, golden afternoon"
+  },
+  {
+   "text": "ஆனா அங்க, அவருக்கு முன்னாடியே ஒருத்தர் அதே நடனத்துக்காக காத்துட்டு இருந்தாரு. அவர் கால் ஒரு புலியோட கால்!",
+   "mood": "suspense",
+   "screen": "Wide shot of the Thillai forest at dusk, a mysterious figure with tiger-like feet seen from behind among the trees"
+  },
+  {
+   "text": "அவர் பேரு வியாக்ரபாதர். வியாக்ரம்னா புலி, பாதம்னா கால். அதனால தமிழ்ல புலிக்கால் முனிவர்னு சொல்லுவாங்க.",
+   "mood": "reveal",
+   "screen": "Medium shot of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) standing among Thillai trees, early morning light",
+   "chapter": "புலிக்கால் முனிவர்"
+  },
+  {
+   "text": "மத்தியந்தின முனிவரோட மகன். சின்ன வயசுலயே சிவன் மேல அவ்வளவு பக்தி.",
+   "mood": "calm",
+   "screen": "Medium shot of a young boy sage bowing before a small Shivalinga beside his father, a bearded rishi, oil-lamp glow"
+  },
+  {
+   "text": "தில்லைன்னா ஒரு வகை மரம். கடற்கரை ஓரத்துல வளருற அந்த மரங்கள் நிறைஞ்ச காடு தான் தில்லை வனம்.",
+   "mood": "calm",
+   "screen": "Wide shot of a dense grove of Thillai mangrove trees by coastal backwaters, roots in shallow water, soft morning mist"
+  },
+  {
+   "text": "அது தான் சிதம்பரத்தோட பழைய பேரு. இன்னிக்கும் அந்த ஊரை தில்லைன்னு அன்போட கூப்பிடுவாங்க.",
+   "mood": "emotional",
+   "screen": "Wide shot of the Chidambaram temple towers seen through Thillai trees at golden hour"
+  },
+  {
+   "text": "தில்லை காட்டுல ஒரு சிவலிங்கம் இருந்துச்சு. தினமும் அதுக்கு பூ பறிச்சு பூஜை பண்ணுவாரு.",
+   "mood": "calm",
+   "screen": "Medium shot of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) placing fresh flowers on a stone Shivalinga under a Thillai tree, soft dawn light"
+  },
+  {
+   "text": "ஒவ்வொரு நாளும் விடியறதுக்கு முன்னாடியே எழுந்து, குளிச்சு, பூ பறிச்சு, லிங்கத்துக்கு சாத்துவாரு.",
+   "mood": "emotional",
+   "screen": "Medium shot of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) bathing in a forest pond in the blue pre-dawn light, flower basket on the bank"
+  },
+  {
+   "text": "ஆனா அவருக்கு ஒரு பெரிய கவலை இருந்துச்சு. அது என்ன கவலை தெரியுமா?",
+   "mood": "suspense",
+   "screen": "Close-up of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) looking worried at a flower with a bee on it, morning dew"
+  },
+  {
+   "text": "சூரியன் வந்த பிறகு பறிச்சா, அதுக்குள்ள வண்டுகள் தேனைக் குடிச்சிருக்கும். அந்தப் பூ எச்சில் ஆயிடும்.",
+   "mood": "calm",
+   "screen": "Close-up of honeybees landing on blossoms in a forest, bright morning sun"
+  },
+  {
+   "text": "இருட்டுல மரம் ஏறி பறிக்கப் போனா, கால் வழுக்குது. கண்ணுக்கு ஒண்ணும் தெரியல.",
+   "mood": "action",
+   "screen": "Medium shot of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) slipping on a dark wet tree trunk in pre-dawn darkness, flower basket swinging"
+  },
+  {
+   "text": "அவர் சிவன்கிட்ட வேண்டினாரு. மரம் ஏற புலியோட காலும் நகமும் வேணும், இருட்டுல பாக்க கண்ணும் வேணும்.",
+   "mood": "emotional",
+   "screen": "Close-up of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) with palms joined before the Shivalinga, eyes closed, moonlight"
+  },
+  {
+   "text": "சிவன் அந்த வரத்தைக் குடுத்தாரு. அன்னியில இருந்து அவர் வியாக்ரபாதர், புலிக்கால் முனிவர் ஆனாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of human feet transforming into striped tiger feet with claws, golden divine light"
+  },
+  {
+   "text": "இனி வண்டு தொடுறதுக்கு முன்னாடியே, பனி காயாத பூக்கள் சிவனுக்குப் போயிடும்.",
+   "mood": "calm",
+   "screen": "Medium shot of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) climbing a tall tree in the blue pre-dawn darkness with tiger claws, picking dewy flowers"
+  },
+  {
+   "text": "பக்திக்காக தன் உடம்பையே மாத்திக்கிட்டாரு பாருங்க. இது தான் உண்மையான அன்பு.",
+   "mood": "emotional",
+   "screen": "Close-up of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) offering a basket of dew-wet flowers to the Shivalinga, first light of dawn"
+  },
+  {
+   "text": "வியாக்ரபாதருக்கு உபமன்யுன்னு ஒரு மகன் இருந்தான். பால் கேட்டு அழுத அந்தக் குழந்தைக்காக, சிவன் பாற்கடலையே குடுத்தாருன்னு புராணம் சொல்லுது.",
+   "mood": "emotional",
+   "screen": "Medium shot of a small crying boy beside Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket), a glowing ocean of milk appearing before them, soft divine light"
+  },
+  {
+   "text": "அவர் பூஜை பண்ணின லிங்கத்தை, இன்னிக்கும் சிதம்பரம் கோவில்ல திருமூலட்டானேஸ்வரர்னு வணங்குறாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a stone Shivalinga in a temple shrine decorated with flowers and bilva leaves, oil-lamp glow"
+  },
+  {
+   "text": "அப்புறம் பதஞ்சலி தில்லைக்கு வந்தாரு. ரெண்டு பேரும் சந்திச்சாங்க. ரெண்டு பேருக்கும் ஒரே கனவு.",
+   "mood": "emotional",
+   "screen": "Medium shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) and Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) greeting each other with folded hands beneath Thillai trees, golden afternoon"
+  },
+  {
+   "text": "சிவனோட ஆனந்த தாண்டவத்தைப் பாக்கணும். அதுக்காக ரெண்டு பேரும் சேர்ந்து தவம் இருந்தாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) and Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) meditating together before a Shivalinga in a forest clearing, sunset"
+  },
+  {
+   "text": "நாள் போச்சு, மாசம் போச்சு, காலம் போச்சு. மழையிலும் வெயிலிலும் அசையாம உக்காந்திருந்தாங்க.",
+   "mood": "emotional",
+   "screen": "Wide shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) and Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) meditating motionless in heavy rain, lightning in the distance"
+  },
+  {
+   "text": "அவங்க காத்திருப்பு வீண் போகல. ஒரு தைப்பூச நாள் வந்துச்சு. அன்னிக்கு தில்லையில வானமே திறந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Low angle shot of the sky above the Thillai forest splitting open with golden light, birds scattering"
+  },
+  {
+   "text": "மரபுப்படி, அந்த தைப்பூச நாள்ல, சிவன் பார்வதியோட தில்லைக்கு வந்தாரு.",
+   "mood": "reveal",
+   "screen": "Wide shot of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist) and Parvati (green silk saree, golden crown, gentle face) descending on clouds over the Thillai forest, golden light",
+   "chapter": "பொன்னம்பலத்தில் ஆனந்த தாண்டவம்"
+  },
+  {
+   "text": "இந்த அதிசயத்தைப் பாக்க பிரம்மா, விஷ்ணு, இந்திரன், தேவர்கள், முனிவர்கள் எல்லாரும் தில்லை வானத்துல கூடினாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of gods and celestial sages gathered on clouds, four-faced Brahma and Vishnu (blue skin, four arms holding conch and discus, tall golden crown, yellow silk garment) in front, soft golden haze"
+  },
+  {
+   "text": "அவங்க முன்னாடி ஒரு பொன்னம்பலம் தோன்றுச்சு. அது தான் கனகசபை, தங்க சபை.",
+   "mood": "reveal",
+   "screen": "Wide shot of the golden hall of Chidambaram (Kanaka Sabha: gold-tiled roof, carved wooden pillars, rows of brass oil lamps) glowing in the forest clearing, golden radiance, dusk"
+  },
+  {
+   "text": "பல காலம் காத்திருந்த பதஞ்சலியும் வியாக்ரபாதரும், கண்ணீரோட கை கூப்பி, நடுங்கிக்கிட்டே நின்னாங்க.",
+   "mood": "emotional",
+   "screen": "Medium shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) and Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) standing with joined palms and tears, golden light on their faces"
+  },
+  {
+   "text": "டமருகத்தோட முதல் ஒலி கேட்டுச்சு. டம்... டம்... அப்போ தான் அந்த ஆனந்த தாண்டவம் ஆரம்பிச்சுது.",
+   "mood": "action",
+   "screen": "Extreme close-up of the damaru drum in the hand of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him), vibrating, golden sound waves"
+  },
+  {
+   "text": "நந்தி மத்தளம் வாசிச்சாரு. பிரம்மா தாளம் போட்டாரு. விஷ்ணுவும் வாத்தியம் வாசிச்சாருன்னு புராணம் சொல்லுது.",
+   "mood": "action",
+   "screen": "Medium shot of Nandi (bull-headed attendant) playing a drum and four-faced Brahma keeping cymbal rhythm in the golden hall of Chidambaram (Kanaka Sabha: gold-tiled roof, carved wooden pillars, rows of brass oil lamps)"
+  },
+  {
+   "text": "தூக்கின இடது கால், சுழலும் கைகள், சுத்தி நெருப்பு வளையம். அண்டமே அவரோட சேர்ந்து ஆடுச்சு.",
+   "mood": "action",
+   "screen": "Wide shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) dancing in the centre of the golden hall of Chidambaram (Kanaka Sabha: gold-tiled roof, carved wooden pillars, rows of brass oil lamps), planets and stars orbiting, blazing golden light"
+  },
+  {
+   "text": "பதஞ்சலி கண் இமைக்கக் கூட மறந்துட்டாரு. எத்தனை ஜென்மத்து ஏக்கம், இன்னிக்கு நிறைவேறுச்சு.",
+   "mood": "emotional",
+   "screen": "Close-up of the face of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread), eyes wide and shining, five cobra hoods above glowing gold"
+  },
+  {
+   "text": "வியாக்ரபாதர் அந்த தங்கத் தரையில விழுந்து அழுதாரு. அது சோகக் கண்ணீர் இல்ல, ஆனந்தக் கண்ணீர்.",
+   "mood": "emotional",
+   "screen": "Medium shot of Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) kneeling on the golden floor, weeping with joy, lamp light"
+  },
+  {
+   "text": "நடனம் முடிஞ்சதும் சிவன் கேட்டாரு, உங்களுக்கு என்ன வரம் வேணும்?",
+   "mood": "calm",
+   "screen": "Medium shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) standing still, smiling down at the two sages, soft golden glow"
+  },
+  {
+   "text": "அவங்க சொன்னாங்க, இந்த நடனத்தை நாங்க மட்டும் இல்ல, உலகமே எப்பவும் பாக்கணும். இங்கயே ஆடிட்டு இருங்க சுவாமி.",
+   "mood": "emotional",
+   "screen": "Close-up of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) and Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket) with joined palms, looking up pleadingly, golden rays"
+  },
+  {
+   "text": "சிவன் சம்மதிச்சாரு. அன்னியில இருந்து அவர் தில்லை கூத்தன், சிதம்பரம் நடராஜர்!",
+   "mood": "reveal",
+   "screen": "Low angle shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) in his eternal pose inside the golden hall of Chidambaram (Kanaka Sabha: gold-tiled roof, carved wooden pillars, rows of brass oil lamps), devotees bowing, radiant gold light"
+  },
+  {
+   "text": "இது அழிக்கிற தாண்டவம் இல்ல. உயிர்களுக்கு ஆனந்தத்தை குடுக்கிற தாண்டவம். அதனால தான் ஆனந்த தாண்டவம்.",
+   "mood": "calm",
+   "screen": "Wide shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) dancing gently in the golden hall of Chidambaram (Kanaka Sabha: gold-tiled roof, carved wooden pillars, rows of brass oil lamps), flower petals falling, devotees smiling, warm golden light"
+  },
+  {
+   "text": "அந்த ஆனந்தத்துல பதஞ்சலி சிவனைப் போற்றி ஒரு ஸ்தோத்திரம் பாடினாரு. அதுல நீண்ட எழுத்தே இல்லன்னு ஒரு மரபு சொல்லுது.",
+   "mood": "calm",
+   "screen": "Medium shot of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) singing with raised joined hands before Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) in the golden hall of Chidambaram (Kanaka Sabha: gold-tiled roof, carved wooden pillars, rows of brass oil lamps), golden lamp light"
+  },
+  {
+   "text": "பின்னாடி அப்பர் சுவாமிகள் இந்த நடனத்தைப் பாத்து உருகி இப்படிப் பாடினாரு.",
+   "mood": "emotional",
+   "screen": "Medium shot of an elderly Tamil saint with shaven head, holy ash and a small hoe on his shoulder, singing with tears before a Nataraja shrine"
+  },
+  {
+   "text": "குனித்த புருவமும் கொவ்வைச் செவ்வாயில் குமிண் சிரிப்பும், பனித்த சடையும் பவளம் போல் மேனியில் பால் வெண்ணீறும்.",
+   "mood": "emotional",
+   "screen": "Close-up of the serene bronze face of Nataraja, arched brows and a faint smile, lamp light glinting"
+  },
+  {
+   "text": "இனித்தம் உடைய எடுத்த பொற்பாதமும் காணப் பெற்றால், மனித்தப் பிறவியும் வேண்டுவதே இந்த மாநிலத்தே.",
+   "mood": "reveal",
+   "screen": "Close-up of the raised golden left foot of a Nataraja idol, garlands of jasmine, warm camphor glow"
+  },
+  {
+   "text": "அந்த தூக்கின பாதத்தைப் பாக்கத்தான், மனுஷ ஜென்மமே வேணும்னு பாடினாரு. அவ்வளவு ஆனந்தம்.",
+   "mood": "calm",
+   "screen": "Wide shot of devotees standing silently before the Kanaka Sabha at dusk, rows of lamps glowing"
+  },
+  {
+   "text": "அதனால தான் இன்னிக்கும் கருவறையில நடராஜருக்கு ரெண்டு பக்கமும் பதஞ்சலியையும் வியாக்ரபாதரையும் பாக்கலாம்.",
+   "mood": "calm",
+   "screen": "Medium shot of a bronze Nataraja idol in a temple sanctum flanked by small bronze figures of Patanjali (sage with a human upper body and a coiled serpent lower body, five-hooded cobra canopy above his head, serene face, white sacred thread) and Vyaghrapada (lean sage with long matted hair and grey beard, legs and feet of a tiger with claws, tiger-claw hands, rudraksha beads, wicker flower basket), oil lamps"
+  },
+  {
+   "text": "பின்னாடி இரணியவர்மன்ங்கிற அரசன் சிவகங்கை குளத்துல நீராடி குணமானான்னு கோயில் புராணம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Wide shot of a large stepped temple tank with a golden-roofed hall behind, a king bathing at dawn, mist"
+  },
+  {
+   "text": "நன்றிக்கடனா அவன் பொன்னம்பலத்துக்கு தங்கக் கூரை வேய்ந்தான்னு அந்த மரபு சொல்லுது.",
+   "mood": "emotional",
+   "screen": "Medium shot of a crowned king offering golden roof tiles at the Kanaka Sabha, craftsmen at work, golden sunlight"
+  },
+  {
+   "text": "சிவன் ஆடின அஞ்சு சபைகள்ல முதன்மையானது இந்த பொன் சபை தான்.",
+   "mood": "reveal",
+   "screen": "Close-up of the gleaming gold-tiled roof of the golden hall of Chidambaram (Kanaka Sabha: gold-tiled roof, carved wooden pillars, rows of brass oil lamps) under a bright blue sky"
+  },
+  {
+   "text": "மதுரையில வெள்ளி சபை, திருவாலங்காட்டுல ரத்தின சபை, திருநெல்வேலியில தாமிர சபை, குற்றாலத்துல சித்திர சபை.",
+   "mood": "calm",
+   "screen": "Montage-style wide shot of five temple halls in silver, ruby red, copper and painted colours arranged in a row, soft light"
+  },
+  {
+   "text": "ஆனா இந்த தில்லை வனம் அதுக்கு முன்னாடி யாரோட இடம் தெரியுமா? அங்க ஒரு பெரிய போட்டி காத்திருந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Wide shot of the dark edge of the Thillai forest at dusk, a red glow and a fierce feminine silhouette among the trees"
+  },
+  {
+   "text": "தில்லை வனத்துக்கு காவல் தெய்வம் தில்லை காளி. அந்த இடம் அவளோட ஆட்சி.",
+   "mood": "suspense",
+   "screen": "Medium shot of Thillai Kali (fierce goddess with dark skin, wild flowing black hair, blazing red eyes, eight arms holding trident and sword, red silk saree, garland of red hibiscus) standing at the edge of the forest, eyes blazing, red twilight",
+   "chapter": "தில்லை காளியும் ஊர்த்துவ தாண்டவமும்"
+  },
+  {
+   "text": "சிவன் இங்க ஆடணும்னா, முதல்ல என்னை ஜெயிக்கணும்னு காளி சொன்னா. நடனப் போட்டி ஆரம்பமாச்சு.",
+   "mood": "action",
+   "screen": "Wide shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) and Thillai Kali (fierce goddess with dark skin, wild flowing black hair, blazing red eyes, eight arms holding trident and sword, red silk saree, garland of red hibiscus) facing each other in a forest clearing, gods watching from clouds, dramatic dusk light"
+  },
+  {
+   "text": "காளி ஆடினா, பூமி அதிர்ந்துச்சு. சிவன் ஆடினாரு, வானம் அதிர்ந்துச்சு.",
+   "mood": "action",
+   "screen": "Wide shot of Thillai Kali (fierce goddess with dark skin, wild flowing black hair, blazing red eyes, eight arms holding trident and sword, red silk saree, garland of red hibiscus) and Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) dancing furiously opposite each other, ground cracking, sparks in the air"
+  },
+  {
+   "text": "ஒவ்வொரு அசைவுக்கும் காளி சமமா ஆடினா. யாரு ஜெயிப்பாங்கன்னு தேவர்கள் மூச்சு விடாம பாத்தாங்க.",
+   "mood": "suspense",
+   "screen": "Medium shot of gods on clouds watching anxiously, hands clasped, red and gold light flickering"
+  },
+  {
+   "text": "அப்போ சிவன், தன் இடது காலை நேரா தலைக்கு மேல உயர்த்தினாரு. அது தான் ஊர்த்துவ தாண்டவம்.",
+   "mood": "reveal",
+   "screen": "Low angle shot of Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads, tiger-skin at the waist) in the Urdhva Tandava pose, left leg raised straight up beside his head, blazing golden light"
+  },
+  {
+   "text": "சில கதைகள்ல, அப்போ கீழே விழுந்த காதணியை கால் விரலாலயே எடுத்து மாட்டிக்கிட்டாருன்னு சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of the toes of a raised divine foot hooking a falling golden earring in mid-air, soft golden light"
+  },
+  {
+   "text": "காளி அப்படியே நின்னுட்டா. அந்த அசைவை அவளால செய்ய முடியல. தோல்வியை ஏத்துக்கிட்டா.",
+   "mood": "emotional",
+   "screen": "Close-up of Thillai Kali (fierce goddess with dark skin, wild flowing black hair, blazing red eyes, eight arms holding trident and sword, red silk saree, garland of red hibiscus) lowering her arms, face softening, red light dimming"
+  },
+  {
+   "text": "ஒரு பெண்ணா அந்த கோலத்துல காலை உயர்த்த அவ தயங்கினா, அதனால தான் தோத்தான்னு சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of Thillai Kali (fierce goddess with dark skin, wild flowing black hair, blazing red eyes, eight arms holding trident and sword, red silk saree, garland of red hibiscus) standing still with lowered gaze, gods watching quietly, dusk light"
+  },
+  {
+   "text": "அவ கோபம் தணிஞ்சு, ஊர் எல்லைக்குப் போனா. இன்னிக்கும் சிதம்பரத்துல தில்லை காளி கோவில் தனியா இருக்கு.",
+   "mood": "calm",
+   "screen": "Wide shot of a small ancient stone temple on the outskirts of a town, sunset, devotees at the entrance"
+  },
+  {
+   "text": "ஒரு விஷயம் சொல்லணும். ஊர்த்துவ தாண்டவம் திருவாலங்காட்டுல நடந்துச்சுன்னு சொல்ற மரபும் இருக்கு.",
+   "mood": "calm",
+   "screen": "Medium shot of a stone carving of Urdhva Tandava on an ancient temple pillar, afternoon light"
+  },
+  {
+   "text": "கதைகள் கொஞ்சம் மாறுபடும். ஆனா எல்லாத்துலயும் தில்லை நடனத்தோட மகிமை ஒண்ணு தான்.",
+   "mood": "emotional",
+   "screen": "Wide shot of the Chidambaram temple gopurams at dusk, lamps beginning to glow"
+  },
+  {
+   "text": "சரி, இப்போ நடராஜர் சிலையை உத்து பாருங்க. ஒவ்வொரு கையிலயும் ஒரு பெரிய ரகசியம் ஒளிஞ்சிருக்கு.",
+   "mood": "suspense",
+   "screen": "Slow close-up of a bronze Nataraja idol in dim lamplight, camera rising from his feet to his face"
+  },
+  {
+   "text": "நடராஜர் உருவம் சிவனோட அஞ்சு தொழிலையும் ஒரே நேரத்துல காட்டுதுன்னு பெரியவங்க சொல்லுவாங்க. பாருங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) in front of a dark background, each hand softly glowing",
+   "chapter": "நடராஜர் உருவத்தின் ரகசியம்"
+  },
+  {
+   "text": "வலது மேல் கையில டமருகம். அந்த ஒலியில இருந்து தான் படைப்பு ஆரம்பிக்குது. அது சிருஷ்டி.",
+   "mood": "reveal",
+   "screen": "Close-up of the upper right hand of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) holding the damaru, golden sound ripples spreading into a starfield"
+  },
+  {
+   "text": "இடது மேல் கையில நெருப்பு. எல்லாத்தையும் ஒடுக்கி, திரும்ப தன்கிட்ட சேர்த்துக்கும். அது சம்ஹாரம்.",
+   "mood": "suspense",
+   "screen": "Close-up of the upper left hand of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) holding a flame, dark smoke curling, deep red light"
+  },
+  {
+   "text": "வலது கீழ் கை அபய முத்திரை. பயப்படாதே, நான் இருக்கேன்னு சொல்லுது. அது காத்தல்.",
+   "mood": "emotional",
+   "screen": "Close-up of the lower right hand of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) raised palm-out in blessing, warm soft light"
+  },
+  {
+   "text": "அவர் இடுப்புல புலித்தோல், கழுத்துல பாம்பு, தலையில கங்கை. தாருகாவனத்து கதை முழுக்க அந்த உருவத்துலயே இருக்கு.",
+   "mood": "calm",
+   "screen": "Medium shot of a bronze Nataraja idol, focus on the tiger-skin, serpent and the tiny Ganga figure in his hair, lamp glow"
+  },
+  {
+   "text": "அவர் கால் கீழே முயலகன். அறியாமையையும் ஆணவத்தையும் அடக்கி வச்சிருக்காரு.",
+   "mood": "reveal",
+   "screen": "Close-up of the right foot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) resting on Muyalakan (small dark dwarf demon with wild curly hair, bulging eyes, potbelly, holding a snake), warm lamplight"
+  },
+  {
+   "text": "முயலகனை அவர் கொல்லல பாருங்க. அழுத்தி வச்சிருக்காரு. அறியாமை முழுசா அழியாது, அதை அடக்கணும்னு அர்த்தம் சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of Muyalakan (small dark dwarf demon with wild curly hair, bulging eyes, potbelly, holding a snake) lying pinned but alive under the foot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him), eyes looking up, soft glow"
+  },
+  {
+   "text": "தூக்கின இடது கால் தான் அருள். அந்தக் காலைக் காட்டுற இடது கை, இங்க வந்து சரணடைன்னு சொல்லுது.",
+   "mood": "emotional",
+   "screen": "Close-up of the raised left foot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) with the left arm sweeping toward it, golden rays"
+  },
+  {
+   "text": "அதை குஞ்சித பாதம்னு சொல்லுவாங்க. அடியவர்கள் தேடுற அடைக்கலம் அந்தப் பாதம் தான்.",
+   "mood": "emotional",
+   "screen": "Close-up of devotees' joined hands reaching toward a raised bronze foot, oil-lamp glow"
+  },
+  {
+   "text": "சுத்தி இருக்கிற நெருப்பு வளையம் திருவாசி. அது பிரபஞ்சம், அதுக்குள்ள தான் இந்த நடனம் நடக்குது.",
+   "mood": "reveal",
+   "screen": "Wide shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) framed by the blazing ring of fire against a starfield, cosmic scale"
+  },
+  {
+   "text": "சிலர் அந்த நெருப்பு வளையத்தை பிரணவத்தோட, அதாவது ஓம்காரத்தோட அடையாளமாவும் சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of the flaming ring of fire with the sacred Om symbol glowing faintly at its centre, deep blue background"
+  },
+  {
+   "text": "படைப்பு, காப்பு, அழிப்பு, மறைப்பு, அருள். இந்த அஞ்சும் ஒரே நேரத்துல, ஒரே நடனத்துல.",
+   "mood": "reveal",
+   "screen": "Wide shot of a bronze Nataraja idol on a temple pedestal surrounded by five glowing lamps, deep shadows"
+  },
+  {
+   "text": "இந்த அஞ்சு தொழிலை தான் பஞ்சகிருத்தியம்னு சொல்லுவாங்க. திருமூலர் திருமந்திரத்துலயும் இந்த நடனத்தோட பெருமை பாடப்பட்டிருக்கு.",
+   "mood": "calm",
+   "screen": "Medium shot of an aged Tamil yogi sage meditating under a tree with palm-leaf manuscripts beside him, soft dawn light"
+  },
+  {
+   "text": "ஆனா சிதம்பரத்தோட மிகப் பெரிய ரகசியம் இந்த சிலையில இல்ல. அதுக்குப் பக்கத்துல ஒரு திரைக்குப் பின்னாடி இருக்கு.",
+   "mood": "suspense",
+   "screen": "Medium shot of a dark curtain hanging beside the Nataraja shrine, a single lamp flickering, shadows"
+  },
+  {
+   "text": "சிதம்பரம்னா என்ன அர்த்தம் தெரியுமா? சித்துன்னா அறிவு, அம்பரம்னா வெளி. அறிவு வெளி.",
+   "mood": "reveal",
+   "screen": "Wide shot of an endless starry sky above the Chidambaram temple towers, deep blue night",
+   "chapter": "சிதம்பர ரகசியம்"
+  },
+  {
+   "text": "பஞ்சபூத தலங்கள்ல, சிதம்பரம் ஆகாயத் தலம். ஆகாயம்னா எல்லையில்லாத வெளி.",
+   "mood": "calm",
+   "screen": "Wide aerial shot of the Chidambaram temple complex at dawn, open sky above, mist"
+  },
+  {
+   "text": "நடராஜர் சன்னதிக்கு பக்கத்துல ஒரு திரை தொங்குது. வெளிப்பக்கம் கருப்பு, உள்பக்கம் சிவப்பு.",
+   "mood": "suspense",
+   "screen": "Close-up of a curtain, black on the outer side and red on the inner side, in a dim temple sanctum"
+  },
+  {
+   "text": "கருப்பு அறியாமை, சிவப்பு ஞானம்னு சொல்லுவாங்க. பூஜை நேரத்துல அர்ச்சகர் அந்தத் திரையை விலக்குவாரு.",
+   "mood": "suspense",
+   "screen": "Medium shot of a temple priest with a holy-ash forehead slowly drawing the curtain aside, camphor flame in hand"
+  },
+  {
+   "text": "உள்ள என்ன இருக்கு? தங்க வில்வ இலை மாலை தொங்குது. அதுக்கு நடுவுல ஒண்ணுமே இல்ல. வெறும் வெளி.",
+   "mood": "reveal",
+   "screen": "Close-up of hanging golden bilva-leaf garlands framing an empty dark space, a camphor flame glowing in front"
+  },
+  {
+   "text": "கற்பூர ஆரத்தி காட்டுற அந்த சில நொடிகள்ல மட்டும் தான், பக்தர்கள் அந்த வெளியை தரிசனம் பண்ண முடியும்.",
+   "mood": "suspense",
+   "screen": "Medium shot of devotees leaning forward with joined palms as a camphor flame is waved before the open curtain, dim sanctum"
+  },
+  {
+   "text": "அது தான் சிதம்பர ரகசியம். இறைவனுக்கு உருவமும் இல்ல, எல்லையும் இல்லன்னு அந்த வெறுமை சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Extreme close-up of the empty space behind the golden garlands, soft golden light dissolving into darkness"
+  },
+  {
+   "text": "நீங்க சிதம்பரம் போனா, அந்த தரிசனத்தை மறக்காம பாருங்க. ஒரு வெறுமை மனசை எப்படி அமைதியாக்குதுன்னு உணருவீங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a devotee's face with closed eyes and a peaceful smile in a dim sanctum, camphor light"
+  },
+  {
+   "text": "சிதம்பரத்துல சிவனை மூணு விதமா வணங்குறாங்க. நடராஜர் உருவம், ஸ்படிக லிங்கம் அருவுருவம், அந்த வெளி அருவம்.",
+   "mood": "calm",
+   "screen": "Medium shot of a small clear crystal Shivalinga on a silver stand beside a bronze Nataraja, lamp light"
+  },
+  {
+   "text": "நம்ம கண்ணுக்கு ஆடுற உருவம். அதுக்குப் பின்னாடி, எல்லாத்துக்குள்ளயும் இருக்கிற உருவமில்லாத வெளி.",
+   "mood": "emotional",
+   "screen": "Wide shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) dancing as a translucent golden figure dissolving into a vast starry void"
+  },
+  {
+   "text": "அதனால தான் சிதம்பரத்தை கோயில்னு மட்டும் சொன்னா போதும்னு சொல்லுவாங்க. சைவர்களுக்கு கோயில்னா அது தில்லை தான்.",
+   "mood": "calm",
+   "screen": "Wide shot of devotees walking barefoot through a vast stone corridor of the Chidambaram temple, morning light"
+  },
+  {
+   "text": "இந்தக் கோவில்ல பூஜையை தில்லை வாழ் அந்தணர்கள், அதாவது தீட்சிதர்கள், பரம்பரையா செய்துட்டு வர்றாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of temple priests with tufted hair and holy ash performing a lamp ritual in the Kanaka Sabha, oil lamps"
+  },
+  {
+   "text": "இந்த நடனத்தை வருஷத்துல ஒரு நாள், உலகமே கொண்டாடுது. அது எந்த நாள் தெரியுமா?",
+   "mood": "suspense",
+   "screen": "Close-up of a calendar of stars, the Thiruvathirai star glowing bright red in a winter night sky"
+  },
+  {
+   "text": "மார்கழி மாசம், திருவாதிரை நட்சத்திரம். அது தான் ஆருத்ரா தரிசனம்.",
+   "mood": "reveal",
+   "screen": "Wide shot of a misty Margazhi dawn over Chidambaram, women drawing kolams in front of houses, temple towers behind",
+   "chapter": "மார்கழி திருவாதிரை"
+  },
+  {
+   "text": "திருவாதிரை சிவனுக்கு உரிய நட்சத்திரம். அன்னிக்கு தான் இந்த நடனத்தைப் பக்தர்கள் கொண்டாடுறாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of a bright red star in a cold dawn sky above a temple tower silhouette"
+  },
+  {
+   "text": "சிதம்பரத்துல வருஷத்துக்கு ரெண்டு பெரிய திருவிழா. ஆனி திருமஞ்சனமும், மார்கழி ஆருத்ரா தரிசனமும்.",
+   "mood": "calm",
+   "screen": "Wide shot of the Chidambaram temple decorated with flags and banana trees for a festival, crowds gathering, morning"
+  },
+  {
+   "text": "மார்கழி மாசம் முழுக்க, அதிகாலையில மாணிக்கவாசகர் பாடின திருவெம்பாவை பாட்டு சிவன் கோவில்கள்ல ஒலிக்கும்.",
+   "mood": "emotional",
+   "screen": "Medium shot of young girls in pavadai singing at dawn on temple steps, mist and oil lamps, Margazhi cold"
+  },
+  {
+   "text": "பத்து நாள் திருவிழா. கடைசியில நடராஜரும் சிவகாமி அம்மையும் தேர்ல வீதி உலா வர்றாங்க.",
+   "mood": "action",
+   "screen": "Wide shot of a huge wooden temple chariot carrying a decorated Nataraja being pulled by crowds of devotees, morning sun"
+  },
+  {
+   "text": "அதிகாலையில மகா அபிஷேகம். பால், தயிர், தேன், சந்தனம். அப்புறம் நடராஜர் ஆனந்த நடனத்தோட வெளியே வர்றாரு.",
+   "mood": "emotional",
+   "screen": "Medium shot of priests pouring milk over a bronze Nataraja idol at dawn, lamps glowing, devotees watching"
+  },
+  {
+   "text": "சிதம்பரம் மட்டும் இல்ல, அன்னிக்கு தமிழ்நாடு முழுக்க சிவன் கோவில்கள்ல நடராஜருக்கு அபிஷேகமும் தரிசனமும் நடக்கும்.",
+   "mood": "calm",
+   "screen": "Wide shot of a village Shiva temple at dawn, devotees in shawls queuing with lamps for the Nataraja darshan, mist"
+  },
+  {
+   "text": "அந்த நொடியில கூட்டம் முழுக்க ஒரே குரல், ஹர ஹர மகாதேவா!",
+   "mood": "action",
+   "screen": "Wide shot of a massive crowd raising their hands in joy as Nataraja emerges from the temple hall, golden morning light"
+  },
+  {
+   "text": "அன்னிக்கு வீடுகள்ல செய்யுற பிரசாதம் திருவாதிரை களி. அதுக்கும் ஒரு அழகான கதை இருக்கு.",
+   "mood": "calm",
+   "screen": "Close-up of a brass plate with sweet Thiruvathirai kali and a vegetable kootu, banana leaf, oil-lamp glow"
+  },
+  {
+   "text": "களியோட சேர்த்து ஏழு கறி கூட்டும் செய்யுற வழக்கம் நிறைய வீடுகள்ல இருக்கு. சிலர் அன்னிக்கு விரதமும் இருப்பாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a grandmother stirring a pot of vegetable kootu in a traditional kitchen at dawn, firewood stove glow"
+  },
+  {
+   "text": "சேந்தனார்னு ஒரு ஏழை விறகு வெட்டி பக்தர். ஒரு நாள் அவர் வீட்டுக்கு ஒரு சிவனடியார் வந்தாரு.",
+   "mood": "calm",
+   "screen": "Medium shot of a poor woodcutter in a humble hut offering a seat to an ash-smeared ascetic, evening lamp light"
+  },
+  {
+   "text": "குடுக்க ஒண்ணும் இல்ல. இருந்த கொஞ்ச அரிசி மாவுல களி செஞ்சு அன்போட குடுத்தாரு.",
+   "mood": "emotional",
+   "screen": "Close-up of the woodcutter's rough hands serving a lump of kali on a leaf, flickering lamp"
+  },
+  {
+   "text": "மறுநாள் காலையில சிதம்பரம் கோவில் கதவு திறந்தப்போ, நடராஜர் முன்னாடி களி சிதறிக் கிடந்துச்சாம்!",
+   "mood": "reveal",
+   "screen": "Medium shot of priests opening the sanctum doors at dawn, surprised to see scattered kali before Nataraja"
+  },
+  {
+   "text": "ராத்திரி வந்தது சிவன் தான்னு அப்போ தான் புரிஞ்சுது. அன்னியில இருந்து திருவாதிரைக்கு களி படைக்கிற வழக்கம்னு சொல்லுவாங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a bronze Nataraja face with a gentle smile, a leaf of kali offered before him, lamp light"
+  },
+  {
+   "text": "அதே திருவிழாவுல தேர் நகராம நின்னப்போ, சேந்தனார் பாடின திருப்பல்லாண்டு கேட்டு தேர் நகர்ந்துச்சுன்னு கதை.",
+   "mood": "action",
+   "screen": "Wide shot of a giant temple chariot stuck in the street, a humble devotee singing with joined hands, crowd watching"
+  },
+  {
+   "text": "யோசிச்சு பாருங்க. பெருமை பிடிச்ச முனிவர்களுக்கு கிடைக்காதது, அன்போட களி குடுத்த ஏழைக்கு கிடைச்சுது.",
+   "mood": "emotional",
+   "screen": "Split composition: proud sages at a fire altar on one side, a humble woodcutter offering kali on the other, warm light"
+  },
+  {
+   "text": "சிவனுக்குப் பிடிச்சது பெரிய யாகம் இல்ல. ஒரு பிடி களியும், ஒரு துளி அன்பும் தான்.",
+   "mood": "reveal",
+   "screen": "Close-up of a single leaf with a small portion of kali before a glowing oil lamp, warm intimate light"
+  },
+  {
+   "text": "தாருகாவனத்துல ஆரம்பிச்ச பாடம் இது தான். சடங்குக்கு மேல அன்பு. கர்வத்துக்கு மேல சரணாகதி.",
+   "mood": "reveal",
+   "screen": "Close-up of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) with lower right hand raised in blessing, soft golden halo"
+  },
+  {
+   "text": "இந்த ஆருத்ரா தரிசனத்துக்கு நீங்க போனாலும் சரி, வீட்டுலயே விளக்கு ஏத்தினாலும் சரி, அந்த தூக்கின பாதத்தை நினைச்சுக்கோங்க.",
+   "mood": "emotional",
+   "screen": "Medium shot of a family lighting an oil lamp before a small Nataraja picture at home at dawn, kolam at the door"
+  },
+  {
+   "text": "எல்லாரும் சேர்ந்து சொல்லுவோம். தென்னாடுடைய சிவனே போற்றி! எந்நாட்டவர்க்கும் இறைவா போற்றி!",
+   "mood": "reveal",
+   "screen": "Wide shot of Nataraja (four-armed Shiva dancing: ash-smeared blue-grey skin, matted locks flying outward with crescent moon and Ganga, damaru drum in upper right hand, flame in upper left hand, lower right hand raised in blessing, lower left arm sweeping toward the raised left foot, right foot on a dwarf, tiger-skin at the waist, ring of fire around him) glowing above the golden roof of the Chidambaram temple at dawn, devotees bowing below"
+  },
+  {
+   "text": "நீங்க சிதம்பரம் போய் ஆருத்ரா தரிசனம் பாத்திருக்கீங்களா? உங்க அனுபவத்தை கமெண்ட்ல சொல்லுங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a devotee with folded hands looking up at the golden roof of the Kanaka Sabha, morning light"
+  },
+  {
+   "text": "அடுத்த வீடியோவில, திருவண்ணாமலை அண்ணாமலையார் எவ்வாறு தோன்றினார்னு பாக்கப் போறோம்.",
+   "mood": "suspense",
+   "screen": "Wide shot of Arunachala hill at night with a huge flame on its summit, devotees walking around it carrying lamps"
+  }
+ ]
+}

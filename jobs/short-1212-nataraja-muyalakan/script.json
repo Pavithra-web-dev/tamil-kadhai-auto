@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "சிவன் கதைகள்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "நடராஜர் சிலையை உத்து பாருங்க. அவர் காலுக்கு கீழே ஒரு குள்ளன். அவன் யாரு? ஏன் அங்க இருக்கான்?",
+   "mood": "suspense",
+   "screen": "Close-up of a bronze Nataraja statue's right foot pressing on Muyalakan: small dark dwarf with a scowling face and curly hair, temple oil lamps flickering, dark background"
+  },
+  {
+   "text": "பலர் அவனை ஒரு சாதாரண அசுரன்னு நினைக்கிறாங்க. ஆனா அவன் கதை வேற.",
+   "mood": "calm",
+   "screen": "Wide shot of devotees in a dim stone temple hall looking at a bronze Nataraja in a ring of fire, warm lamp glow"
+  },
+  {
+   "text": "தாருகாவனத்துல சில முனிவர்கள் இருந்தாங்க. யாகம் மட்டும் போதும், கடவுளே தேவையில்லைன்னு அவங்களுக்கு கர்வம்.",
+   "mood": "calm",
+   "screen": "Proud bearded sages with sacred threads sitting around a large fire altar in a dense forest hermitage, smoky afternoon, wide shot"
+  },
+  {
+   "text": "அவங்க கர்வத்தை அடக்க சிவன் பிக்ஷாடனரா வந்தாரு. கோபத்துல முனிவர்கள் அவரை அழிக்க ஒரு யாகம் பண்ணாங்க.",
+   "mood": "suspense",
+   "screen": "Shiva: blue-grey ascetic with matted locks, crescent moon, third eye, serene face, soft golden halo as a wandering mendicant with a begging bowl walking through the forest while angry sages pour offerings into a roaring fire, dusk, medium shot"
+  },
+  {
+   "text": "யாக நெருப்புல இருந்து ஒரு புலி பாய்ஞ்சு வந்துச்சு. சிவன் அதோட தோலையே உடையா கட்டிக்கிட்டாரு.",
+   "mood": "action",
+   "screen": "A tiger leaping out of the sacrificial fire at Shiva: blue-grey ascetic with matted locks, crescent moon, third eye, serene face, soft golden halo, flames and sparks, dynamic low angle action shot"
+  },
+  {
+   "text": "பாம்பு வந்துச்சு. அது அவர் கழுத்துல ஆபரணமா ஆச்சு. மான் வந்துச்சு, அது அவர் கையில அடங்கிச்சு.",
+   "mood": "action",
+   "screen": "Shiva: blue-grey ascetic with matted locks, crescent moon, third eye, serene face, soft golden halo wearing a tiger skin, a cobra coiled around his neck, a small deer leaping on his raised hand, forest fire-lit night, medium shot"
+  },
+  {
+   "text": "கடைசியா ஒரு குள்ளன் வந்தான். அவன் பேரு முயலகன். அபஸ்மாரன்னும் சொல்லுவாங்க.",
+   "mood": "suspense",
+   "screen": "Muyalakan: small dark dwarf with a scowling face and curly hair crawling out of the smoke of the fire altar, glaring, eerie red light, low angle close-up"
+  },
+  {
+   "text": "சிவன் அவனை கொல்லல. வலது காலால அவன் முதுகுல மிதிச்சு நின்னு, ஆனந்த தாண்டவம் ஆடினாரு.",
+   "mood": "reveal",
+   "screen": "Shiva: blue-grey ascetic with matted locks, crescent moon, third eye, serene face, soft golden halo dancing as Nataraja with four arms, damaru and fire in his hands, right foot pressing on Muyalakan: small dark dwarf with a scowling face and curly hair, left foot raised, ring of flames, wide shot"
+  },
+  {
+   "text": "முயலகன்னா அறியாமை. நம்ம மனசுக்குள்ள இருக்கிற மறதி, ஆணவம்.",
+   "mood": "reveal",
+   "screen": "A dark shadowy dwarf shape inside the silhouette of a meditating man's chest, symbolic, deep blue and gold light, close-up"
+  },
+  {
+   "text": "அதை முழுசா ஒழிக்க முடியாது, காலுக்கு கீழே அடக்கி தான் வைக்கணும்னு இந்த உருவம் சொல்லுதுன்னு பெரியவங்க சொல்லுவாங்க.",
+   "mood": "emotional",
+   "screen": "An old grandmother explaining to a child in front of a small bronze Nataraja in a home prayer room, oil lamp glow, medium shot"
+  },
+  {
+   "text": "அடுத்த தடவை நடராஜரை பார்த்தா, அவர் காலுக்கு கீழே பாருங்க. சிதம்பரம் முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "The golden roof of the Chidambaram temple hall at dawn with a lamp-lit Nataraja inside, wide shot, soft golden halo"
+  }
+ ]
+}

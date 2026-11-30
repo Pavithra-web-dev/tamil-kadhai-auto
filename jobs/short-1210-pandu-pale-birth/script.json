@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "மகாபாரதம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "ஹஸ்தினாபுரத்தோட ராஜா பாண்டு. ஆனா அவன் ஏன் வெளிறிப்போன நிறத்துல பிறந்தான்?",
+   "mood": "suspense",
+   "screen": "Pandu: fair, pale-skinned young king with a golden crown and bow seated on a throne in a grand palace hall, pale skin glowing in lamplight, low angle close-up"
+  },
+  {
+   "text": "திருதராஷ்டிரன் கண் தெரியாம பிறந்தான்னு எல்லாருக்கும் தெரியும். ஆனா அவன் தம்பி கதை பலருக்கு தெரியாது.",
+   "mood": "calm",
+   "screen": "Two young princes side by side in a palace courtyard, one blind with closed eyes holding a mace, the other pale-skinned holding a bow, morning light, medium shot"
+  },
+  {
+   "text": "விசித்திரவீரியன் பிள்ளை இல்லாம இறந்துட்டான். ஹஸ்தினாபுரத்துக்கு வாரிசே இல்ல.",
+   "mood": "emotional",
+   "screen": "An empty golden throne in a dim palace hall, a funeral lamp burning beside it, wide shot, sorrowful dusk light"
+  },
+  {
+   "text": "ராஜமாதா சத்தியவதி தன் மகன் வியாசரை கூப்பிட்டாங்க. நியோக முறைப்படி வாரிசு குடுக்க.",
+   "mood": "calm",
+   "screen": "Satyavati: dignified middle-aged queen mother in a white-and-gold sari with folded hands praying before an altar at night, calling her son, oil-lamp glow, medium shot"
+  },
+  {
+   "text": "வியாசர் காட்டுல தவம் பண்ணவர். சடைமுடி, கருத்த உடம்பு, எரியற மாதிரி கண்கள்.",
+   "mood": "suspense",
+   "screen": "Vyasa: dark-skinned ascetic sage, huge matted locks, long wild beard, deer-skin, blazing eyes walking out of a dark forest toward the palace, wide low-angle shot, stormy evening"
+  },
+  {
+   "text": "முதல் ராணி அம்பிகா அவரை பார்த்ததும் பயந்து கண்ணை மூடிக்கிட்டா. அதனால தான் திருதராஷ்டிரன் குருடனா பிறந்தான்.",
+   "mood": "emotional",
+   "screen": "Ambika: young queen in a deep-blue silk sari and gold jewellery shutting her eyes tight in fear in a lamp-lit bedchamber, close-up on her face"
+  },
+  {
+   "text": "அடுத்தது இளைய ராணி அம்பாலிகா. கண்ணை மட்டும் மூடக்கூடாதுன்னு அவளுக்கு சொல்லியிருந்தாங்க.",
+   "mood": "suspense",
+   "screen": "Ambalika: young queen in a pale-green silk sari and gold jewellery waiting nervously on a bed in a lamp-lit chamber, the door slowly opening, medium shot"
+  },
+  {
+   "text": "அவ கண்ணை மூடல. ஆனா வியாசரை பார்த்த பயத்துல அவ முகமே வெளுத்துப்போச்சு.",
+   "mood": "reveal",
+   "screen": "Close-up of Ambalika: young queen in a pale-green silk sari and gold jewellery with wide eyes, her face turning pale white with fear, cold bluish lamp light"
+  },
+  {
+   "text": "வியாசர் சொன்னாரு. நீ வெளிறிப்போனதால, உன் மகனும் வெளிறிய நிறத்தோட பிறப்பான். அவன் பேரே பாண்டு.",
+   "mood": "reveal",
+   "screen": "Vyasa: dark-skinned ascetic sage, huge matted locks, long wild beard, deer-skin, blazing eyes standing in the doorway speaking gravely to Satyavati: dignified middle-aged queen mother in a white-and-gold sari, deep shadows, medium shot"
+  },
+  {
+   "text": "பாண்டுன்னா வெளிறிய நிறம்னு அர்த்தம். ஆனா அந்த பாண்டு தான் பின்னாடி பல நாடுகளை ஜெயிச்ச பெரிய வீரன் ஆனான்.",
+   "mood": "action",
+   "screen": "Pandu: fair, pale-skinned young king with a golden crown and bow leading an army on a chariot across plains with raised banners, golden dawn, wide action shot"
+  },
+  {
+   "text": "ஒரு நொடி பயம், ஒரு பிறவி முழுக்க அடையாளம். அந்த இரவோட முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Ambalika: young queen in a pale-green silk sari and gold jewellery holding her newborn pale baby in a palace chamber, soft warm lamp light, gentle close-up"
+  }
+ ]
+}

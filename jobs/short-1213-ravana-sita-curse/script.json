@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "ராமாயணம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "ராவணன் சீதைக்கு 12 மாசம் கெடு குடுத்தான். அவ்வளவு பலம் இருந்தும், ஏன் அவளை பலவந்தமா தொடவே இல்ல?",
+   "mood": "suspense",
+   "screen": "Ravana: huge ten-headed demon king, dark skin, golden crowns, red silk, heavy gold ornaments towering over Sita: gentle princess in a faded yellow sari, sitting under an ashoka tree, sorrowful eyes in the Ashoka grove at night, torchlight, low angle wide shot"
+  },
+  {
+   "text": "பலர் சொல்லுவாங்க, ராவணன் சீதையை மதிச்சான்னு. ஆனா வால்மீகி சொல்ற காரணம் வேற.",
+   "mood": "calm",
+   "screen": "Sage Valmiki, white-bearded, writing on palm leaves by a river hermitage, soft morning light, medium shot"
+  },
+  {
+   "text": "உத்தர காண்டத்துல ஒரு கதை வருது. உலகத்தை ஜெயிக்க போன ராவணன், கைலாச மலை பக்கத்துல படையோட தங்கியிருந்தான்.",
+   "mood": "calm",
+   "screen": "Ravana: huge ten-headed demon king, dark skin, golden crowns, red silk, heavy gold ornaments's army camped at the foot of snowy Mount Kailash under a full moon, wide establishing shot"
+  },
+  {
+   "text": "அந்த ராத்திரி அப்சரஸ் ரம்பை அந்த வழியா போனா. குபேரன் மகன் நளகூபரனை பார்க்க.",
+   "mood": "suspense",
+   "screen": "Rambha: radiant celestial dancer in shimmering pink silk and jewels walking along a moonlit mountain path, silver moonlight, medium shot from the side"
+  },
+  {
+   "text": "நான் உங்க மருமகள் மாதிரின்னு அவ கெஞ்சினா. ராவணன் கேக்கல. அவளை பலவந்தப்படுத்தினான்.",
+   "mood": "emotional",
+   "screen": "Rambha: radiant celestial dancer in shimmering pink silk and jewels pleading with folded hands, frightened, as the huge shadow of Ravana falls over her, moonlit night, close-up on her face"
+  },
+  {
+   "text": "அழுதுகிட்டே ரம்பை நளகூபரன் கிட்ட போய் நடந்ததை சொன்னா. நளகூபரன் கையில தண்ணி எடுத்தான்.",
+   "mood": "action",
+   "screen": "Nalakubara: young handsome yaksha prince in gold and white, glowing standing in fury, taking water in his palm, Rambha: radiant celestial dancer in shimmering pink silk and jewels weeping at his feet, glowing celestial palace at night, medium shot"
+  },
+  {
+   "text": "சாபம் குடுத்தான். இனிமே விருப்பம் இல்லாத எந்த பெண்ணை இவன் தொட்டாலும், இவன் தலை ஏழு துண்டா சிதறும்.",
+   "mood": "reveal",
+   "screen": "Close-up of Nalakubara: young handsome yaksha prince in gold and white, glowing cursing with blazing eyes, water dripping from his raised hand, lightning behind him"
+  },
+  {
+   "text": "அந்த சாபத்துக்கு அப்புறம், விருப்பம் இல்லாத பெண்களை ராவணன் தொடவே பயந்தான்னு வால்மீகி சொல்றாரு.",
+   "mood": "suspense",
+   "screen": "Ravana: huge ten-headed demon king, dark skin, golden crowns, red silk, heavy gold ornaments sitting alone on his throne in Lanka, brooding, deep red shadows, close-up on his central face"
+  },
+  {
+   "text": "யுத்த காண்டத்துல ராவணனே ஒத்துக்கிறான். புஞ்சிகஸ்தலைக்கு செஞ்ச தப்புக்கு பிரம்மாவும் இதே மாதிரி சாபம் குடுத்தாருன்னு.",
+   "mood": "reveal",
+   "screen": "Ravana: huge ten-headed demon king, dark skin, golden crowns, red silk, heavy gold ornaments speaking to his ministers in a golden council hall of Lanka, torchlight, medium shot"
+  },
+  {
+   "text": "அதனால தான் சீதையை மிரட்டினான், கெஞ்சினான், கெடு வச்சான். ஆனா தொட தைரியம் இல்ல.",
+   "mood": "emotional",
+   "screen": "Sita: gentle princess in a faded yellow sari, sitting under an ashoka tree, sorrowful eyes turning her face away as Ravana threatens her with a raised sword, demon guards around, torchlit grove, medium shot"
+  },
+  {
+   "text": "சீதையை காப்பாத்தினது ராவணனோட நல்ல மனசு இல்ல. அவன் செஞ்ச பழைய பாவம் தான். முழு கதைகள் channel-ல இருக்கு.",
+   "mood": "reveal",
+   "screen": "Sita: gentle princess in a faded yellow sari, sitting under an ashoka tree, sorrowful eyes praying alone under the ashoka tree at dawn, a soft golden halo around her, wide shot"
+  }
+ ]
+}

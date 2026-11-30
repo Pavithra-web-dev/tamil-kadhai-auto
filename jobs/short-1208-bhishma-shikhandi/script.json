@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "மகாபாரதம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "பீஷ்மர் யாருக்கும் தோக்காதவர். ஆனா சிகண்டி முன்னாடி வந்ததும், ஏன் வில்லை கீழே போட்டாரு?",
+   "mood": "suspense",
+   "screen": "Bhishma: tall elderly warrior, long flowing white hair and beard, white silk robes over silver armour, a great bow, lowering his great bow on his chariot as a warrior faces him across the Kurukshetra battlefield, dusty golden afternoon, low angle close-up on his calm face"
+  },
+  {
+   "text": "எல்லாரும் நினைக்கிறது, அர்ஜுனன் தான் பீஷ்மரை ஜெயிச்சான்னு. ஆனா கதை அது இல்ல.",
+   "mood": "calm",
+   "screen": "Arjuna: young dark-skinned archer, bronze armour, peacock-feather crest, the Gandiva bow drawing his bow on a chariot, wide shot of a vast battlefield with banners and dust, morning light"
+  },
+  {
+   "text": "பீஷ்மருக்கு அவர் அப்பா சந்தனு ஒரு வரம் குடுத்தாரு. அவரா விரும்பினா தான் அவருக்கு சாவு வரும்.",
+   "mood": "calm",
+   "screen": "Old king Shantanu in a golden crown blessing young Bhishma kneeling before him in a palace hall, oil-lamp glow, medium shot"
+  },
+  {
+   "text": "அதனால ஒன்பது நாள் குருக்ஷேத்திரத்துல பாண்டவர் படை அவர் முன்னாடி சிதறி ஓடுச்சு.",
+   "mood": "action",
+   "screen": "Bhishma: tall elderly warrior, long flowing white hair and beard, white silk robes over silver armour, a great bow on his chariot shooting a storm of arrows, soldiers fleeing in panic, wide action shot, stormy dusk sky"
+  },
+  {
+   "text": "ஒன்பதாம் நாள் ராத்திரி, தர்மனே அவர் கூடாரத்துக்கு போய் கேட்டாரு. உங்களை எப்படி ஜெயிக்கிறது தாத்தா?",
+   "mood": "emotional",
+   "screen": "Yudhishthira: calm bearded king, simple cream robes, a crown, gentle eyes bowing with folded hands before Bhishma: tall elderly warrior, long flowing white hair and beard, white silk robes over silver armour, a great bow seated inside a war tent at night, single oil lamp, medium shot"
+  },
+  {
+   "text": "பீஷ்மர் சொன்னாரு. பெண்ணா பிறந்தவங்க முன்னாடி நான் ஆயுதம் தூக்க மாட்டேன். அது என் சபதம்.",
+   "mood": "reveal",
+   "screen": "Close-up of Bhishma: tall elderly warrior, long flowing white hair and beard, white silk robes over silver armour, a great bow speaking softly in the tent, lamp light on one side of his face, deep shadows"
+  },
+  {
+   "text": "சிகண்டி பெண்ணா தான் பிறந்தாரு. அதுவும் முன் ஜென்மத்துல அவர் யாரு தெரியுமா? அம்பை!",
+   "mood": "reveal",
+   "screen": "Split image: Shikhandi: lean young warrior with a fierce face, long hair tied up, bronze armour, red sash on one side and the ghostly image of Amba: young princess in a torn maroon sari, long loose hair, eyes burning with grief glowing behind him, dark background, dramatic rim light"
+  },
+  {
+   "text": "பீஷ்மரால வாழ்க்கையே போன அம்பை, அவரை பழி வாங்கணும்னு தவம் பண்ணி, மறுபடியும் பிறந்தா.",
+   "mood": "emotional",
+   "screen": "Amba: young princess in a torn maroon sari, long loose hair, eyes burning with grief doing fierce penance alone on a Himalayan rock, wind blowing her hair, misty cold dawn, wide shot"
+  },
+  {
+   "text": "பத்தாம் நாள், சிகண்டியை முன்னாடி நிறுத்தி, பின்னாடி இருந்து அர்ஜுனன் அம்பு மழை பொழிஞ்சான்.",
+   "mood": "action",
+   "screen": "Shikhandi: lean young warrior with a fierce face, long hair tied up, bronze armour, red sash standing at the front of a chariot while Arjuna: young dark-skinned archer, bronze armour, peacock-feather crest, the Gandiva bow shoots from behind him, arrows flying toward Bhishma, fiery sunset, low angle"
+  },
+  {
+   "text": "அம்புகள் உடம்பை துளைச்சப்போ பீஷ்மர் சிரிச்சாரு. இது சிகண்டியோட அம்பு இல்ல, என் அர்ஜுனனோடது.",
+   "mood": "emotional",
+   "screen": "Bhishma: tall elderly warrior, long flowing white hair and beard, white silk robes over silver armour, a great bow pierced by many arrows, smiling faintly as he looks toward Arjuna, golden dust, close-up"
+  },
+  {
+   "text": "அவரை வீழ்த்தினது அம்பு இல்ல. தன் வார்த்தையை கடைசி வரை காப்பாத்தினது தான். அம்பையோட முழு கதை channel-ல இருக்கு.",
+   "mood": "reveal",
+   "screen": "Bhishma: tall elderly warrior, long flowing white hair and beard, white silk robes over silver armour, a great bow lying on a bed of arrows on the battlefield at twilight, warriors kneeling around him, wide shot, soft golden halo of light"
+  }
+ ]
+}

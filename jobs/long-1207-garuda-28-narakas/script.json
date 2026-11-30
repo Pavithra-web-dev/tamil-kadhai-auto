@@ -1,0 +1,907 @@
+{
+ "format": "long",
+ "series": "கருட புராணம் • Part 2",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "சாகுறதுக்கு முன்னாடி நீங்க ஒண்ணு தெரிஞ்சுக்கணும்: இந்த 28 நரகங்கள்ல, நீங்க சொன்ன பொய்க்கு காத்திருக்கிறது எது?",
+   "mood": "suspense",
+   "screen": "Extreme wide shot of a vast red-black underworld with twenty-eight glowing pits stretching to the horizon, a sinner's soul (a translucent pale-blue ghostly human figure) standing small at the edge, smoky crimson light, low angle",
+   "chapter": "நரகத்தின் வாசல்"
+  },
+  {
+   "text": "ஒரு மலை உச்சியிலிருந்து ஒருத்தனை தலைகீழா தள்ளுறாங்க. உடம்பு சிதறுது. ஆனா அவன் சாகல. மறுபடியும் மேல தூக்குறாங்க.",
+   "mood": "reveal",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) hurling a sinner's soul (a translucent pale-blue ghostly human figure) head-first off a towering black cliff toward stony ground that shines like still water, stormy dusk, dramatic high angle"
+  },
+  {
+   "text": "இந்த வீடியோவில, பாகவத புராணம் பெயர் சொல்லி விவரிக்கிற 28 நரகங்களையும், ஒவ்வொண்ணுக்கும் என்ன பாவம், என்ன தண்டனைன்னு பார்க்கப் போறோம்.",
+   "mood": "calm",
+   "screen": "Wide shot of an old palm-leaf manuscript opened on a wooden stand beside a brass oil lamp, faint images of flames rising from its pages, warm lamp glow"
+  },
+  {
+   "text": "போன பகுதியில ஆன்மாவோட பயணத்தை பார்த்தோம். மூச்சு நின்ன அந்த நொடியில, யமதூதர்கள் வந்து நின்னாங்க.",
+   "mood": "emotional",
+   "screen": "Medium shot of Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) appearing beside a dying old man's bed in a village house, oil lamp flickering, family weeping"
+  },
+  {
+   "text": "பத்து நாள் பிண்டத்துல அந்த ஆன்மாவுக்கு ஒரு புது உடம்பு உருவாச்சு. பதிமூணாம் நாள், யமலோகத்துக்கு பயணம் ஆரம்பிச்சுது.",
+   "mood": "calm",
+   "screen": "Medium shot of Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) leading a sinner's soul (a translucent pale-blue ghostly human figure) away from a village cremation ground at dawn, family members offering rice balls by a river in the background"
+  },
+  {
+   "text": "பதினாறு நகரங்களை கடந்து, வைதரணி நதியை தாண்டி, கடைசியா யமனோட சபைக்கு வந்து நின்னுச்சு அந்த ஆன்மா.",
+   "mood": "emotional",
+   "screen": "Wide shot of a sinner's soul (a translucent pale-blue ghostly human figure) kneeling before the throne of Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand) in a vast dark-stone hall lit by fire torches, Chitragupta (calm elderly scribe with a white beard, saffron turban, writing on a long palm-leaf scroll with a stylus) writing beside the throne"
+  },
+  {
+   "text": "சித்திரகுப்தன் கணக்கை படிச்சாரு. யமன் தீர்ப்பு சொன்னாரு. அதுக்கு அப்புறம் தான் கேள்வி: அந்த ஆன்மா எங்க போகுது?",
+   "mood": "suspense",
+   "screen": "Close-up of Chitragupta (calm elderly scribe with a white beard, saffron turban, writing on a long palm-leaf scroll with a stylus) reading aloud from the palm-leaf scroll, firelight on his face, Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand) blurred in the background raising one hand"
+  },
+  {
+   "text": "இன்னைக்கு நாம போகப்போறது, யமனோட சபைக்கு அப்புறம் இருக்கிற அந்த இடத்துக்கு. நரகம். கேக்கவே நடுங்குதில்ல?",
+   "mood": "suspense",
+   "screen": "Wide shot of Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) dragging a sinner's soul (a translucent pale-blue ghostly human figure) through a massive iron gate wreathed in flames, smoke billowing, low angle"
+  },
+  {
+   "text": "ஆனா கடைசி வரைக்கும் இருங்க. இந்த நரகங்களை கேட்ட ஒரு மகாராஜா, ஒரு கேள்வி கேட்டாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of King Parikshit (middle-aged king in simple white robes, no crown, hands folded) with tears in his eyes, sitting on the bank of the Ganga at dusk, lamp light flickering"
+  },
+  {
+   "text": "அந்த கேள்விக்கு கிடைச்ச பதில் தான், இந்த முழு கதையோட அர்த்தமே.",
+   "mood": "calm",
+   "screen": "Wide shot of the Ganga river at dusk with hundreds of sages seated on the bank, a single oil lamp floating on the water"
+  },
+  {
+   "text": "நரகங்களுக்குள்ள போறதுக்கு முன்னாடி, இந்த கதை எங்கிருந்து வருதுன்னு ஒரு விஷயம் தெளிவா சொல்லிடறேன்.",
+   "mood": "calm",
+   "screen": "Medium shot of an elderly storyteller's hands turning palm-leaf pages in a temple corridor, soft morning light",
+   "chapter": "28 நரகங்கள் எங்கிருந்து வருது?"
+  },
+  {
+   "text": "இந்த 28 நரகங்களோட பட்டியல் பாகவத புராணத்துல விரிவா வருது; கருட புராணமும் இதே மாதிரி தண்டனைகளை சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Split composition: on the left the Bhagavata Purana manuscript glowing gold, on the right Garuda (giant eagle-man with golden feathers, red beak, folded wings, jewelled crown) bowing before Lord Vishnu (blue-skinned, four arms, yellow silk, golden crown, conch and discus), divine light between them"
+  },
+  {
+   "text": "பாகவதம் ஐந்தாவது ஸ்கந்தம், இருபத்தாறாவது அத்தியாயம். அங்க சுக முனிவர் இதை பரீட்சித்து மகாராஜாவுக்கு சொல்றாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of Sage Shuka (young radiant sage, bare-chested, long matted hair, calm glowing eyes) seated on a deerskin under a banyan tree by the Ganga, King Parikshit (middle-aged king in simple white robes, no crown, hands folded) sitting before him, sages listening, golden afternoon light"
+  },
+  {
+   "text": "கருட புராணத்துல, இதே மாதிரி தண்டனைகளை மகாவிஷ்ணு கருடனுக்கு சொல்றாரு. ரெண்டும் ஒரே உண்மையை தான் பேசுது.",
+   "mood": "calm",
+   "screen": "Medium shot of Lord Vishnu (blue-skinned, four arms, yellow silk, golden crown, conch and discus) seated on a lotus throne speaking to Garuda (giant eagle-man with golden feathers, red beak, folded wings, jewelled crown) who listens with folded hands, celestial clouds, soft halo"
+  },
+  {
+   "text": "கருட புராணத்திலயும் ரௌரவம், தாமிஸ்ரம் மாதிரி சில நரகங்களோட பெயர்கள் வருது. அதனால தான் ரெண்டையும் சேர்த்து பார்க்கிறோம்.",
+   "mood": "calm",
+   "screen": "Medium shot of two palm-leaf manuscripts lying side by side on a red cloth, a brass lamp between them, warm glow"
+  },
+  {
+   "text": "அதுக்கு முன்னாடி பரீட்சித்து ஒரு கேள்வி கேட்டாரு: உலகத்துல ஏன் ஒவ்வொரு உயிரும் ஒவ்வொரு நிலையில இருக்கு?",
+   "mood": "suspense",
+   "screen": "Medium shot of King Parikshit (middle-aged king in simple white robes, no crown, hands folded) gesturing toward a crowd of rich and poor people on a riverbank, Sage Shuka (young radiant sage, bare-chested, long matted hair, calm glowing eyes) listening calmly, afternoon light"
+  },
+  {
+   "text": "சுகர் சொன்னாரு: ஒவ்வொருத்தரோட குணமும் செயலும் வேற வேற. அதனால அவங்க போய் சேர்ற இடமும் வேற வேற.",
+   "mood": "calm",
+   "screen": "Close-up of Sage Shuka (young radiant sage, bare-chested, long matted hair, calm glowing eyes) speaking with one finger raised, three faint flames of white, red and black hovering beside him"
+  },
+  {
+   "text": "சரி, இந்த நரகங்கள் எங்க இருக்கு? பரீட்சித்து கேட்டாரு. சுகர் சொன்னாரு:",
+   "mood": "suspense",
+   "screen": "Close-up of King Parikshit (middle-aged king in simple white robes, no crown, hands folded) leaning forward with a worried expression, firelight from a sacred fire on his face"
+  },
+  {
+   "text": "மூணு உலகங்களுக்கும் நடுவுல, தெற்கு திசையில, பூமிக்கு கீழ, கர்ப்போதக கடலுக்கு மேல அந்த இடம் இருக்கு.",
+   "mood": "reveal",
+   "screen": "Cosmic wide view: Earth floating above a dark ocean, a shadowy realm glowing red below it toward the south, stars all around, mythic map style"
+  },
+  {
+   "text": "அங்க தான் பித்ருக்களும் இருக்காங்க. அங்க ஆட்சி செய்யறவர், சூரியனோட மகன், யம தர்மராஜா.",
+   "mood": "calm",
+   "screen": "Medium shot of Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand, riding a huge black buffalo) entering a misty gateway of black stone, ancestors in white robes bowing on both sides, pale silver light"
+  },
+  {
+   "text": "ஒருத்தர் இறந்ததும், யமதூதர்கள் அவரை யமன் முன்னாடி கொண்டு வந்து நிறுத்துறாங்க. அவரோட கர்மத்தை பார்த்து யமன் தண்டனை சொல்றாரு.",
+   "mood": "suspense",
+   "screen": "Wide shot of Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) leading a line of ghostly souls in chains before the throne of Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand), Chitragupta (calm elderly scribe with a white beard, saffron turban, writing on a long palm-leaf scroll with a stylus) reading the scroll, torchlight"
+  },
+  {
+   "text": "யமன் கோபக்காரன் இல்ல. தர்மத்தை மீறாம, ஒவ்வொருத்தருக்கும் அவங்க செஞ்சதுக்கு ஏத்த பலனை கொடுக்கிறவரு.",
+   "mood": "emotional",
+   "screen": "Close-up of the stern but calm face of Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand), eyes steady, a small flame reflected in them, dark background"
+  },
+  {
+   "text": "நரகங்கள் நூற்றுக்கணக்குல இருக்குன்னு சொல்லுது பாகவதம். அதுல முக்கியமான இருபத்தெட்டை மட்டும் பெயர் சொல்லி சொல்லுது.",
+   "mood": "suspense",
+   "screen": "High-angle wide shot of countless glowing pits in the underworld, twenty-eight of them larger and brighter, smoke drifting, red light"
+  },
+  {
+   "text": "ஒவ்வொரு தண்டனையும், அந்த பாவத்தோட நிழல் மாதிரி இருக்கு. அதை கவனிச்சு பாருங்க.",
+   "mood": "reveal",
+   "screen": "A sinner's long shadow on a stone wall turning into the shape of a flame-wreathed hell gate, torchlight, dramatic side angle"
+  },
+  {
+   "text": "சரி, இப்போ உள்ள போவோம். முதல் நரகம், தாமிஸ்ரம். தாமிஸ்ரம்னா அடர்ந்த இருட்டு.",
+   "mood": "suspense",
+   "screen": "Wide shot of a pitch-black pit with only a faint ring of red light at its edge, Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) standing above it, smoke rising",
+   "chapter": "இருளும் ருரு மிருகங்களும்"
+  },
+  {
+   "text": "அடுத்தவங்க சொத்தை, அடுத்தவங்க மனைவியை, அடுத்தவங்க குழந்தைகளை அபகரிச்சவன் இங்க போறான்.",
+   "mood": "calm",
+   "screen": "Medium shot of a greedy man in rich robes sneaking gold coins and jewels out of a sleeping family's house at night, oil-lamp glow"
+  },
+  {
+   "text": "யமதூதர்கள் காலக்கயிறால அவனை கட்டி, அந்த இருட்டு குழிக்குள்ள தூக்கி வீசுறாங்க.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) binding a sinner's soul (a translucent pale-blue ghostly human figure) with a glowing black rope and throwing him down into darkness, motion blur, low angle"
+  },
+  {
+   "text": "பூமியில அடுத்தவன் சொத்துல சுகமா வாழ்ந்தான். இங்க அவனுக்கு ஒரு பருக்கை கூட கிடைக்காது.",
+   "mood": "reveal",
+   "screen": "Close-up of an empty cracked clay bowl on black stone in a dark pit, faint red light from above"
+  },
+  {
+   "text": "அங்க சாப்பாடு இல்ல. தண்ணி இல்ல. தடியால அடிக்கிறாங்க. பசியிலயும் பயத்துலயும் அவன் மயங்கி விழுறான்.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) curled on the floor of a dark pit, faint red light on his hollow face, cracked lips"
+  },
+  {
+   "text": "ஆனா இதுக்கு அடுத்த நரகம், இதை விடவும் ஆழமான, இன்னும் பயங்கரமான இருட்டு.",
+   "mood": "calm",
+   "screen": "Wide shot of Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) leading a sinner's soul (a translucent pale-blue ghostly human figure) down a narrow stone stairway that disappears into blackness, a single torch"
+  },
+  {
+   "text": "ரெண்டாவது நரகம், அந்ததாமிஸ்ரம். பேரே சொல்லுது, குருட்டு இருட்டு. இருட்டுக்கும் மேல இருட்டு.",
+   "mood": "suspense",
+   "screen": "Extreme wide shot of an endless void of total darkness with a single tiny pale-blue ghostly figure falling into it"
+  },
+  {
+   "text": "ஒருத்தனை ஏமாத்தி, அவனோட மனைவியையும் சொத்தையும் அனுபவிச்சவனுக்கு இந்த தண்டனை.",
+   "mood": "calm",
+   "screen": "Medium shot of a smiling deceitful man shaking hands with a trusting friend while hiding a dagger behind his back, palace courtyard, evening light"
+  },
+  {
+   "text": "நம்பின ஒருத்தரோட முதுகுல குத்தறது. இதைவிட பெரிய இருட்டு வேற என்ன இருக்க முடியும், சொல்லுங்க?",
+   "mood": "suspense",
+   "screen": "Close-up of a betrayed husband discovering the truth, his face half in shadow, lamp light trembling"
+  },
+  {
+   "text": "அங்க போனதும் அவனுக்கு கண்ணும் தெரியாது, புத்தியும் வேலை செய்யாது. வலி தாங்காம நினைவே போயிடுது.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) with clouded white eyes, hands reaching blindly in thick darkness, faint blue rim light"
+  },
+  {
+   "text": "அடிவேர்ல வெட்டின மரம் மாதிரி அவன் சாய்ஞ்சு விழுறான்னு பாகவதம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Wide shot of a huge tree cut at its root crashing down in a dark forest, silhouette of a falling ghostly figure beside it, moonless night"
+  },
+  {
+   "text": "பாருங்க, ரெண்டுமே திருட்டு தான். ஆனா ஏமாத்தி செஞ்சவனுக்கு இருட்டு இன்னும் அதிகம்.",
+   "mood": "calm",
+   "screen": "Medium shot of Chitragupta (calm elderly scribe with a white beard, saffron turban, writing on a long palm-leaf scroll with a stylus) drawing two lines on his palm-leaf scroll, one darker than the other, torchlight in Yama's hall"
+  },
+  {
+   "text": "மூணாவது நரகம், ரௌரவம். இங்க தான் கதை இன்னும் பயங்கரமா மாறுது.",
+   "mood": "suspense",
+   "screen": "Wide shot of a smoky hell valley filled with shadows of snake-like beasts, Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) guarding the entrance, sulphur-yellow light"
+  },
+  {
+   "text": "தன் உடம்பையும் குடும்பத்தையும் காப்பாத்த, மத்த உயிர்களை கொடுமைப்படுத்தி வாழ்ந்தவன் இங்க வர்றான்.",
+   "mood": "calm",
+   "screen": "Medium shot of a cruel man beating a tied deer and a goat in a village yard to take their flesh and hides, harsh noon sun"
+  },
+  {
+   "text": "அவன் கொடுமைப்படுத்தின அதே உயிர்கள், அங்க ருரு ங்கிற மிருகங்களா பிறந்து காத்திருக்கு.",
+   "mood": "reveal",
+   "screen": "Close-up of glowing eyes of ruru beasts, half-deer half-serpent creatures with fangs, emerging from the smoke, red light"
+  },
+  {
+   "text": "பாம்பை விட கொடூரமான அந்த ருருக்கள், அவனை சுத்தி சுத்தி கடிச்சு வதைக்குது.",
+   "mood": "action",
+   "screen": "a sinner's soul (a translucent pale-blue ghostly human figure) running in panic across a smoky valley as serpent-like ruru beasts circle him, fast motion, low angle"
+  },
+  {
+   "text": "பூமியில அந்த உயிர்கள் அவன் கிட்ட கெஞ்சினது அவனுக்கு கேக்கல. இப்போ அவன் கெஞ்சுறது யாருக்கும் கேக்காது.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) on his knees with hands raised, begging, ruru beasts' shadows looming over him, sulphur-yellow light"
+  },
+  {
+   "text": "நாலாவது நரகம், மகா ரௌரவம். மகான்னா பெரிய. ரௌரவத்தை விட இது இன்னும் பெரிசு.",
+   "mood": "suspense",
+   "screen": "Extreme wide shot of a gigantic crater hell even larger than the last, dark fumes swirling, deep crimson glow"
+  },
+  {
+   "text": "தன் உடம்பை வளர்க்க மட்டுமே மத்தவங்களுக்கு துன்பம் கொடுத்தவனை, க்ரவ்யாதன்னு சொல்ற ருருக்கள் அவன் சதையையே தின்னுது.",
+   "mood": "emotional",
+   "screen": "Medium shot of a sinner's soul (a translucent pale-blue ghostly human figure) curled up and shielding his face as dark ruru beasts close in from all sides, ember light, no gore"
+  },
+  {
+   "text": "அஞ்சாவது நரகம், கும்பீபாகம். கும்பம்னா பானை. இந்த பேரை நிறைய பேரு கேள்விப்பட்டிருப்பீங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of an enormous copper cauldron on a roaring fire in the underworld, Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) feeding the flames, orange light"
+  },
+  {
+   "text": "நாக்கு ருசிக்காக, உயிரோட இருக்கிற மிருகங்களையும் பறவைகளையும் சமைச்ச கொடூரமானவங்க இங்க போறாங்க.",
+   "mood": "suspense",
+   "screen": "Medium shot of a cruel cook dropping a live bird into a boiling pot in a dark kitchen, steam and fire glow, the bird's frightened eye in focus"
+  },
+  {
+   "text": "இப்படிப்பட்டவங்களை ராக்ஷசர்கள் கூட வெறுப்பாங்கன்னு பாகவதம் சொல்லுது. மனுஷனை தின்னுறவங்களே வெறுக்கிற பாவம், யோசிச்சு பாருங்க.",
+   "mood": "reveal",
+   "screen": "Medium shot of fierce rakshasas turning their faces away in disgust from a cruel cook, dark forest, firelight"
+  },
+  {
+   "text": "அவங்க அந்த உயிர்களை எப்படி சமைச்சாங்களோ, அதே மாதிரி யமதூதர்கள் அவங்களை கொதிக்கிற எண்ணெய்ல போட்டு சமைக்கிறாங்க.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) pushing a sinner's soul (a translucent pale-blue ghostly human figure) into the giant cauldron of boiling oil with long iron poles, bubbling surface, fierce firelight"
+  },
+  {
+   "text": "நீங்க கவனிச்சீங்களா? மூணு நரகத்துலயும் பாவம் ஒண்ணு தான்: வாயில்லாத உயிர்களுக்கு கொடுத்த துன்பம்.",
+   "mood": "reveal",
+   "screen": "Close-up of a small frightened deer looking straight at the camera in a misty forest, soft dawn light"
+  },
+  {
+   "text": "அடுத்ததா வர்றது, நெருப்பும் வாளும் சேர்ந்த நரகங்கள். அதுல ஒண்ணு, ஒரு காடு.",
+   "mood": "suspense",
+   "screen": "Wide shot of a dark forest whose leaves gleam like steel blades, faint moonlight glinting on them"
+  },
+  {
+   "text": "ஆறாவது நரகம், காலசூத்திரம். காலம்னா நேரம், சூத்திரம்னா நூல். இதை கேட்டாலே உடம்பு சூடாகும்.",
+   "mood": "suspense",
+   "screen": "Extreme wide shot of a vast flat ground of red-hot copper under a blazing sun, heat haze rising, a lone ghostly figure in the middle",
+   "chapter": "நெருப்பும் வாளும்"
+  },
+  {
+   "text": "வேதம் படிச்சு தர்மத்தோட வாழ்ந்த ஒரு பிராமணனை கொன்ன பாவிக்கு இந்த நரகம்னு பாகவதம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Medium shot of Chitragupta (calm elderly scribe with a white beard, saffron turban, writing on a long palm-leaf scroll with a stylus) pointing to a line on his palm-leaf scroll while Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand) listens gravely, torchlight in the dark hall"
+  },
+  {
+   "text": "அது ஒரு பெரிய செம்பு தரை. கீழ நெருப்பு சுடுது. மேல சூரியன் சுடுது.",
+   "mood": "action",
+   "screen": "Low-angle shot of copper ground glowing orange with flames beneath it and a fierce white sun above, heat waves, harsh light"
+  },
+  {
+   "text": "பசி தாகத்தோட, உள்ளும் வெளியும் எரிஞ்சுக்கிட்டே, அவன் படுத்தும் உட்காந்தும் ஓடியும் தவிக்கிறான்.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) with parched lips staggering on burning copper, sweat-like shimmer, orange light on his face"
+  },
+  {
+   "text": "எவ்வளவு காலம் தெரியுமா? ஒரு மிருகத்தோட உடம்புல எத்தனை முடி இருக்கோ, அத்தனை ஆயிரம் வருஷம்னு பாகவதம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Extreme close-up of the fur of a cow glistening in golden light, each hair visible, soft focus"
+  },
+  {
+   "text": "ஏழாவது நரகம், அசிபத்ரவனம். அசின்னா வாள். பத்ரம்னா இலை. வாள் இலைக்காடு.",
+   "mood": "reveal",
+   "screen": "Wide shot of a forest of tall palm trees whose leaves are sharp gleaming swords, cold blue moonlight"
+  },
+  {
+   "text": "தன்னோட தர்ம வழியை விட்டுட்டு, வேதம் சொல்லாத தவறான வழியில போனவன் இங்க வர்றான்.",
+   "mood": "calm",
+   "screen": "Medium shot of a man in a traveller's robe deliberately leaving a lamp-lit temple path and walking into a dark wilderness, dusk"
+  },
+  {
+   "text": "யமதூதர்கள் சாட்டையால அடிக்க, அவன் அந்த காட்டுக்குள்ள ஓடுறான். ஒவ்வொரு இலையும் அவனை கிழிக்குது.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) cracking whips behind a sinner's soul (a translucent pale-blue ghostly human figure) as he runs through the sword-leaf forest, blades flashing, fast tracking shot"
+  },
+  {
+   "text": "ஐயோ செத்தேன்னு அலறுறான். ஆனா ஒவ்வொரு அடியிலும் விழுறான், எழுந்திருக்கிறான், மறுபடியும் ஓடுறான்.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) fallen on his knees among fallen sword-leaves, crying out, cold blue light"
+  },
+  {
+   "text": "எட்டாவது நரகம், சூகரமுகம். அதாவது பன்றி முகம். இது அதிகாரத்துல இருக்கிறவங்களுக்கான நரகம்.",
+   "mood": "suspense",
+   "screen": "Wide shot of a dark hell chamber with a massive stone press shaped like a boar's head, Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) standing beside it, red light"
+  },
+  {
+   "text": "அப்பாவிக்கு தண்டனை கொடுத்த ராஜாவோ, அதிகாரியோ, இல்ல பிராமணனுக்கு உடல் தண்டனை கொடுத்தவனோ இங்க வர்றான்.",
+   "mood": "calm",
+   "screen": "Medium shot of a cruel king on a throne ordering guards to whip an innocent bound villager, courtyard, harsh daylight"
+  },
+  {
+   "text": "கரும்பை பிழியிற மாதிரி, யமதூதர்கள் அவனை நசுக்குறாங்க. அவன் அலறல் அந்த இடம் முழுக்க கேக்குது.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) turning a giant wooden sugarcane-press wheel with a sinner's soul (a translucent pale-blue ghostly human figure) trapped between the rollers, dramatic low angle, red firelight, no gore"
+  },
+  {
+   "text": "பூமியில அவன் தண்டிச்ச அந்த அப்பாவி எப்படி கதறினானோ, அதே மாதிரி இப்போ இவன் கதறி மயங்கி விழுறான்.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) collapsed beside the great press, eyes closed, faint red light"
+  },
+  {
+   "text": "அதிகாரம் கையில இருக்கும்போது, அப்பாவியை அழ வைக்கிறது எவ்வளவு பெரிய பாவம்னு இது சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Close-up of an innocent villager's tear-stained face looking up, soft dusk light, blurred palace behind him"
+  },
+  {
+   "text": "ஒன்பதாவது நரகம், அந்தகூபம். அந்தம்னா குருடு, கூபம்னா கிணறு. கண்ணே தெரியாத இருட்டு கிணறு.",
+   "mood": "suspense",
+   "screen": "Top-down shot looking into a deep dark well with crawling shapes at the bottom, faint red glow, Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) at the rim",
+   "chapter": "புழுக்களும் கிணறும்"
+  },
+  {
+   "text": "கடவுள் ஒவ்வொரு சின்ன உயிருக்கும் வாழ ஒரு வழி வச்சிருக்காரு. தான் தீங்கு செய்யுறோம்னு கூட அதுக்கு தெரியாது.",
+   "mood": "calm",
+   "screen": "Medium shot of a man idly crushing harmless insects and throwing stones at birds in a peaceful garden, afternoon light"
+  },
+  {
+   "text": "அப்படிப்பட்ட உயிர்களை, தெரிஞ்சே துன்புறுத்தின மனுஷன் தான் இந்த கிணத்துக்குள்ள விழுறான்.",
+   "mood": "suspense",
+   "screen": "Close-up of a man's heavy foot about to crush a line of small ants on a stone path, harsh afternoon light"
+  },
+  {
+   "text": "கிணத்துக்குள்ள மிருகம், பறவை, பாம்பு, கொசு, பேன், புழு, ஈ எல்லாம் சேர்ந்து அவனை கடிக்குது.",
+   "mood": "action",
+   "screen": "a sinner's soul (a translucent pale-blue ghostly human figure) at the bottom of a dark well swarmed by insects, snakes and birds, frantic motion, dim red light"
+  },
+  {
+   "text": "அவன் அடிச்ச அதே மாதிரியான சின்ன உயிர்கள் தான் அங்க அவனை சுத்தி வருது. அவனால எங்கயும் ஒளிய முடியாது.",
+   "mood": "reveal",
+   "screen": "Close-up of countless tiny glowing eyes surrounding a cowering ghostly figure in the dark well"
+  },
+  {
+   "text": "ராத்திரியும் தூக்கம் இல்ல, பகல்லயும் ஓய்வு இல்ல. இருட்டுல அலைஞ்சுக்கிட்டே இருக்கான்.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure)'s exhausted face in near darkness, eyes wide open, a few fireflies of red light around"
+  },
+  {
+   "text": "பத்தாவது நரகம், க்ருமிபோஜனம். க்ருமின்னா புழு. புழுவை தின்னும் நரகம்.",
+   "mood": "suspense",
+   "screen": "Wide shot of a vast murky lake writhing with worms under a sickly green sky, smoke on the surface"
+  },
+  {
+   "text": "விருந்தாளிக்கும், பெரியவங்களுக்கும், குழந்தைகளுக்கும் கொடுக்காம, கடவுளுக்கும் படைக்காம, தான் மட்டும் சாப்பிட்டவன் இங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a rich man eating a lavish feast alone behind closed doors while a hungry old guest and children wait outside, lamp light"
+  },
+  {
+   "text": "பாகவதம் அவனை காக்கா மாதிரின்னு சொல்லுது. லட்சம் யோஜனை அகலமான, புழு நிறைஞ்ச ஒரு ஏரியில அவனை போடுறாங்க.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) tossing a sinner's soul (a translucent pale-blue ghostly human figure) into the worm-filled lake, splash frozen mid-air, sickly green light, wide angle"
+  },
+  {
+   "text": "அங்க அவனே ஒரு புழுவா மாறுறான். மத்த புழுக்களை அவன் திங்கிறான், அவனை மத்த புழுக்கள் திங்குது.",
+   "mood": "reveal",
+   "screen": "Close-up of the murky lake surface where a pale-blue ghostly face dissolves into the shape of a worm, eerie green glow"
+  },
+  {
+   "text": "அவனோட பாவம் தீர்ற வரைக்கும் இது முடியாது. பகிர்ந்து சாப்பிடாத ஒரு வாய் சோறுக்கு, இவ்வளவு பெரிய விலை.",
+   "mood": "emotional",
+   "screen": "Medium shot of a single untouched banana leaf with rice left outside a closed door at night, moonlight"
+  },
+  {
+   "text": "பதினொண்ணாவது நரகம், சந்தம்சம். சந்தம்சம்னா இடுக்கி. கொல்லன் பட்டறையில இருக்கிற அதே இடுக்கி.",
+   "mood": "suspense",
+   "screen": "Close-up of glowing red-hot iron tongs held in the dark hand of a Yamaduta, sparks falling, black background"
+  },
+  {
+   "text": "ஆபத்து காலம் இல்லாமலே, பிராமணனோட தங்கத்தையோ நகையையோ, மத்தவங்களோடதையோ பலவந்தமா பறிச்சவன் இங்க வர்றான்.",
+   "mood": "calm",
+   "screen": "Medium shot of a robber snatching a gold necklace from a frightened old priest on a temple path, dusk light"
+  },
+  {
+   "text": "பழுக்க காய்ச்சின இரும்பு குண்டுகளாலும் இடுக்கிகளாலும் யமதூதர்கள் அவன் தோலை கிள்ளி எடுக்கிறாங்க.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) pressing red-hot iron balls and tongs toward a sinner's soul (a translucent pale-blue ghostly human figure) who recoils, forge-like orange glow, medium shot, no gore"
+  },
+  {
+   "text": "இதுவரைக்கும் பதினொண்ணு. அடுத்து வர்றது, எல்லாருமே அதிர்ச்சியடையுற நரகம்: வைதரணி.",
+   "mood": "suspense",
+   "screen": "Wide shot of a dark river of blood-red water flowing between black rocks, mist rising, ominous red sky"
+  },
+  {
+   "text": "பன்னிரண்டாவது நரகம், தப்தசூர்மி. தப்தம்னா காய்ஞ்சது. நெருப்பா காய்ஞ்ச ஒரு இரும்பு சிலை.",
+   "mood": "suspense",
+   "screen": "Wide shot of a red-hot glowing iron statue of a human figure standing in a dark hell chamber, sparks in the air",
+   "chapter": "காமத்தின் தண்டனை"
+  },
+  {
+   "text": "தகாத ஒருத்தரோட முறையில்லாத உறவு வச்ச ஆணோ பெண்ணோ இங்க வர்றாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of two silhouettes meeting secretly in a dark garden at night, a broken marriage garland on the ground, moonlight"
+  },
+  {
+   "text": "சாட்டையால அடிச்சு, அந்த சிலையை கட்டிப்பிடிக்க வைக்கிறாங்க. ஆணுக்கு பெண் உருவம், பெண்ணுக்கு ஆண் உருவம்.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) with whips driving a sinner's soul (a translucent pale-blue ghostly human figure) toward the glowing iron statue, orange light flaring, dramatic low angle"
+  },
+  {
+   "text": "அந்த இரும்போட சூடு, அவன் ஆசையோட நெருப்பை விட பல மடங்கு அதிகம். தப்பிக்கவே முடியாது.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure)'s anguished face lit orange by the glowing statue, sparks drifting past"
+  },
+  {
+   "text": "பதிமூணாவது நரகம், வஜ்ரகண்டக சால்மலி. இலவம் மரம் மாதிரி ஒரு பெரிய மரம், அதுல வஜ்ரம் போல உறுதியான முள்.",
+   "mood": "suspense",
+   "screen": "Wide shot of a giant silk-cotton tree covered in long diamond-hard thorns, standing alone in a red hellscape, stormy sky"
+  },
+  {
+   "text": "மிருகங்களோட கூட, கண்டபடி உறவு வச்சவனை அந்த மரத்துல தொங்கவிட்டு, கீழ இழுக்கிறாங்க.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) pulling ropes to drag a sinner's soul (a translucent pale-blue ghostly human figure) down along the thorny trunk of the giant tree, medium shot, dramatic shadows, no gore"
+  },
+  {
+   "text": "ஒரு நிமிஷ ஆசைக்கு, எவ்வளவு நீண்ட வலி. ஆனா இதை விட பயங்கரமான ஒரு நதி அடுத்து காத்திருக்கு.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) looking toward a distant red glow on the horizon, fear in his eyes, dark smoke"
+  },
+  {
+   "text": "பதினாலாவது நரகம், வைதரணி. போன பகுதியில ஆன்மா கடந்த அதே நதி. ஆனா சிலருக்கு அது வெறும் வழி இல்ல. அதுவே நரகம்.",
+   "mood": "reveal",
+   "screen": "Wide shot of the Vaitarani river: a dark red torrent with jagged bones and hair floating, fierce water creatures circling, black sky"
+  },
+  {
+   "text": "நல்ல குடும்பத்துல பிறந்து, ராஜாவா அதிகாரியா இருந்து, கடமையை மறந்து தர்மத்தை மீறினவங்க இதுல விழுறாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a royal official in silk and gold ignoring a crowd of poor petitioners at his palace gate, cold afternoon light"
+  },
+  {
+   "text": "நரகத்தை சுத்தி அகழி மாதிரி ஓடுற நதி அதுன்னு பாகவதம் சொல்லுது.",
+   "mood": "suspense",
+   "screen": "Aerial wide shot of a dark red river encircling a vast fortress-like underworld like a moat, smoke and lightning"
+  },
+  {
+   "text": "மலம், மூத்திரம், சீழ், ரத்தம், முடி, நகம், எலும்பு, கொழுப்பு நிறைஞ்ச நதி அது. நீர் ஜந்துக்கள் அவனை கடிக்குது.",
+   "mood": "action",
+   "screen": "a sinner's soul (a translucent pale-blue ghostly human figure) struggling in the thick dark-red river as crocodile-like creatures snap around him, churning water, red light"
+  },
+  {
+   "text": "ஆனா உடம்பு போகல. உயிர் போகல. தான் செஞ்ச பாவத்தை நினைச்சுக்கிட்டே அவன் மிதக்கிறான்.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) floating with only his face above the dark river, eyes full of regret, faint red glow"
+  },
+  {
+   "text": "யோசிச்சு பாருங்க, சாவே வராத உடம்போட, அந்த நதியில நீந்திக்கிட்டே இருக்கிறது.",
+   "mood": "suspense",
+   "screen": "Wide shot of countless ghostly figures drifting in the dark red river under a black sky, distant lightning"
+  },
+  {
+   "text": "பதினஞ்சாவது நரகம், பூயோதம். பூயம்னா சீழ். சீழ் நிறைஞ்ச ஒரு பெரிய கடல்.",
+   "mood": "suspense",
+   "screen": "Extreme wide shot of a vast sea of thick yellow-grey fluid under a sickly sky, fumes rising, desolate shore"
+  },
+  {
+   "text": "சுத்தமும், ஒழுக்கமும், வெட்கமும் இல்லாம, மிருகம் மாதிரி வாழ்ந்தவங்க, அந்த கடல்ல விழுந்து, அதையே சாப்பிட வேண்டியதா இருக்கு.",
+   "mood": "calm",
+   "screen": "Medium shot of a sinner's soul (a translucent pale-blue ghostly human figure) sinking waist-deep into the murky sea, covering his mouth in disgust, dim yellow light"
+  },
+  {
+   "text": "இந்த நாலு நரகமும் ஒரே பாடம் சொல்லுது: உடம்போட ஆசைக்கு அடிமையானா, அதே உடம்பு தான் தண்டனையோட இடம்.",
+   "mood": "reveal",
+   "screen": "Close-up of a single oil lamp flame flickering in darkness, its light barely holding back swirling shadows"
+  },
+  {
+   "text": "இப்போ நாம பாதி தூரம் வந்துட்டோம். ஆனா அடுத்து வர்றது, நம்மல்ல நிறைய பேர் தினமும் செய்யுற ஒரு பாவம்: பொய்.",
+   "mood": "suspense",
+   "screen": "Close-up of a man's mouth whispering into another's ear in a dim marketplace, coins changing hands, shadowy light"
+  },
+  {
+   "text": "ஆனா அதுக்கு முன்னாடி, பதினாறாவது நரகம், ப்ராணரோதம். உயிரை தடுக்கும் நரகம்.",
+   "mood": "calm",
+   "screen": "Wide shot of a grey hell plain where ghostly figures run while arrows streak through the air, misty light",
+   "chapter": "வேட்டையும் பொய்யும்"
+  },
+  {
+   "text": "நாயையும் கழுதையையும் வச்சுக்கிட்டு, தேவையே இல்லாம வேடிக்கைக்காக மிருகங்களை வேட்டையாடினவன் இங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a laughing nobleman on horseback with hunting dogs chasing a fleeing deer through a forest for sport, morning light"
+  },
+  {
+   "text": "அங்க அவன் தான் இலக்கு. அவன் மிருகங்களை துரத்தின மாதிரியே, யமதூதர்கள் அவனை துரத்தி அம்பால எய்யுறாங்க.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) drawing bows and loosing arrows at a sinner's soul (a translucent pale-blue ghostly human figure) who runs across the grey plain, fast motion, wide shot"
+  },
+  {
+   "text": "பதினேழாவது நரகம், விசசனம். பெருமைக்காக, பேருக்காக, யாகத்துல மிருகங்களை பலி கொடுத்தவனுக்கு இந்த நரகம்.",
+   "mood": "suspense",
+   "screen": "Medium shot of a proud man in rich robes at a smoky sacrificial altar, displaying his wealth to onlookers, harsh firelight"
+  },
+  {
+   "text": "அவனை யமதூதர்கள் சாட்டையால அடிச்சு வதைக்கிறாங்க. பெருமை அங்க ஒண்ணுக்கும் உதவாது.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) whipping a sinner's soul (a translucent pale-blue ghostly human figure) beside a cold extinguished altar, dark smoky chamber, medium shot"
+  },
+  {
+   "text": "பதினெட்டாவது நரகம், லாலாபக்ஷம். காமத்துல தன் மனைவியையே அவமதிச்சு, இழிவான செயல் செய்ய வச்சவனுக்கு இது.",
+   "mood": "calm",
+   "screen": "Medium shot of a grieving woman turning away in shame in a dim bedchamber, a single oil lamp, her face hidden in her hands"
+  },
+  {
+   "text": "இழிவான திரவங்கள் ஓடுற ஒரு நதியில அவனை போட்டு, அதையே குடிக்க வைக்கிறாங்க.",
+   "mood": "emotional",
+   "screen": "Wide shot of a sinner's soul (a translucent pale-blue ghostly human figure) kneeling in a pale murky river under a dark sky, Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) standing on the bank, dim grey light"
+  },
+  {
+   "text": "மனைவி ஒரு சொத்து இல்ல. அவளை அவமதிச்சா, அதுக்கு இவ்வளவு கேவலமான தண்டனைன்னு பாகவதம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Medium shot of a dignified woman lighting a lamp in a temple courtyard, soft dawn light, serene expression"
+  },
+  {
+   "text": "பத்தொன்பதாவது நரகம், சாரமேயாதனம். சாரமேயம்னா நாய். நாய்கள் தின்னும் நரகம்.",
+   "mood": "suspense",
+   "screen": "Close-up of glowing-eyed black hounds with diamond-hard teeth snarling in darkness, red light"
+  },
+  {
+   "text": "வீட்டுக்கு தீ வச்சவன், விஷம் கொடுத்தவன், கிராமத்தை கொள்ளையடிச்சவன், வியாபாரிகளை சுரண்டின ராஜா இங்க வர்றாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of bandits with torches setting a village hut on fire at night while villagers flee, orange flames"
+  },
+  {
+   "text": "ஊரையே பயமுறுத்தினவங்க, இப்போ தாங்களே பயந்து ஓடுறாங்க. இருட்டுல எல்லா பக்கமும் கண்கள் மின்னுது.",
+   "mood": "suspense",
+   "screen": "Wide shot of a sinner's soul (a translucent pale-blue ghostly human figure) running across a dark plain, glowing eyes appearing in the shadows on every side"
+  },
+  {
+   "text": "வஜ்ரம் போல பல் இருக்கிற எழுநூற்று இருபது நாய்கள் அவனை கடிச்சு குதறுதுன்னு பாகவதம் சொல்லுது.",
+   "mood": "action",
+   "screen": "Wide shot of a sinner's soul (a translucent pale-blue ghostly human figure) surrounded by a vast pack of black hounds rushing in from every side, dust and red light, no gore"
+  },
+  {
+   "text": "இருபதாவது நரகம், அவீசி. அவீசின்னா அலையில்லாதது. ஆரம்பத்துல பார்த்த அந்த மலை, இது தான்.",
+   "mood": "reveal",
+   "screen": "Wide shot of a towering black cliff above a wide stony ground that shimmers like a still lake, stormy dusk"
+  },
+  {
+   "text": "சாட்சி சொல்லும்போது பொய், வியாபாரத்துல பொய், தானம் கொடுக்கும்போது பொய் சொன்னவன் இங்க போறான்.",
+   "mood": "calm",
+   "screen": "Medium shot of a man in a village court raising his hand to swear falsely while the accused weeps, oil-lamp light"
+  },
+  {
+   "text": "நூறு யோஜனை உயர மலையிலிருந்து தலைகீழா தள்ளுறாங்க. கீழ இருக்கிற கல் தரை, அலையில்லாத தண்ணி மாதிரி ஏமாத்துது.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) pushing a sinner's soul (a translucent pale-blue ghostly human figure) off the cliff edge, the figure falling head-first toward the deceptive glassy stone ground, dramatic high angle"
+  },
+  {
+   "text": "உடம்பு துண்டு துண்டா சிதறுது. ஆனா சாகல. மறுபடியும் தூக்கி, மறுபடியும் தள்ளுறாங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) lying shattered into glowing fragments that slowly re-form, dim blue light on stone, no gore"
+  },
+  {
+   "text": "பொய் ஒரு நிமிஷம் தண்ணி மாதிரி மென்மையா தெரியும். ஆனா அடியில இருக்கிறது கல்லு. அதுதான் அவீசி சொல்ற பாடம்.",
+   "mood": "reveal",
+   "screen": "Close-up of a calm water surface that cracks to reveal hard black stone underneath, cold dusk light"
+  },
+  {
+   "text": "இருபத்தொண்ணாவது நரகம், அயப்பானம். அயம்னா இரும்பு, பானம்னா குடிக்கிறது. இரும்பை குடிக்க வைக்கிற நரகம்.",
+   "mood": "suspense",
+   "screen": "Close-up of a ladle of glowing molten iron held over darkness, sparks dripping, orange light",
+   "chapter": "அகங்காரத்தின் விலை"
+  },
+  {
+   "text": "விரதத்தை மீறி மது குடிச்சவங்க நெஞ்சு மேல யமதூதர்கள் ஏறி நின்னு, உருக்கின இரும்பை வாயில ஊத்துறாங்க.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) holding a sinner's soul (a translucent pale-blue ghostly human figure) down and pouring molten iron from a ladle, harsh orange glow, medium shot from the side, no gore"
+  },
+  {
+   "text": "இருபத்திரெண்டாவது நரகம், க்ஷாரகர்த்தமம். உப்பு கலந்த சேறு நிறைஞ்ச குழி.",
+   "mood": "calm",
+   "screen": "Wide shot of a grey bubbling pit of caustic mud with salt crystals on its edges, misty pale light"
+  },
+  {
+   "text": "தான் தான் பெரியவன்னு நினைச்சு, கல்வியிலும், தவத்திலும், ஒழுக்கத்திலும் உயர்ந்தவங்களை மதிக்காதவன் இங்க.",
+   "mood": "suspense",
+   "screen": "Medium shot of an arrogant young man in fine clothes turning his back on a respected elderly teacher at a village gathering, afternoon light"
+  },
+  {
+   "text": "அவனை தலைகீழா அந்த சேத்துக்குள்ள அமிழ்த்தி வதைக்கிறாங்க. தலை தூக்கினவன், தலை குனிஞ்சு தான் இருக்கணும்.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) thrusting a sinner's soul (a translucent pale-blue ghostly human figure) head-down into the grey caustic mud, splash, grim pale light"
+  },
+  {
+   "text": "பணிவு இல்லாத அகங்காரம் தான் இந்த நரகத்தோட வாசல். பெரியவங்களை மதிக்கிறது சின்ன விஷயம் இல்ல.",
+   "mood": "emotional",
+   "screen": "Close-up of a proud man's face slowly sinking into grey mud, only his eyes visible, pale light"
+  },
+  {
+   "text": "இருபத்திமூணாவது நரகம், ரக்ஷோகணபோஜனம். ராக்ஷசர்களுக்கு உணவாகும் நரகம். இது கேக்கவே பயமா இருக்கும்.",
+   "mood": "suspense",
+   "screen": "Wide shot of a dark forest clearing with shadowy rakshasa figures dancing around a fire, crimson smoke"
+  },
+  {
+   "text": "மனுஷனை பலி கொடுத்து, அந்த சதையை தின்னவங்க இங்க வர்றாங்க. அவங்க பலி கொடுத்தவங்களே ராக்ஷசர்களா காத்திருக்காங்க.",
+   "mood": "reveal",
+   "screen": "Close-up of fierce rakshasa faces with tusks and burning eyes glaring from the darkness, firelight"
+  },
+  {
+   "text": "அந்த ராக்ஷசர்கள், கசாப்புக்காரன் மாதிரி அவனை வெட்டி, ஆடிப் பாடி ரத்தத்தை குடிக்கிறாங்கன்னு பாகவதம் சொல்லுது.",
+   "mood": "action",
+   "screen": "Rakshasas dancing wildly around a sinner's soul (a translucent pale-blue ghostly human figure) with raised swords, shadows on rocks, red firelight, wide shot, no gore"
+  },
+  {
+   "text": "இருபத்திநாலாவது நரகம், சூலப்ரோதம். சூலம்னா ஈட்டி. ஈட்டியில குத்தி நிறுத்தும் நரகம்.",
+   "mood": "suspense",
+   "screen": "Wide shot of tall iron spears standing upright in a barren hell plain, vultures and herons circling above, grey sky"
+  },
+  {
+   "text": "காட்டிலோ கிராமத்திலோ, மிருகம் பறவைக்கு அடைக்கலம் கொடுத்து, நம்பிக்கை வர வச்சு, அப்புறம் ஈட்டியால குத்தி விளையாடினவன் இங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a man feeding a trusting parrot from his palm while hiding a sharp spike behind his back, garden at dusk"
+  },
+  {
+   "text": "அந்த உயிர்கள் அவனை நம்பி வந்தது. அவன் கையில இருந்து சாப்பிட்டது. அந்த நம்பிக்கையை தான் அவன் விளையாட்டா உடைச்சான்.",
+   "mood": "emotional",
+   "screen": "Close-up of a trusting squirrel eating grain from a man's open palm, soft dusk light"
+  },
+  {
+   "text": "அவனையே ஈட்டியில குத்தி நிறுத்துறாங்க. பசி தாகத்தோட தவிக்கும்போது, கழுகும் கொக்கும் கூர்மையான மூக்கால கொத்துது.",
+   "mood": "emotional",
+   "screen": "a sinner's soul (a translucent pale-blue ghostly human figure) bound to a tall iron pole in a barren plain as vultures and herons swoop down, grey light, medium-wide shot, no gore"
+  },
+  {
+   "text": "நம்பிக்கை துரோகம். அது மனுஷனுக்கு செஞ்சாலும் சரி, ஒரு பறவைக்கு செஞ்சாலும் சரி, தண்டனை தப்பாது.",
+   "mood": "reveal",
+   "screen": "Close-up of a small bird's frightened eye reflecting a raised spike, dusk light"
+  },
+  {
+   "text": "இன்னும் நாலு நரகம் தான் பாக்கி. ஆனா அதுல கடைசி நரகம், யாருமே பாவம்னே நினைக்காத ஒரு குணத்துக்கு.",
+   "mood": "suspense",
+   "screen": "Wide shot of a miser alone in a dark vault surrounded by heaps of gold coins, a single flickering lamp"
+  },
+  {
+   "text": "இருபத்தஞ்சாவது நரகம், தந்தசூகம். தந்தசூகம்னா பல்லால கடிக்கிற பாம்பு. இங்க பாம்புகளுக்கு கணக்கே இல்ல.",
+   "mood": "suspense",
+   "screen": "Wide shot of a dark cave pit filled with gigantic five-headed and seven-headed serpents coiling, green-black light",
+   "chapter": "கடைசி நான்கு நரகங்கள்"
+  },
+  {
+   "text": "பாம்பு மாதிரி, மத்தவங்களுக்கு எப்பவுமே தொல்லை கொடுக்கிற பொறாமைக்காரனும் கொடூரனும் இங்க போறான்.",
+   "mood": "calm",
+   "screen": "Medium shot of a sneering man secretly poisoning a neighbour's well at night, moonlight, his shadow shaped like a snake"
+  },
+  {
+   "text": "அஞ்சு தலை, ஏழு தலை பாம்புகள் வந்து, எலியை முழுங்குற மாதிரி அவனை முழுங்குது.",
+   "mood": "action",
+   "screen": "Giant five-headed serpent rising over a sinner's soul (a translucent pale-blue ghostly human figure) with jaws open, low angle, dramatic green-black light, no gore"
+  },
+  {
+   "text": "மத்தவங்க வாழ்க்கைக்குள்ள விஷமா நுழைஞ்சவனுக்கு, விஷப் பாம்புகளே பதில் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Close-up of a seven-headed serpent's many eyes glowing in the darkness, green-black light"
+  },
+  {
+   "text": "இருபத்தாறாவது நரகம், அவடநிரோதனம். அவடம்னா குழி. குழிக்குள்ள அடைச்சு வைக்கிற நரகம்.",
+   "mood": "suspense",
+   "screen": "Close-up of a sealed stone cave mouth with thin poisonous smoke seeping out of the cracks, dim red light"
+  },
+  {
+   "text": "உயிர்களை இருட்டு கிணத்துலயோ, தானிய கிடங்குலயோ, மலை குகையிலயோ அடைச்சு வச்சவன் இங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a cruel man sealing a cage of trapped animals inside a dark granary, dust in a shaft of light"
+  },
+  {
+   "text": "அவனையும் அதே மாதிரி இடத்துல அடைச்சு, நெருப்பும் விஷப் புகையும் போட்டு மூச்சு திணற வைக்கிறாங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a sinner's soul (a translucent pale-blue ghostly human figure) trapped in a cramped dark cave, coughing amid thick smoke, faint red ember light"
+  },
+  {
+   "text": "இருபத்தேழாவது நரகம், பர்யாவர்த்தனம். இது ஒரு கோபப் பார்வைக்கான தண்டனை.",
+   "mood": "suspense",
+   "screen": "Wide shot of a desolate hell plain under a grey sky filled with circling crows, vultures and herons"
+  },
+  {
+   "text": "வீட்டுக்கு வந்த விருந்தாளியை, எரிச்சுடற மாதிரி கோபமான கண்ணால பார்த்தவன் இங்க வர்றான்.",
+   "mood": "calm",
+   "screen": "Medium shot of a householder at his doorway glaring with burning angry eyes at a tired traveller asking for food, evening light"
+  },
+  {
+   "text": "நம்ம மரபுல விருந்தாளியை கடவுளா பார்க்கணும்னு சொல்லுவாங்க. அந்த விருந்தாளியையே கோபமா பார்த்த கண்ணுக்கு தான் இந்த தண்டனை.",
+   "mood": "reveal",
+   "screen": "Medium shot of a tired traveller turning away sadly from a closed door, his shadow long in the dusk light"
+  },
+  {
+   "text": "கழுகும், கொக்கும், காக்காவும் தங்களோட வலுவான மூக்கால அவன் கண்ணை கொத்தி எடுக்குது.",
+   "mood": "action",
+   "screen": "Crows and vultures diving at a sinner's soul (a translucent pale-blue ghostly human figure) who shields his face with his arms, wings everywhere, grey light, no gore"
+  },
+  {
+   "text": "கடைசியா, இருபத்தெட்டாவது நரகம், சூசிமுகம். சூசின்னா ஊசி. ஊசி முகம்.",
+   "mood": "suspense",
+   "screen": "Extreme close-up of a long glowing needle and thread held by a dark hand of a Yamaduta, black background"
+  },
+  {
+   "text": "பணம் இருந்தும் செலவு செய்யாம, தானம் கொடுக்காம, தான் பெரியவன்னு கர்வத்தோட, பேய் மாதிரி செல்வத்தை காவல் காத்தவன் இவன்.",
+   "mood": "calm",
+   "screen": "Medium shot of a gaunt proud miser hunched over chests of gold in a dark room, eyes darting, a single oil lamp"
+  },
+  {
+   "text": "யாராவது தன் பணத்தை எடுத்துடுவாங்களோன்னு எப்பவும் சந்தேகம். முகம் வாடி, தூக்கம் இல்லாம, அதையே நினைச்சுக்கிட்டு இருந்தான்.",
+   "mood": "suspense",
+   "screen": "Close-up of the gaunt miser's suspicious eyes peering over a chest of gold, dark room, flickering lamp"
+  },
+  {
+   "text": "தையல்காரன் துணியை தைக்கிற மாதிரி, யமதூதர்கள் அவன் உடம்பு முழுக்க ஊசியால தைக்கிறாங்க.",
+   "mood": "action",
+   "screen": "Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) with long needles and thread standing around a sinner's soul (a translucent pale-blue ghostly human figure) who is bound in place, dim red light, medium shot, no gore"
+  },
+  {
+   "text": "எந்த பணத்தை அவன் கட்டிப் பிடிச்சு காத்தானோ, அது ஒரு காசு கூட அவன் கூட வரல. அதுதான் சூசிமுகத்தோட கசப்பான உண்மை.",
+   "mood": "reveal",
+   "screen": "Wide shot of heaps of gold coins left behind in an empty dusty room as a pale-blue ghostly figure fades away, dim light"
+  },
+  {
+   "text": "இதோட 28 நரகங்களும் முடிஞ்சுது. இப்போ ஆரம்பத்துல சொன்ன அந்த கேள்விக்கு வருவோம்.",
+   "mood": "calm",
+   "screen": "Wide shot of the Ganga bank at dusk, Sage Shuka (young radiant sage, bare-chested, long matted hair, calm glowing eyes) and King Parikshit (middle-aged king in simple white robes, no crown, hands folded) seated under a banyan tree, sages around, lamps being lit",
+   "chapter": "பரீட்சித்துவின் கேள்வி"
+  },
+  {
+   "text": "இவ்வளவு நரகங்களை கேட்ட பரீட்சித்து மகாராஜா கலங்கிப் போனாரு. கண்ணீரோட சுகர் கிட்ட கேட்டாரு:",
+   "mood": "emotional",
+   "screen": "Close-up of King Parikshit (middle-aged king in simple white robes, no crown, hands folded) with tears rolling down his face, hands folded, golden lamp light"
+  },
+  {
+   "text": "சுவாமி, மனுஷங்க இந்த பயங்கரமான நரகங்களுக்கு போகாம இருக்க, என்ன வழி?",
+   "mood": "suspense",
+   "screen": "Medium shot of King Parikshit (middle-aged king in simple white robes, no crown, hands folded) leaning toward Sage Shuka (young radiant sage, bare-chested, long matted hair, calm glowing eyes), the sacred fire between them, sparks rising into the dusk sky"
+  },
+  {
+   "text": "பாகவதத்தோட அடுத்த ஸ்கந்தமே இந்த கேள்வியில தான் ஆரம்பிக்குது. சுகர் சொன்னாரு: பாவம் செஞ்சவன் மனசார வருந்தி திருந்தணும்.",
+   "mood": "reveal",
+   "screen": "Close-up of Sage Shuka (young radiant sage, bare-chested, long matted hair, calm glowing eyes) raising his hand in blessing, calm smile, soft halo of light behind his head"
+  },
+  {
+   "text": "செஞ்ச பாவத்தோட அளவுக்கு ஏத்த மாதிரி பரிகாரம் செய்யணும். உடம்பும் மனசும் சுத்தமா, தர்மத்தோட வாழணும்.",
+   "mood": "calm",
+   "screen": "Medium shot of a repentant man bathing at dawn in a river and offering water to the rising sun, mist on the water"
+  },
+  {
+   "text": "ஆனா ஒரு எச்சரிக்கையும் சொன்னாரு. மனசு மாறாம செய்யுற பரிகாரம், யானை குளிக்கிற மாதிரி.",
+   "mood": "suspense",
+   "screen": "Wide shot of an elephant bathing in a river at noon, sparkling water, green banks"
+  },
+  {
+   "text": "குளிச்சு கரைக்கு வந்ததும், மறுபடியும் மண்ணை அள்ளி தன் மேலயே போட்டுக்கும். அப்படி செஞ்சா என்ன பயன்?",
+   "mood": "reveal",
+   "screen": "Medium shot of the elephant on the riverbank throwing dust over its wet back with its trunk, golden dust in sunlight"
+  },
+  {
+   "text": "அதுக்கு அப்புறம் சுகர் ஒரு கதை சொன்னாரு. இந்த 28 நரகத்துக்கும் போக வேண்டிய ஒருத்தன் தப்பிச்ச கதை.",
+   "mood": "suspense",
+   "screen": "Close-up of Sage Shuka (young radiant sage, bare-chested, long matted hair, calm glowing eyes) with a gentle smile, the sacred fire glowing before him, dusk sky"
+  },
+  {
+   "text": "கன்னியாகுப்ஜம்ங்கிற ஊர்ல அஜாமிளன்னு ஒரு பிராமணன் இருந்தான். ஆரம்பத்துல நல்லவன், வேதம் படிச்சவன்.",
+   "mood": "calm",
+   "screen": "Wide shot of a young brahmin with a sacred thread carrying flowers and kusa grass through a peaceful ancient town at dawn",
+   "chapter": "அஜாமிளன் கதை"
+  },
+  {
+   "text": "ஒரு நாள் கெட்ட சகவாசத்துல விழுந்தான். மனைவியை விட்டுட்டான். திருட்டு, ஏமாத்து, சூதுன்னு வாழ்க்கையே மாறிப் போச்சு.",
+   "mood": "emotional",
+   "screen": "Medium shot of the same man, now older and dishevelled, gambling and drinking in a dim tavern, harsh lamp light"
+  },
+  {
+   "text": "அவனுக்கு பத்து பிள்ளைங்க. கடைசி பிள்ளை மேல உயிரையே வச்சிருந்தான். அந்த பிள்ளைக்கு பேரு, நாராயணன்.",
+   "mood": "calm",
+   "screen": "Close-up of an old man smiling tenderly at a small boy playing in a mud courtyard, warm evening light"
+  },
+  {
+   "text": "எண்பத்தெட்டு வயசுல சாவு வந்துச்சு. கையில கயிறோட மூணு யமதூதர்கள் அவன் முன்னாடி வந்து நின்னாங்க.",
+   "mood": "suspense",
+   "screen": "Medium shot of three Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) with ropes standing over a frail old man lying on a straw mat, dim oil lamp"
+  },
+  {
+   "text": "பயந்து போன அஜாமிளன், தூரத்துல விளையாடிக்கிட்டு இருந்த பிள்ளையை கூப்பிட்டான்: நாராயணா!",
+   "mood": "action",
+   "screen": "Close-up of the terrified old man stretching out his hand and crying out, tears in his eyes, lamp flickering"
+  },
+  {
+   "text": "அந்த நொடியே, விஷ்ணுதூதர்கள் ஒளியோட வந்து, யமதூதர்களை தடுத்து நிறுத்தினாங்க.",
+   "mood": "reveal",
+   "screen": "Wide shot of four radiant Vishnudutas in yellow silk with conches and discs appearing in golden light, blocking the Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs)"
+  },
+  {
+   "text": "யமதூதர்கள் கேட்டாங்க: இவன் வாழ்க்கை முழுக்க பாவம் செஞ்சவன், இவனை ஏன் தடுக்கிறீங்க?",
+   "mood": "suspense",
+   "screen": "Medium shot of Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) arguing angrily with the calm radiant Vishnudutas beside the old man's bed"
+  },
+  {
+   "text": "விஷ்ணுதூதர்கள் சொன்னாங்க: தெரிஞ்சோ தெரியாமலோ, இவன் பகவானோட நாமத்தை சொல்லிட்டான். அதுவே இவனுக்கு பரிகாரம்.",
+   "mood": "reveal",
+   "screen": "Close-up of a Vishnuduta's serene face glowing with golden light, hand raised in protection"
+  },
+  {
+   "text": "இந்த வாக்குவாதத்தை அஜாமிளன் படுக்கையில இருந்தே கேட்டான். அவன் மனசு உடைஞ்சு போச்சு.",
+   "mood": "emotional",
+   "screen": "Close-up of the frail old man on his straw mat, eyes wide with realisation, tears falling, golden light on his face"
+  },
+  {
+   "text": "நான் எவ்வளவு பெரிய பாவி! அப்படியும் பகவான் என்னை காப்பாத்தினாரேன்னு கதறி அழுதான்.",
+   "mood": "emotional",
+   "screen": "Medium shot of the old man sitting up and weeping with folded hands, the radiant Vishnudutas fading into light"
+  },
+  {
+   "text": "உயிர் பிழைச்ச அஜாமிளன் மனசார வருந்தினான். ஹரித்வார் போய், கங்கை கரையில தவம் செஞ்சு, கடைசியில வைகுண்டம் போனான்.",
+   "mood": "emotional",
+   "screen": "Wide shot of the old man meditating peacefully on the bank of the Ganga at Haridwar, misty dawn, golden light"
+  },
+  {
+   "text": "இதுக்கு அப்புறம் வெறுங்கையோட திரும்பின யமதூதர்கள், நேரா யமன் கிட்ட போய் கேட்டாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of Yamadutas (tall dark messengers with glowing red eyes, wild hair, small fangs, black loincloths, iron chains and clubs) kneeling before the throne of Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand) in the dark-stone hall, torchlight, Chitragupta (calm elderly scribe with a white beard, saffron turban, writing on a long palm-leaf scroll with a stylus) looking up from his scroll"
+  },
+  {
+   "text": "யமன் சொன்னாரு: பகவானோட நாமத்தை சொல்றவங்க பக்கம் போகவே போகாதீங்க. அவங்க என் அதிகாரத்துக்கு உட்பட்டவங்க இல்ல.",
+   "mood": "reveal",
+   "screen": "Close-up of Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand) speaking gravely with one hand on his heart, a soft golden light falling on his face"
+  },
+  {
+   "text": "பாருங்க, நரகத்தோட ராஜாவே சொல்றாரு: பகவான் நாமத்தை சொல்லி திருந்தினவனுக்கு, நரகத்துல இடமே இல்லன்னு.",
+   "mood": "emotional",
+   "screen": "Medium shot of Yama (dark-blue-skinned god of death, golden crown, thick black moustache, red silk garments, mace and noose in hand) bowing his head toward a distant golden glow, his mace lowered, torchlight"
+  },
+  {
+   "text": "அதாவது, நரகம் பயமுறுத்துறதுக்காக சொன்னது இல்ல. திருந்துறதுக்கு ஒரு கதவு எப்பவுமே திறந்து இருக்குன்னு சொல்றதுக்காக.",
+   "mood": "emotional",
+   "screen": "Wide shot of a great dark gate slowly opening onto a path of golden light, a pale-blue ghostly figure stepping toward it",
+   "chapter": "நரகம் சொல்லும் உண்மை"
+  },
+  {
+   "text": "இந்த 28 நரகங்களோட உண்மையான செய்தி பயம் இல்ல. விழிப்பு. இன்னைக்கே, இந்த நொடியே திருந்தலாம்.",
+   "mood": "reveal",
+   "screen": "Close-up of a man opening his eyes at sunrise in a temple courtyard, first golden rays on his face"
+  },
+  {
+   "text": "யோசிச்சு பாருங்க. ஒவ்வொரு நரகத்துக்கும் பின்னாடி ஒரு கேள்வி இருக்கு. நான் யாரையாவது ஏமாத்தினேனா? ஒரு உயிரை வதைச்சேனா?",
+   "mood": "calm",
+   "screen": "Close-up of a man's reflection in a still temple pond at dawn, thoughtful eyes, lotus leaves around"
+  },
+  {
+   "text": "விருந்தாளிக்கு சாப்பாடு கொடுத்தேனா? பொய் சாட்சி சொன்னேனா? இந்த கேள்விகள் தான் தர்ம வழிக்கு திருப்புற கயிறு.",
+   "mood": "reveal",
+   "screen": "Medium shot of a humble householder serving food on a banana leaf to a smiling elderly guest, warm oil-lamp glow"
+  },
+  {
+   "text": "இன்னொரு விஷயம். நல்லது செஞ்சவங்க சொர்க்கத்துக்கும், பாவம் செஞ்சவங்க நரகத்துக்கும் போறாங்க. ஆனா ரெண்டுமே நிரந்தரம் இல்ல.",
+   "mood": "suspense",
+   "screen": "Split wide shot: a golden heavenly palace above the clouds and a dark red underworld below, a river of souls flowing between them"
+  },
+  {
+   "text": "பலன் தீர்ந்ததும் மறுபடியும் பூமிக்கு திரும்பி வர்றாங்கன்னு, பாகவதமே இந்த அத்தியாயத்தோட கடைசியில சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Wide shot of pale-blue ghostly souls descending like falling stars toward a green Earth at dawn"
+  },
+  {
+   "text": "உயிரோட இருக்கும்போது செய்யுற தானமும் தர்மமும் தான், அந்த நீண்ட பயணத்துல ஆன்மாவுக்கு துணையா வருதுன்னு கருட புராணம் சொல்லுது.",
+   "mood": "emotional",
+   "screen": "Medium shot of an elderly woman giving rice and a lamp to a poor family at her doorstep, warm evening light"
+  },
+  {
+   "text": "அதே கருட புராணம் இன்னொண்ணும் சொல்லுது: தண்டனை முடிஞ்சதும் ஆன்மா அங்கேயே தங்குறதில்ல. கர்மத்துக்கு ஏத்த மாதிரி மறுபடியும் பிறக்குது.",
+   "mood": "calm",
+   "screen": "Medium shot of Lord Vishnu (blue-skinned, four arms, yellow silk, golden crown, conch and discus) speaking to Garuda (giant eagle-man with golden feathers, red beak, folded wings, jewelled crown) on a lotus throne, a faint wheel of rebirth glowing in the clouds behind them"
+  },
+  {
+   "text": "உங்களுக்கு இந்த 28 நரகங்கள்ல எந்த நரகத்தோட பாடம் மனசுல ஆழமா பதிஞ்சுது? கமெண்ட்ல சொல்லுங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a single brass oil lamp burning steadily in a dark temple, warm golden light"
+  },
+  {
+   "text": "உங்க வீட்டு பாட்டியோ தாத்தாவோ, சின்ன வயசுல இந்த நரக கதைகளை உங்களுக்கு சொல்லியிருக்காங்களா? அதையும் எழுதுங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a grandmother telling a story to wide-eyed grandchildren by an oil lamp on a village verandah at night"
+  },
+  {
+   "text": "அடுத்த பகுதி, கருட புராணம் Part 3: எந்த பாவத்துக்கு என்ன மறுபிறவி.",
+   "mood": "suspense",
+   "screen": "Wide shot of Garuda (giant eagle-man with golden feathers, red beak, folded wings, jewelled crown) flying across a dawn sky above misty mountains, a glowing wheel of rebirth faint in the clouds"
+  },
+  {
+   "text": "ஒரு பாவம், அடுத்த ஜென்மத்துல மனுஷனை என்னவா மாத்துதுன்னு கருட புராணம் சொல்றதை கேட்டா, நீங்க அசந்து போவீங்க.",
+   "mood": "reveal",
+   "screen": "Close-up of Garuda (giant eagle-man with golden feathers, red beak, folded wings, jewelled crown)'s fierce golden eye reflecting a swirling cosmic wheel, dramatic dawn light"
+  }
+ ]
+}

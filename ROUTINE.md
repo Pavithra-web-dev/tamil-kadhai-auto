@@ -20,6 +20,25 @@ For the 7 days Monday → Sunday after this run (India time), per BRIEF.md:
   already has a long job is done).
 - Shorts must link a long video whose date is on or before the Short's date, using
   `{link:<that job's folder name>}` in the description.
+- Never add extra uploads beyond this plan (no second video per day). Length and quality are
+  what get the channel through the YouTube Partner Program review.
+- **First Sunday of the month** (the Sunday of the coming week falls on day 1–7): replace that
+  Sunday's Short with a **Compilation job** (below), if a series has 4+ published long videos
+  (see `state/uploaded.json` / `done/`) that are not already in an earlier compilation.
+
+## Compilation job (once a month, no new script)
+Folder `jobs/comp-MMDD-<series>/` with only a `meta.json`:
+```json
+{"date": "YYYY-MM-DD", "compile": ["long-1201-...", "long02-garuda-soul-journey", "..."],
+ "title": "கருட புராணம் முழு கதை | Garuda Puranam Full Story in Tamil (2 Hours)",
+ "description": "...\n\n{chapters}\n\n...", "tags": ["..."],
+ "privacy": "public", "category": "24", "made_for_kids": false}
+```
+- `compile` lists published long-video job names in story order (4–8 parts, 60–120 min total).
+  The Action joins those exact videos; `{chapters}` becomes one chapter per part (its title).
+- Only list videos that appear in `state/uploaded.json` and are in the GitHub release
+  `published-longs` (`gh release view published-longs` if `gh` is available; otherwise trust
+  `state/uploaded.json` for long videos uploaded since 2026-12-01, plus `long01-amba`).
 
 ## Each job = one folder `jobs/<slug>/`
 Slug: `long-MMDD-<topic>` or `short-MMDD-<topic>` (MMDD = its publish date), lowercase ASCII.
@@ -43,7 +62,9 @@ in the real timestamps after rendering).
   `python tools/hookscore.py <file.txt>` and use the top one.
 - Titles: lint the English version with `python tools/title.py "<title>"`.
 - Validate: every `script.json` and `meta.json` parses as JSON. Every Short is 45–75 s
-  (roughly 110–190 Tamil words at +10%). Every long video is 1,500–2,500 Tamil words.
+  (roughly 110–190 Tamil words at +10%). Every long video is 2,000–2,600 Tamil words
+  (20–25 min), 8–12 chapters - count the words with a quick script; if short, extend the
+  story with real detail from the epic, never filler.
 - Retell the epics faithfully: no invented scenes, no fake numbers.
 
 ## Finish

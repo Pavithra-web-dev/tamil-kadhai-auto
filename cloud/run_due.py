@@ -32,6 +32,7 @@ LOG = os.path.join(ROOT, "state", "publish.log")
 WORK = os.environ.get("RENDER_DIR", os.path.join(ROOT, "_render"))
 MAX_PER_RUN = 3
 RELEASE = "queued-videos"
+ARCHIVE = "published-longs"
 SCOPES = ["https://www.googleapis.com/auth/youtube"]
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
@@ -64,11 +65,58 @@ def run(cmd, **kw):
     subprocess.run(cmd, check=True, **kw)
 
 
-def build_video(name, meta):
+def probe_seconds(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                          "-of", "default=nw=1:nk=1", path], capture_output=True, text=True)
+    return float(out.stdout.strip())
+
+
+def stamp(t):
+    t = int(t)
+    return f"{t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}" if t >= 3600 else f"{t // 60}:{t % 60:02d}"
+
+
+def build_compilation(name, meta, out_dir, ledger):
+    """Join already-published long videos (kept on release ARCHIVE) into one video."""
+    parts, lines, t = [], [], 0.0
+    for slug in meta["compile"]:
+        run(["gh", "release", "download", ARCHIVE, "-p", f"{slug}.mp4", "-D", out_dir, "--clobber"])
+        p = os.path.join(out_dir, f"{slug}.mp4")
+        title = (meta.get("part_titles") or {}).get(slug) or ledger.get(slug, {}).get("title", slug)
+        lines.append(f"{stamp(t)} {title.split('|')[0].strip()}")
+        t += probe_seconds(p)
+        parts.append(p)
+    lst = os.path.join(out_dir, "parts.txt")
+    with open(lst, "w", encoding="utf-8") as f:
+        f.writelines(f"file '{os.path.basename(p)}'\n" for p in parts)
+    out = os.path.join(out_dir, "compilation.mp4")
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
+         "-i", "parts.txt", "-c", "copy", "-movflags", "+faststart", "compilation.mp4"], cwd=out_dir)
+    log(f"  {name}: joined {len(parts)} parts, {stamp(t)} long")
+    return out, "\n".join(lines)
+
+
+def archive_long(name, video):
+    """Keep a copy of each long video on release ARCHIVE so compilations can join them later."""
+    try:
+        if subprocess.run(["gh", "release", "view", ARCHIVE], capture_output=True).returncode:
+            run(["gh", "release", "create", ARCHIVE, "--title", "Published long videos",
+                 "--notes", "Copies of uploaded long videos, joined into monthly compilations."])
+        named = os.path.join(os.path.dirname(video), f"{name}.mp4")
+        if os.path.abspath(named) != os.path.abspath(video):
+            shutil.copy(video, named)
+        run(["gh", "release", "upload", ARCHIVE, named, "--clobber"])
+    except Exception as e:
+        log(f"  {name}: could not archive for compilations ({e})")
+
+
+def build_video(name, meta, ledger=None):
     """Return (video_path, chapters_text) for a job."""
     job_dir = os.path.join(JOBS, name)
     out_dir = os.path.join(WORK, name)
     os.makedirs(out_dir, exist_ok=True)
+    if meta.get("compile"):
+        return build_compilation(name, meta, out_dir, ledger or {})
     if meta.get("video_asset"):
         run(["gh", "release", "download", RELEASE, "-p", meta["video_asset"], "-D", out_dir,
              "--clobber"])
@@ -195,8 +243,10 @@ def main():
     failed = 0
     for _, name, meta in jobs[:MAX_PER_RUN]:
         try:
-            video, chapters = build_video(name, meta)
+            video, chapters = build_video(name, meta, ledger)
             upload(yt, name, meta, video, chapters, ledger)
+            if name.startswith("long") and not meta.get("compile"):
+                archive_long(name, video)
         except BaseException:
             failed += 1
             log(f"FAILED {name}\n{traceback.format_exc()}")

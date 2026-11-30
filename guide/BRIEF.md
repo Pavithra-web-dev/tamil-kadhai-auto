@@ -9,14 +9,17 @@ The channel already has 1,000+ subscribers. What's missing is **4,000 public wat
 and only long videos earn those. Long videos come first. Shorts exist only to send viewers to them.
 
 ## Weekly output (Monday → Sunday of the coming week)
-- **3 long videos**, dated Monday, Wednesday and Friday, **15–25 min** once rendered
+- **3 long videos**, dated Monday, Wednesday and Friday, **20–25 min** once rendered
   (the reference channels run 13 min to 2.8 h; longer stories earn more hours per viewer).
+  Never shorter than 18 min. Do not add more uploads per day: quality and length win the YPP
+  review, while mass-produced, templated uploads get rejected as "inauthentic content".
 - **4 Shorts**, dated Tuesday, Thursday, Saturday and Sunday, 45–75 s (YouTube allows Shorts up to 3 min; longer than 90 s loses viewers). Each one is a
   standalone "ஏன்?" mystery taken from a long video that is already out, and its description links
   that long video.
-- **Once a month:** make one "full story compilation" (60–120 min) by joining a finished series
-  (for example all Garuda Puranam parts) into one video. Deep Tamil Audiobooks' 2.8 h Siva Puranam
-  has 1.67M views. People play these in the background, so they earn the most watch hours.
+- **Once a month (first Sunday):** one "full story compilation" (60–120 min) joining 4–8 already
+  published long videos of one series (for example all Garuda Puranam parts) into one video.
+  Deep Tamil Audiobooks' 2.8 h Siva Puranam has 1.67M views. People play these in the background,
+  so they earn the most watch hours. No new script: see "Compilation job" in ROUTINE.md.
 
 ## Shorts formula (from the niche's top outliers)
 - One standalone **"[famous character] ஏன் [one strange specific act]?"** mystery per Short.
@@ -35,14 +38,13 @@ and only long videos earn those. Long videos come first. Shorts exist only to se
   the dead; (c) **Murugan / Shiva / temple origin stories** ("எவ்வாறு தோன்றினார்?", "Untold Story of
   ..."), the format of the 730K–790K reference videos. Tie these to the coming festival when one is
   near (Karthigai Deepam, Thaipusam, Shivaratri, Kandha Sashti, Vaikunta Ekadasi).
-- 1,500–2,500 Tamil words ≈ 15–25 min. Split into 6–10 chapters.
+- 2,000–2,600 Tamil words ≈ 20–25 min at rate "+4%". Split into 8–12 chapters.
 - Titles: Tamil question or "முழு கதை" + English keyword tail, as in
   "திருப்பதி எழுமலையான் எவ்வாறு தோன்றினார்? Untold Story of Tirupati Balaji in Tamil".
 - Pictures: one per beat, a beat being 6–10 s of speech, with every scene different.
 - Shape: cold open on the most dramatic moment (2 beats), "இந்த வீடியோவில்..." promise, then
   chapters every 45–90 s (`"chapter"` on the first beat of each), ending with a comment question +
   the next episode's name.
-- 900–1300 Tamil words ≈ 9–14 min at rate "+4%".
 
 ## Rules
 - Retell the epic faithfully: no invented scenes, no "this is real history", no fake numbers.

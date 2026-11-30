@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""run_due.py - the daily cloud publisher for @tamil_kadhaii (runs in GitHub Actions).
+
+Every job is a folder jobs/<slug>/ with:
+    meta.json    {"date": "2026-12-08", "title": ..., "description": ..., "tags": [...],
+                  "privacy": "public", "category": "24", "made_for_kids": false,
+                  "playlist": "PL... (optional)",
+                  "video_asset": "<file> (optional: an already-rendered video stored on the
+                                  GitHub release 'queued-videos'; then script.json is not needed)"}
+    script.json  the story (format in pipeline/make_video.py) - images are generated here
+
+Each run, oldest date first, up to MAX_PER_RUN jobs whose date has come (India time):
+    1. get the video: download video_asset, or generate images + render from script.json
+    2. upload to YouTube (description: {link:<slug>} -> that video's URL, {chapters} -> chapters)
+    3. record it in state/uploaded.json, move the job's text files to done/<slug>/
+The workflow then commits jobs/, done/ and state/.
+
+    python cloud/run_due.py            # do it
+    python cloud/run_due.py --dry-run  # list what is due, touch nothing
+    python cloud/run_due.py --render-only <slug>   # render one job, no upload (testing)
+
+Secrets come from environment variables: YT_TOKEN_JSON (contents of uploader/token.json),
+CF_ACCOUNT_ID + CF_API_TOKEN (images), optional GEMINI_API_KEY, GH_TOKEN (release download).
+"""
+import datetime, json, os, shutil, subprocess, sys, traceback
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+JOBS = os.path.join(ROOT, "jobs")
+DONE = os.path.join(ROOT, "done")
+LEDGER = os.path.join(ROOT, "state", "uploaded.json")
+LOG = os.path.join(ROOT, "state", "publish.log")
+WORK = os.environ.get("RENDER_DIR", os.path.join(ROOT, "_render"))
+MAX_PER_RUN = 3
+RELEASE = "queued-videos"
+SCOPES = ["https://www.googleapis.com/auth/youtube"]
+IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+
+
+def log(msg):
+    line = f"{datetime.datetime.now(IST):%Y-%m-%d %H:%M} IST  {msg}"
+    print(line, flush=True)
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
+def load(path, default):
+    return json.load(open(path, encoding="utf-8-sig")) if os.path.exists(path) else default
+
+
+def due_jobs(today, ledger):
+    jobs = []
+    for name in sorted(os.listdir(JOBS)) if os.path.isdir(JOBS) else []:
+        meta = load(os.path.join(JOBS, name, "meta.json"), None)
+        if not meta or name in ledger:
+            continue
+        if meta.get("date", "9999") <= today:
+            jobs.append((meta["date"], name, meta))
+    jobs.sort()
+    return jobs
+
+
+def run(cmd, **kw):
+    print("+", " ".join(cmd), flush=True)
+    subprocess.run(cmd, check=True, **kw)
+
+
+def build_video(name, meta):
+    """Return (video_path, chapters_text) for a job."""
+    job_dir = os.path.join(JOBS, name)
+    out_dir = os.path.join(WORK, name)
+    os.makedirs(out_dir, exist_ok=True)
+    if meta.get("video_asset"):
+        run(["gh", "release", "download", RELEASE, "-p", meta["video_asset"], "-D", out_dir,
+             "--clobber"])
+        return os.path.join(out_dir, meta["video_asset"]), ""
+    script = os.path.join(job_dir, "script.json")
+    if not os.path.exists(script):
+        raise SystemExit(f"{name}: no script.json and no video_asset")
+    shutil.copy(script, os.path.join(out_dir, "script.json"))
+    s = os.path.join(out_dir, "script.json")
+    py = sys.executable
+    try:
+        run([py, os.path.join(ROOT, "pipeline", "gen_image.py"), "fill", s])
+    except subprocess.CalledProcessError:
+        log(f"  {name}: image generation failed - rendering with plain backgrounds")
+    run([py, os.path.join(ROOT, "pipeline", "make_video.py"), s])
+    ch_path = os.path.join(out_dir, "out", "chapters.txt")
+    chapters = open(ch_path, encoding="utf-8").read().strip() if os.path.exists(ch_path) else ""
+    return os.path.join(out_dir, "out", "video.mp4"), chapters
+
+
+def youtube():
+    from google.auth.transport.requests import Request
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    info = os.environ.get("YT_TOKEN_JSON")
+    if not info:
+        raise SystemExit("YT_TOKEN_JSON secret is missing")
+    creds = Credentials.from_authorized_user_info(json.loads(info), SCOPES)
+    if not creds.valid:
+        creds.refresh(Request())
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def upload(yt, name, meta, video, chapters, ledger):
+    from googleapiclient.http import MediaFileUpload
+    desc = meta.get("description", "")
+    for folder, info in ledger.items():
+        desc = desc.replace("{link:" + folder + "}", info["url"])
+    if "{chapters}" in desc:
+        desc = desc.replace("{chapters}", chapters)
+    elif chapters and meta.get("add_chapters", True):
+        desc = desc.rstrip() + "\n\n" + chapters
+    if "{link:" in desc:
+        log(f"  {name}: a {{link:...}} target isn't uploaded yet; removing that line")
+        desc = "\n".join(l for l in desc.splitlines() if "{link:" not in l)
+    body = {
+        "snippet": {"title": meta["title"][:100], "description": desc[:5000],
+                    "tags": meta.get("tags", []), "categoryId": str(meta.get("category", "24")),
+                    "defaultLanguage": "ta", "defaultAudioLanguage": "ta"},
+        "status": {"privacyStatus": meta.get("privacy", "public"),
+                   "selfDeclaredMadeForKids": bool(meta.get("made_for_kids", False))},
+    }
+    media = MediaFileUpload(video, chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    vid = resp["id"]
+    url = f"https://youtu.be/{vid}"
+    log(f"UPLOADED {name} -> {url} ({resp.get('status', {}).get('privacyStatus')})")
+    if meta.get("playlist"):
+        try:
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": meta["playlist"],
+                "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+        except Exception as e:
+            log(f"  playlist skipped: {e}")
+    ledger[name] = {"id": vid, "url": url, "date": datetime.date.today().isoformat(),
+                    "title": meta["title"]}
+    json.dump(ledger, open(LEDGER, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.makedirs(DONE, exist_ok=True)
+    dest = os.path.join(DONE, name)
+    if os.path.exists(dest):
+        shutil.rmtree(dest)
+    shutil.move(os.path.join(JOBS, name), dest)
+
+
+def main():
+    args = sys.argv[1:]
+    os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
+    ledger = load(LEDGER, {})
+    if "--render-only" in args:
+        name = args[args.index("--render-only") + 1]
+        video, chapters = build_video(name, load(os.path.join(JOBS, name, "meta.json"), {}))
+        print(f"rendered {video}\n{chapters}")
+        return
+    today = datetime.datetime.now(IST).date().isoformat()
+    jobs = due_jobs(today, ledger)
+    upcoming = sum(1 for n in os.listdir(JOBS) if n not in ledger) if os.path.isdir(JOBS) else 0
+    if "--dry-run" in args:
+        print(f"due on {today}: {len(jobs)} (queued in total: {upcoming})")
+        for date, name, meta in jobs:
+            print(f"  {date}  {name}  ->  {meta['title']}")
+        return
+    if not jobs:
+        log(f"nothing due today ({upcoming} queued for later)")
+        return
+    yt = youtube()
+    failed = 0
+    for _, name, meta in jobs[:MAX_PER_RUN]:
+        try:
+            video, chapters = build_video(name, meta)
+            upload(yt, name, meta, video, chapters, ledger)
+        except BaseException:
+            failed += 1
+            log(f"FAILED {name}\n{traceback.format_exc()}")
+        shutil.rmtree(os.path.join(WORK, name), ignore_errors=True)
+    if failed:
+        sys.exit(f"{failed} job(s) failed - see state/publish.log")
+
+
+if __name__ == "__main__":
+    main()

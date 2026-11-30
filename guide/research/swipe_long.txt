@@ -1,0 +1,62 @@
+﻿
+  463 videos across 18 channels, outliers at 2.5x or better
+
+    88461.54x  2,300,000  vs        26 median   Kathai Thooral         கருட புராண கதை| Garuda puranam- part2 | Tamil mythol
+            Unclassified
+    45098.04x  2,300,000  vs        51 median   Era Reborn Tamil       Tsunami 2004 Tamil Nadu | The Untold Story | Based o
+            Unclassified
+    27450.98x  1,400,000  vs        51 median   Era Reborn Tamil       How the Dutch Stole Thiruchendur Murugan | The Forgo
+            The Question
+    226.75x        907  vs         4 median   தினம் ஒரு கதை          ✨குந்தி துர்வாச முனிவரிடம் பெற்ற வரம் என்ன?|கர்ணன் ப
+            Unclassified
+    218.00x        872  vs         4 median   தினம் ஒரு கதை          ✨அர்ஜுனனுக்கு குந்தி சொன்ன அந்த ஒரு வார்த்தை!|மறக்க 
+            Unclassified
+    191.00x        764  vs         4 median   தினம் ஒரு கதை          🔥“போர் வேண்டாம் மகனே!” – துரியோதனனிடம் காந்தாரி சொன்
+            Unclassified
+    175.75x        703  vs         4 median   தினம் ஒரு கதை          “அஸ்வத்தாமன் – சிரஞ்சீவியா? சாபம் பெற்றவனா?”|அஸ்வத்த
+            Unclassified
+    139.75x        559  vs         4 median   தினம் ஒரு கதை          🔱 காசியின் மறைக்கப்பட்ட ரகசியம் 🔱|ஆயிரம் ஆண்டுகள் மற
+            Unclassified
+    112.00x        448  vs         4 median   தினம் ஒரு கதை          📖மகாபாரதத்தை எழுதியது விநாயகரா?|உடைந்த தந்தத்தின் உண
+            Unclassified
+    82.75x        662  vs         8 median   Mythic Tamil Kathaigal மகாதேவனின் கோரமான ருத்ரம்! | Jalandhara vs Shiva - E
+            The Comparison
+    82.50x        330  vs         4 median   தினம் ஒரு கதை          "சகுணி இறந்தபோது கிருஷ்ணர் ஏன் அழுதார்?"|காந்தாரியிட
+            Unclassified
+    78.00x        468  vs         6 median   Aaradhya Tales Tamil   முருகன்  | முழு வீடியோ | Lord Murugan Story in TAMIL
+            Unclassified
+    76.75x        307  vs         4 median   தினம் ஒரு கதை          🔥தேவவிரதன் எப்படி பீஷ்மரானார்?|தந்தைக்காக வாழ்க்கையே
+            Unclassified
+    43.38x        347  vs         8 median   Mythic Tamil Kathaigal சிவனின் ஒரே புன்னகை! அழிந்தது மூன்று அசுர நகரங்கள்! 
+            Unclassified
+    37.85x        984  vs        26 median   Kathai Thooral         மச்சவதாரம்| lord Vishnu dasavatharam|Matsya avatar|@
+            Unclassified
+    26.77x        696  vs        26 median   Kathai Thooral         சிந்திக்க வைக்கும் கதை|Comedy motivational story in 
+            Unclassified
+    16.73x        435  vs        26 median   Kathai Thooral         கருட புராண கதை| Garuda purana kathai | Tamil mytholo
+            Unclassified
+    16.19x        421  vs        26 median   Kathai Thooral         சிவன் கதை| திருவிளையாடற் புராணம்| Tamil mythological
+            Unclassified
+    14.88x        387  vs        26 median   Kathai Thooral         உங்கள் வாழ்க்கையை மாற்றும் கதை|Tamil Motivational st
+            Unclassified
+    14.79x        732  vs        49 median   அதுதான் ரகசியம்        மீனாட்சி அம்மன் காட்சி கொடுத்த அதிசயம் 😱 | இப்பவும் 
+            Unclassified
+    13.33x         80  vs         6 median   Aaradhya Tales Tamil   ஐயப்ப சுவாமி மாலை மகிமை - Part 2 | Ayyappa Swamy Maa
+            Unclassified
+    13.27x        345  vs        26 median   Kathai Thooral         எது பாவம்? எது புண்ணியம்?|Motivational and spiritual
+            Unclassified
+    12.62x        328  vs        26 median   Kathai Thooral         நீங்கள் சிறந்தவரா? |Swami Vivekanandar's story | Tam
+            Unclassified
+    11.62x         93  vs         8 median   Mythic Tamil Kathaigal நரசிம்மரையே அடக்கிய சிவபெருமான்! | Sarabeshwarar Ava
+            Unclassified
+     9.23x        240  vs        26 median   Kathai Thooral         எந்த பிரச்சனைக்கும் தீர்வு உண்டு | Tamil Motivationa
+            Unclassified
+
+  formulas among the outliers
+    71x  Unclassified
+     5x  The Question
+     2x  The Comparison
+     1x  The List
+     1x  The Statistic
+     1x  The Insider
+

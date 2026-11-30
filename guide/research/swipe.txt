@@ -1,0 +1,63 @@
+﻿
+  584 videos across 15 channels, outliers at 3.0x or better
+
+    552.63x  2,100,000  vs     3,800 median   Kathai Thooral (Shorts விதுரன் பதில் - தர்மன் ஏன் முகத்தை மறைத்து போனான்?| 
+            Unclassified
+    235.79x    896,000  vs     3,800 median   Kathai Thooral (Shorts திரௌபதி ஏன் 2 வரங்கள் மட்டுமே கேட்டாள்?| Mahabharath
+            Unclassified
+    210.53x  2,000,000  vs     9,500 median   Tamil Factory (Shorts) Karna's Powerful Bow Will Return in Kalki Avatar! | 
+            Unclassified
+    95.53x    363,000  vs     3,800 median   Kathai Thooral (Shorts மகாபாரத கதாபாத்திரங்கள்| Mahabharatham characters st
+            Unclassified
+    59.96x     14,000  vs       233 median   தமிழ் சிறகுகள்  (Short ராமர் vs ராவணன் இறுதிப்போர்! 🔥 ராவண வதம் | Tamil Ram
+            The Comparison
+    52.89x    201,000  vs     3,800 median   Kathai Thooral (Shorts துரியோதனன் ஏன் இடது தொடையை காட்டினான்?| மகாபாரத கதை 
+            Unclassified
+    38.99x    347,000  vs     8,900 median   அதுதான் ரகசியம் (Short கோவிலில் சிலைகளை வழிபடுவது முட்டாள்தனம் என்றார்  😳 A
+            Unclassified
+    35.42x    170,000  vs     4,800 median   Viral Starry - Devotio Thalapathy Vijay Visit Kollur Mookambika Temple 🙏✨ S
+            Unclassified
+    33.68x    128,000  vs     3,800 median   Kathai Thooral (Shorts கர்ணனின் உண்மையான பெயர் கர்ணன் இல்லை | மகாபாரதம்| Ma
+            Unclassified
+    29.21x    260,000  vs     8,900 median   அதுதான் ரகசியம் (Short பூஜை அறையில் சட்கோண வடிவ கோலம் போடுங்க, அதில் சரவணபவ
+            Unclassified
+    27.38x    657,000  vs    24,000 median   AVN in Kadhaippoma (Sh Aanmeega thagavalgal in tamil | ஆன்மீக கதைகள் தமிழில
+            Unclassified
+    26.85x    239,000  vs     8,900 median   அதுதான் ரகசியம் (Short தஞ்சை கோவில் கட்டியது சோழர்கள் மட்டும் அல்ல  #athuth
+            Unclassified
+    23.60x    210,000  vs     8,900 median   அதுதான் ரகசியம் (Short எம தீபம் ஏற்ற தவறவிட்டதீங்க #tamilspiritual #tamilcu
+            Unclassified
+    18.68x     71,000  vs     3,800 median   Kathai Thooral (Shorts Karnan vs Arjunan| Mahabharatham shorts in Tamil @Ka
+            The Comparison
+    17.88x    429,000  vs    24,000 median   AVN in Kadhaippoma (Sh Aanmeega thagavalgal in tamil | ஆன்மீக கதைகள் தமிழில
+            Unclassified
+    15.83x    380,000  vs    24,000 median   AVN in Kadhaippoma (Sh Aanmeega thagavalgal in tamil | ஆன்மீக கதைகள் தமிழில
+            Unclassified
+    15.62x     75,000  vs     4,800 median   Viral Starry - Devotio The Correct Way to Welcome Goddess Amman Home on Aad
+            Unclassified
+    15.26x     58,000  vs     3,800 median   Kathai Thooral (Shorts பீமன் விரும்பாத போர்?|Mahabharatham shorts in Tamil 
+            Unclassified
+    13.89x    132,000  vs     9,500 median   Tamil Factory (Shorts) கர்ணன் ஏன் சாகவே இல்ல? ☀️ | The Untold Truth from Ma
+            Unclassified
+    13.82x    123,000  vs     8,900 median   அதுதான் ரகசியம் (Short நாளை சிவன் கோவிலில் நடக்கபோகும் அற்புதம் #lordshiva 
+            Unclassified
+    13.64x  1,500,000  vs   110,000 median   Maran Myths (Shorts)   ராமரை காயப்படுத்திய அனுமன்? 😱 The Emotional Reason W
+            Unclassified
+    13.16x     50,000  vs     3,800 median   Kathai Thooral (Shorts பாண்டவர்களின் வயது எவ்வளவு| Mahabharatham shorts tam
+            Unclassified
+    12.96x    105,000  vs     8,100 median   MAAYAM STUDIOS (Shorts The Sound of Snakes Still Heard Today | Guaranteed W
+            Unclassified
+    12.85x      3,000  vs       233 median   தமிழ் சிறகுகள்  (Short திருப்பரங்குன்றம் முருகனின் அருள் தரிசனம் 🙏🔱 | Thiru
+            Unclassified
+    11.82x  1,300,000  vs   110,000 median   Maran Myths (Shorts)   😭 ராமர் செய்த சிவலிங்கத்தை உடைக்கப் பார்த்த அனுமன்! 
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: Purana sakthi (Shorts) (1)
+
+  formulas among the outliers
+    76x  Unclassified
+     3x  The Comparison
+     2x  The Question
+     1x  The Stack
+

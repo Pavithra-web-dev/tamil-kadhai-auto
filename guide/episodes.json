@@ -1,0 +1,11 @@
+[
+ {"slug": "ep05-short", "kind": "short", "date": "2026-12-01", "topic": "Amba asks Bhishma to marry her (Mahabharatham Part 5, old serial format)"},
+ {"slug": "long01-amba", "kind": "long", "date": "2026-11-30", "series": "Mahabharatham", "topic": "Amba full story: Kashi swayamvaram to Shikhandi and Bhishma's fall"},
+ {"slug": "short-1130-karna-kavacham", "kind": "short", "date": "2026-11-30", "source": "Mahabharatham", "topic": "Why Karna gave away his kavacha-kundalam to Indra disguised as a Brahmin (Surya's warning, Vasavi shakti)"},
+ {"slug": "short-1202-kumbhakarna-sleep", "kind": "short", "date": "2026-12-02", "source": "Ramayanam", "topic": "Why Kumbhakarna slept 6 months (Saraswati on his tongue, Indrasanam -> Nidrasanam boon)"},
+ {"slug": "short-1203-arjuna-brihannala", "kind": "short", "date": "2026-12-03", "source": "Mahabharatham", "topic": "Why Arjuna lived 1 year as Brihannala (Urvashi's curse, reduced by Indra)"},
+ {"slug": "long02-garuda-soul-journey", "kind": "long", "date": "2026-12-04", "series": "Garuda Puranam", "topic": "Garuda Puranam Part 1: the soul's journey after death (Yamadutas, 10-day pindas, 13th day, Yama's path, 16 cities, Vaitarani, Yama's court)"},
+ {"slug": "short-1204-vali-hidden-arrow", "kind": "short", "date": "2026-12-04", "source": "Ramayanam", "topic": "Why Rama killed Vali from hiding (Ruma, Valmiki's answer + Kamban's Lakshmana reason, Angada)"},
+ {"slug": "short-1205-dharman-dog", "kind": "short", "date": "2026-12-05", "source": "Mahabharatham", "topic": "Why Dharman refused heaven without the dog (Mahaprasthanika, dog was Dharma Deva)"},
+ {"slug": "short-1206-murugan-palani", "kind": "short", "date": "2026-12-06", "source": "Puranam", "topic": "Why Murugan stands as an ascetic at Palani (Narada's gnana pazham, 'Pazham nee')"}
+]

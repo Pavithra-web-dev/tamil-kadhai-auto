@@ -68,6 +68,59 @@ def motion_filter(kind, frames, W, H, fast=False):
             f"eq=contrast=1.06:saturation=1.12,vignette=PI/5,format=yuv420p")
 
 
+# Moving effects layered over each AI picture so scenes feel like clips, not slides.
+# Picked from the beat's "screen" prompt (first matching rule wins), or set "fx" on a beat:
+# embers | rain | rays | smoke | dust | none
+FX_RULES = [
+    ("embers", ("fire", "flame", "burn", "battle", "war ", "warrior", "yagna", "yajna", "homa",
+                "lamp", "torch", "arrow", "sword", "lava", "blaze", "deepam")),
+    ("rain", ("rain", "storm", "thunder", "lightning", "monsoon")),
+    ("rays", ("temple", "divine", "deity", "god", "heaven", "sun", "glow", "golden light",
+              "blessing", "vaikunta", "kailash", "halo", "radiant")),
+    ("smoke", ("smoke", "mist", "fog", "night", "dark", "naraka", "hell", "yama", "death",
+               "ghost", "forest", "cave", "river", "shadow", "cremation", "underworld")),
+]
+
+
+def pick_fx(beat):
+    if beat.get("fx"):
+        return beat["fx"]
+    s = f" {(beat.get('screen') or '').lower()} "
+    for fx, words in FX_RULES:
+        if any(w in s for w in words):
+            return fx
+    return "dust"
+
+
+def fx_layer(fx, W, H, d):
+    """Return (source filter chain for the overlay, screen-blend opacity, extra filter on result)."""
+    flicker = "eq=brightness='0.02*sin(2*PI*1.7*t)+0.012*sin(2*PI*4.1*t)':eval=frame"
+    grey = f"color=c=0x808080:r={FPS}:d={d:.3f}"
+    if fx == "embers":  # warm sparks rising, plus lamp-light flicker
+        # (noise on grey spans ~76-175, so >174 keeps about 1% of pixels as sparks)
+        return (f"{grey}:s={W // 6}x{H // 6},noise=alls=100:allf=u,"
+                f"lutyuv=y='if(gt(val,174),255,0)':u=128:v=128,scroll=vertical=0.005,"
+                f"scale={W}:{H}:flags=neighbor,gblur=sigma=3,format=gbrp,"
+                "colorchannelmixer=rr=1:gg=0.55:bb=0.12"), 1.0, flicker
+    if fx == "dust":  # slow golden motes in the air
+        return (f"{grey}:s={W // 9}x{H // 9},noise=alls=100:allf=u,"
+                f"lutyuv=y='if(gt(val,174),255,0)':u=128:v=128,scroll=vertical=0.0012:horizontal=0.0006,"
+                f"scale={W}:{H}:flags=neighbor,gblur=sigma=3,format=gbrp,"
+                "colorchannelmixer=rr=1:gg=0.85:bb=0.55"), 0.7, ""
+    if fx == "rain":  # falling streaks
+        return (f"{grey}:s={W // 4}x{H // 16},noise=alls=100:allf=u,"
+                f"lutyuv=y='if(gt(val,172),255,0)':u=128:v=128,scroll=vertical=-0.03,"
+                f"scale={W}:{H}:flags=bilinear,format=gbrp,"
+                "colorchannelmixer=rr=0.75:gg=0.82:bb=1"), 0.35, ""
+    if fx == "smoke":  # soft drifting mist
+        return (f"color=c=0x303030:r={FPS}:d={d:.3f}:s={W // 8}x{H // 8},noise=alls=90:allf=u,"
+                f"gblur=sigma=5,scroll=horizontal=0.0015,scale={W}:{H}:flags=bicubic,format=gbrp"), 0.45, ""
+    if fx == "rays":  # slowly turning warm light
+        return (f"gradients=s={W // 4}x{H // 4}:c0=0x000000:c1=0xffc864:n=2:speed=0.006:"
+                f"r={FPS}:d={d:.3f},scale={W}:{H},format=gbrp"), 0.3, ""
+    return None, 0, ""
+
+
 def make_sfx(work):
     """Generate the whoosh, boom and drone ingredients once (all synthesized, no copyright)."""
     whoosh = os.path.join(work, "whoosh.wav")
@@ -173,7 +226,7 @@ def main():
             dr, gap = dr // 2, gap * 0.5
         b_rate, b_pitch = shift(rate, dr, "%"), shift(pitch, dp, "Hz")
         mp3 = os.path.join(work, f"b{i:03d}.mp3")
-        key = f"v2|{voice}|{b_rate}|{b_pitch}|{text}|{beat.get('image', '')}|{W}"
+        key = f"v3|{pick_fx(beat)}|{voice}|{b_rate}|{b_pitch}|{text}|{beat.get('image', '')}|{W}"
         key_file = os.path.join(work, f"b{i:03d}.key")
         cached = (os.path.exists(key_file) and open(key_file, encoding="utf-8").read() == key
                   and os.path.exists(mp3) and os.path.exists(os.path.join(work, f"s{i:03d}.mp4")))
@@ -207,7 +260,15 @@ def main():
         elif img and os.path.exists(img):
             kind = "in" if i == 0 else MOTIONS[(i * 3) % len(MOTIONS)]
             vf = motion_filter(kind, frames, W, H, fast=(i == 0 or mood in ("action", "reveal")))
-            ff(["-loop", "1", "-i", img, "-vf", vf, "-frames:v", str(frames),
+            layer, opacity, post = fx_layer(pick_fx(beat), W, H, d)
+            if layer:
+                graph = (f"[0:v]{vf},format=gbrp[b];{layer}[l];"
+                         f"[b][l]blend=all_mode=screen:all_opacity={opacity}"
+                         f"{',' + post if post else ''},format=yuv420p[v]")
+                args = ["-filter_complex", graph, "-map", "[v]"]
+            else:
+                args = ["-vf", vf]
+            ff(["-loop", "1", "-i", img, *args, "-frames:v", str(frames),
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg])
         else:
             c0, c1 = PALETTES[i % len(PALETTES)]

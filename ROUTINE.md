@@ -13,6 +13,12 @@ week's videos as job folders and push them. You do not render or upload anything
 4. `guide/episodes.json` + `state/uploaded.json` + the folder names in `jobs/` and `done/`:
    never repeat a topic that appears in any of them.
 
+## Month plan comes first
+If `guide/MONTH-PLAN.md` lists topics for the coming week's dates, use exactly those topics,
+formats and link targets (it overrides the rotation below). Only invent topics for dates it
+doesn't cover. When the plan runs out within the next 2 weeks, add a line to your final reply:
+"MONTH-PLAN.md ends on <date> - time for a new month plan."
+
 ## What to make
 For the 7 days Monday → Sunday after this run (India time), per BRIEF.md:
 - 3 long videos (Mon, Wed, Fri) and 4 Shorts (Tue, Thu, Sat, Sun).

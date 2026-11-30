@@ -165,7 +165,15 @@ def main():
     jobs = due_jobs(today, ledger)
     upcoming = sum(1 for n in os.listdir(JOBS) if n not in ledger) if os.path.isdir(JOBS) else 0
     if "--dry-run" in args:
-        if os.environ.get("YT_TOKEN_JSON"):  # read-only check that the YouTube sign-in works
+        import re  # shape check of each secret, never printing a value
+        e = {k: (os.environ.get(k) or "").strip() for k in
+             ("YT_TOKEN_JSON", "CF_ACCOUNT_ID", "CF_API_TOKEN", "GEMINI_API_KEY")}
+        print("secret check:",
+              "YT_TOKEN_JSON", "OK" if e["YT_TOKEN_JSON"].startswith("{") and "refresh_token" in e["YT_TOKEN_JSON"] else "WRONG",
+              "| CF_ACCOUNT_ID", "OK" if re.fullmatch(r"[0-9a-f]{32}", e["CF_ACCOUNT_ID"]) else "WRONG",
+              "| CF_API_TOKEN", "OK" if re.fullmatch(r"[A-Za-z0-9_\-]{30,60}", e["CF_API_TOKEN"]) else "WRONG",
+              "| GEMINI_API_KEY", "OK" if re.fullmatch(r"(AIza|AQ\.)[A-Za-z0-9_\-.]{20,}", e["GEMINI_API_KEY"]) else "WRONG")
+        if os.environ.get("YT_TOKEN_JSON", "").strip().startswith("{"):  # read-only YouTube check
             ch = youtube().channels().list(part="snippet", mine=True).execute()
             print("YouTube sign-in OK:", [c["snippet"]["title"] for c in ch.get("items", [])])
         print(f"due on {today}: {len(jobs)} (queued in total: {upcoming})")

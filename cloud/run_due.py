@@ -152,7 +152,15 @@ def upload(yt, name, meta, video, chapters, ledger):
     shutil.move(os.path.join(JOBS, name), dest)
 
 
+def clean_secrets():
+    """Secrets set from Windows PowerShell arrive with a BOM / newline; strip them for all steps."""
+    for k in ("YT_TOKEN_JSON", "CF_ACCOUNT_ID", "CF_API_TOKEN", "GEMINI_API_KEY"):
+        if os.environ.get(k):
+            os.environ[k] = os.environ[k].strip().lstrip("﻿").strip()
+
+
 def main():
+    clean_secrets()
     args = sys.argv[1:]
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
     ledger = load(LEDGER, {})
@@ -173,7 +181,6 @@ def main():
               "| CF_ACCOUNT_ID", "OK" if re.fullmatch(r"[0-9a-f]{32}", e["CF_ACCOUNT_ID"]) else "WRONG",
               "| CF_API_TOKEN", "OK" if re.fullmatch(r"[A-Za-z0-9_\-]{30,60}", e["CF_API_TOKEN"]) else "WRONG",
               "| GEMINI_API_KEY", "OK" if re.fullmatch(r"(AIza|AQ\.)[A-Za-z0-9_\-.]{20,}", e["GEMINI_API_KEY"]) else "WRONG")
-        print("secret lengths:", {k: (len(v), hex(ord(v[0])) if v else None) for k, v in e.items()})
         if os.environ.get("YT_TOKEN_JSON", "").strip().startswith("{"):  # read-only YouTube check
             ch = youtube().channels().list(part="snippet", mine=True).execute()
             print("YouTube sign-in OK:", [c["snippet"]["title"] for c in ch.get("items", [])])

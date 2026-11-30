@@ -159,6 +159,9 @@ def main():
     jobs = due_jobs(today, ledger)
     upcoming = sum(1 for n in os.listdir(JOBS) if n not in ledger) if os.path.isdir(JOBS) else 0
     if "--dry-run" in args:
+        if os.environ.get("YT_TOKEN_JSON"):  # read-only check that the YouTube sign-in works
+            ch = youtube().channels().list(part="snippet", mine=True).execute()
+            print("YouTube sign-in OK:", [c["snippet"]["title"] for c in ch.get("items", [])])
         print(f"due on {today}: {len(jobs)} (queued in total: {upcoming})")
         for date, name, meta in jobs:
             print(f"  {date}  {name}  ->  {meta['title']}")

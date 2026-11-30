@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "series": "மகாபாரதம் • ஏன்?",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "mood": "suspense",
+   "text": "எந்த ஆயுதமும் துளைக்க முடியாத கவசம். அதை கர்ணன் தன் கையாலேயே வெட்டிக் கொடுத்தான். ஏன் தெரியுமா?",
+   "screen": "Extreme close-up of a glowing golden armour fused into a warrior's chest, a dagger's edge touching it, sparks of golden light, dark background"
+  },
+  {
+   "mood": "calm",
+   "text": "எல்லாரும் சொல்லுவாங்க, கர்ணன் ஏமாந்துட்டான்னு. ஆனா உண்மை அது இல்ல.",
+   "screen": "Karna: tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings. Medium shot of Karna standing alone on a river bank at dusk, looking down thoughtfully"
+  },
+  {
+   "mood": "suspense",
+   "text": "போருக்கு முன்னாடி ஒரு ராத்திரி. கர்ணன் கனவுல சூரிய பகவான் வந்தாரு.",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour, golden earrings) asleep in a dim tent, a blazing figure of the Sun god Surya appearing above him in a dream, surrounded by golden rays"
+  },
+  {
+   "mood": "emotional",
+   "text": "மகனே, நாளைக்கு இந்திரன் ஒரு பிராமணரா வருவான். உன் கவசத்தைக் கேப்பான். கொடுக்காதே, அது தான் உன் உயிர்.",
+   "screen": "Close-up of Surya, the radiant Sun god with a golden crown and a fiery halo, face full of worry, reaching out a glowing hand"
+  },
+  {
+   "mood": "calm",
+   "text": "கர்ணன் சிரிச்சுக்கிட்டே சொன்னான். கேட்டவங்களுக்கு இல்லைன்னு நான் சொன்னதே இல்லையே.",
+   "screen": "Close-up of Karna's face (dark-skinned, long black hair, glowing golden earrings) with a calm gentle smile, warm golden light on his face"
+  },
+  {
+   "mood": "suspense",
+   "text": "மறுநாள் காலை. கங்கை கரையில சூரிய வணக்கம். பின்னாடி ஒரு குரல் கேட்டுச்சு.",
+   "screen": "Wide shot from behind: Karna (golden armour, long black hair) standing waist-deep in the Ganga at sunrise offering water to the sun, an old Brahmin in white robes approaching on the bank behind him"
+  },
+  {
+   "mood": "action",
+   "text": "ஒரு வயசான பிராமணர். கர்ணா, உன் கவச குண்டலத்தை எனக்கு தானமா கொடு.",
+   "screen": "Low-angle shot of an old Brahmin with a long white beard and white robes holding out his hand, his eyes secretly glowing like the god Indra, golden morning light"
+  },
+  {
+   "mood": "emotional",
+   "text": "கர்ணனுக்கு தெரியும், இது இந்திரன் தான்னு. ஆனா ஒரு நொடி கூட யோசிக்கல. உடம்போட ஒட்டிப் பிறந்த கவசத்தை வெட்டி எடுத்தான்.",
+   "screen": "Karna (dark-skinned, long black hair) bravely cutting the golden armour from his own chest with a dagger, blood and golden light, his face calm, sunrise behind him"
+  },
+  {
+   "mood": "reveal",
+   "text": "கர்ணன் ஏமாறல. தெரிஞ்சே தன் உயிரையே தானமா கொடுத்தான். இதுதான் உண்மையான கொடை.",
+   "screen": "Epic wide shot of Karna standing on a hill at sunset holding the divine spear, without his armour, the giant sun behind him like a halo, rays across the sky"
+  },
+  {
+   "mood": "calm",
+   "text": "நீங்க கர்ணன் இடத்துல இருந்தா கொடுத்திருப்பீங்களா? கமெண்ட்ல சொல்லுங்க. முழு கதை channel-ல இருக்கு.",
+   "screen": "Golden glowing silhouette of Karna bowing to the rising sun over the Ganga river, peaceful and divine"
+  }
+ ]
+}

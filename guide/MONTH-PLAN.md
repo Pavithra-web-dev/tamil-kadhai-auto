@@ -1,5 +1,7 @@
 # Month plan: Dec 14, 2026 – Jan 10, 2027 (approved 2026-12-01)
 
+Plan ends: 2027-01-10
+
 The Sunday writer uses the topic listed for each date. Write the full script and package from
 these working titles (final titles follow the title rules in BRIEF.md; hooks scored as usual).
 Each Short links the long video named in its row via `{link:<that job's folder>}`.

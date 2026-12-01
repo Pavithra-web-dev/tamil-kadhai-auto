@@ -6,6 +6,9 @@ on:
     - cron: "0 10 * * 0"   # Sunday 3:30 PM retry (Claude usage refills in a few hours)
     - cron: "30 3 * * 3"   # Wednesday 9:00 AM backup: fills any empty days left this week
     # Retries/backups do nothing (and use no Claude usage) when every day is already written.
+    - cron: "35 18 * * *"  # 12:05 AM catch-up: writes the first unwritten week up to the month plan's end
+    - cron: "35 23 * * *"  # 5:05 AM catch-up
+    - cron: "35 4 * * *"   # 10:05 AM catch-up (all three stay clear of the 3:17/4:53 PM uploads)
   workflow_dispatch:
     inputs:
       task:
@@ -40,18 +43,33 @@ jobs:
 
       - name: Find days that still need a script
         id: gap
+        env:
+          CATCHUP: ${{ contains(fromJSON('["35 18 * * *","35 23 * * *","35 4 * * *"]'), github.event.schedule) }}
         run: |
           export TZ=Asia/Kolkata
           python - <<'EOF' >> "$GITHUB_OUTPUT"
-          import datetime as dt, glob, json
+          import datetime as dt, glob, json, os, re
           today = dt.date.today()
-          # Sunday: the whole coming week. Other days: tomorrow up to this Sunday.
-          end = today + dt.timedelta(days=7 if today.isoweekday() == 7 else 7 - today.isoweekday())
           have = set()
           for p in glob.glob("jobs/*/meta.json") + glob.glob("done/*/meta.json"):
               try: have.add(json.load(open(p, encoding="utf-8-sig")).get("date"))
               except Exception: pass
-          days = [today + dt.timedelta(days=i) for i in range(1, (end - today).days + 1)]
+          if os.environ.get("CATCHUP") == "true":
+              # first week (Mon-Sun) up to the month plan's end that still has an unwritten day
+              m = re.search(r"Plan ends: (\d{4}-\d{2}-\d{2})", open("guide/MONTH-PLAN.md", encoding="utf-8").read())
+              plan_end = dt.date.fromisoformat(m.group(1)) if m else today
+              first = next((today + dt.timedelta(days=i) for i in range(1, (plan_end - today).days + 1)
+                            if (today + dt.timedelta(days=i)).isoformat() not in have), None)
+              if first is None:
+                  days = [today + dt.timedelta(days=1)]
+                  end = days[0]
+              else:
+                  end = first + dt.timedelta(days=7 - first.isoweekday())
+                  days = [first + dt.timedelta(days=i) for i in range((end - first).days + 1)]
+          else:
+              # Sunday: the whole coming week. Other days: tomorrow up to this Sunday.
+              end = today + dt.timedelta(days=7 if today.isoweekday() == 7 else 7 - today.isoweekday())
+              days = [today + dt.timedelta(days=i) for i in range(1, (end - today).days + 1)]
           missing = [d.isoformat() for d in days if d.isoformat() not in have]
           print("start=" + days[0].isoformat())
           print("end=" + end.isoformat())

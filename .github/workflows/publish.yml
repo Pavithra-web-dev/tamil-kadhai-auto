@@ -2,7 +2,8 @@ name: Daily publish
 
 on:
   schedule:
-    - cron: "0 10 * * *"   # 3:30 PM India time, every day
+    - cron: "47 9 * * *"   # 3:17 PM India time, every day
+    - cron: "23 11 * * *"  # 4:53 PM backup: uploads only what the first run missed (state/uploaded.json)
   workflow_dispatch:
     inputs:
       mode:

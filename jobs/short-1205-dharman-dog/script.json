@@ -1,0 +1,25 @@
+{
+  "format": "short",
+  "series": "மகாபாரதம் • ஏன்?",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "beats": [
+    {"text": "தர்மன் உடலோடு சொர்க்கம் போனார்னு உங்களுக்குத் தெரியும். ஆனா, ஒரு நாய்க்காக அந்த சொர்க்கத்தையே அவர் மறுத்தார் தெரியுமா?",
+     "screen": "Yudhishthira on a snowy peak with a dog"},
+    {"text": "எல்லோரும் நினைப்பது, அது ஒரு சாதாரண நாய் என்று. இல்லை.",
+     "screen": "The dog's eyes glowing faintly"},
+    {"text": "போருக்குப் பல வருடங்கள் கழித்து, பாண்டவர்களும் திரௌபதியும் இமயமலை நோக்கி கடைசிப் பயணம் தொடங்கினார்கள். பின்னால் ஒரு நாய் வந்தது.",
+     "screen": "Six figures and a dog walking into the Himalayas"},
+    {"text": "வழியில் திரௌபதி, சகாதேவன், நகுலன், அர்ஜுனன், பீமன், ஒவ்வொருவராக விழுந்தார்கள். மிஞ்சியது, தர்மனும் நாயும் மட்டும்.",
+     "screen": "Footprints in snow, one by one ending"},
+    {"text": "இந்திரன் தேரோடு வந்தான். ஏறிக்கொள். ஆனால் நாய்க்கு சொர்க்கத்தில் இடமில்லை.",
+     "screen": "Indra's golden chariot descending"},
+    {"text": "தர்மன் சொன்னார். என்னை நம்பி வந்த உயிரைக் கைவிட மாட்டேன். நாய் இல்லாமல், சொர்க்கம் வேண்டாம்.",
+     "screen": "Yudhishthira's hand on the dog's head"},
+    {"text": "அந்த நொடி, நாய் மறைந்தது. அங்கே நின்றவர் தர்ம தேவன். மகனைச் சோதிக்க வந்த தந்தை.",
+     "screen": "The dog turning into the god Dharma in light"},
+    {"text": "ஒரு நாயைக் கைவிடாதவனுக்காக, சொர்க்கத்தின் வாசல் திறந்தது. முழு கதை, channel-ல இருக்கு.",
+     "screen": "Gates of heaven opening"}
+  ]
+}

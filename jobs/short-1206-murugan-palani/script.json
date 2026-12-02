@@ -1,0 +1,25 @@
+{
+  "format": "short",
+  "series": "முருகன் கதை • ஏன்?",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "beats": [
+    {"text": "பழனி முருகனை உங்களுக்குத் தெரியும். ஆனா, அவரை அம்மா அப்பாவை விட்டுப் பிரிய வைத்த அந்த ஒரு பழம் பற்றித் தெரியுமா?",
+     "screen": "Palani hill temple at dawn"},
+    {"text": "எல்லோரும் நினைப்பது, அது வெறும் துறவிக் கோலம் என்று. இல்லை.",
+     "screen": "Dandayudhapani with staff"},
+    {"text": "ஒரு நாள், நாரதர் கைலாசத்துக்கு ஒரு ஞானப்பழத்தைக் கொண்டு வந்து சிவனிடம் கொடுத்தார்.",
+     "screen": "Narada offering a golden fruit to Shiva"},
+    {"text": "பழம் ஒன்று. பிள்ளைகள் இரண்டு. உலகத்தை முதலில் சுற்றி வருபவருக்கே பழம் என்றார் சிவன்.",
+     "screen": "Murugan and Ganesha before Shiva and Parvati"},
+    {"text": "முருகன் மயில் மேல் உலகைச் சுற்றப் பறந்தார். விநாயகர், அம்மையப்பனை வலம் வந்தார். நீங்களே என் உலகம்.",
+     "screen": "Peacock flying over oceans; Ganesha circling his parents"},
+    {"text": "திரும்பி வந்த முருகன், பழம் விநாயகர் கையில் இருப்பதைப் பார்த்தார். கோபத்தில், எல்லாவற்றையும் துறந்து, தெற்கே ஒரு மலையில் ஆண்டியாக நின்றார்.",
+     "screen": "Murugan walking away, leaving his ornaments"},
+    {"text": "தேடி வந்த சிவனும் பார்வதியும் சொன்னார்கள். பழம் நீ. அந்த மலைதான் இன்று பழனி.",
+     "screen": "Shiva and Parvati on the hill with Murugan"},
+    {"text": "பழம் கிடைக்கவில்லை. ஆனால் ஒரு மலையே அவர் பெயரைச் சுமக்கிறது. முழு கதை, channel-ல இருக்கு.",
+     "screen": "Palani hill with lamps"}
+  ]
+}

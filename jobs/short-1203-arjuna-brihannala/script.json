@@ -1,0 +1,25 @@
+{
+  "format": "short",
+  "series": "மகாபாரதம் • ஏன்?",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "beats": [
+    {"text": "அர்ஜுனன் எந்தப் போரிலும் தோற்றதில்லைன்னு உங்களுக்குத் தெரியும். ஆனா, அவன் வீர வாழ்க்கையையே முடிக்க இருந்த ஒரு சாபம் எது தெரியுமா?",
+     "screen": "Arjuna with Gandiva, shadow of a woman behind"},
+    {"text": "எல்லோரும் நினைப்பது, மறைந்து வாழ அவனே பெண் வேடம் போட்டான் என்று. இல்லை.",
+     "screen": "Bangles and a bow side by side"},
+    {"text": "வனவாசத்தின் போது, தெய்வீக ஆயுதங்களைப் பெற அர்ஜுனன் இந்திரலோகம் சென்றான்.",
+     "screen": "Arjuna in Indra's heavenly court"},
+    {"text": "ஒரு இரவு, ஊர்வசி அவனிடம் வந்தாள். அர்ஜுனன் கை கூப்பினான். நீங்கள் என் முன்னோர் புரூரவஸின் மனைவி. எனக்குத் தாய் போன்றவர்.",
+     "screen": "Urvashi at the door, Arjuna with folded hands"},
+    {"text": "அவமானப்பட்ட ஊர்வசி சபித்தாள். நீ ஆண்மை இழந்து, பெண்களின் நடுவில் வாழ்வாய்.",
+     "screen": "Urvashi's furious face"},
+    {"text": "இந்திரன் அந்தச் சாபத்தை ஒரே வருடமாகக் குறைத்தார். இது உனக்கு உதவும் என்றார்.",
+     "screen": "Indra consoling Arjuna"},
+    {"text": "பதின்மூன்றாம் வருடம், விராட அரண்மனையில், அர்ஜுனன் பிருகன்னளை என்ற நடன ஆசிரியராக மறைந்து வாழ்ந்தான்.",
+     "screen": "Brihannala teaching dance to princess Uttara"},
+    {"text": "அவனை அழிக்க வந்த சாபமே, பாண்டவர்களைக் காப்பாற்றியது. முழு கதை, channel-ல இருக்கு.",
+     "screen": "Arjuna lifting Gandiva again"}
+  ]
+}

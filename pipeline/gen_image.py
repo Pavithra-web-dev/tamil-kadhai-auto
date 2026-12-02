@@ -129,17 +129,44 @@ def fill(script_path):
     made = 0
     use_cf = os.environ.get("IMAGE_PROVIDER", "").lower() != "gemini" and cf_creds()
     ext = "jpg" if use_cf else "png"   # Cloudflare returns JPEG, Gemini PNG
-    for n, beat in enumerate(s["beats"], 1):
-        existing = [p for p in (img_dir / f"{n:03d}.jpg", img_dir / f"{n:03d}.png") if p.exists()]
-        out = existing[0] if existing else img_dir / f"{n:03d}.{ext}"
-        if not existing:
-            prompt = beat.get("screen") or beat["text"]
-            print(f"[{n}/{len(s['beats'])}] {prompt[:70]}")
-            generate(out, prompt, aspect)
-            made += 1
+    beats = s["beats"]
+    # Cloudflare's free plan makes ~89 pictures a day. Long videos share one picture across a few
+    # consecutive beats (each beat still gets its own motion and effect), capped at MAX_IMAGES.
+    cap = int(os.environ.get("MAX_IMAGES") or (60 if s.get("format") == "long" else 999))
+    group = max(1, -(-len(beats) // cap))
+    have = []       # pictures available so far, in order
+    failed = None
+    for n, beat in enumerate(beats, 1):
+        lead = ((n - 1) // group) * group + 1          # first beat of this beat's group
+        existing = [p for p in (img_dir / f"{lead:03d}.jpg", img_dir / f"{lead:03d}.png") if p.exists()]
+        if existing:
+            out = existing[0]
+        elif failed is None:
+            out = img_dir / f"{lead:03d}.{ext}"
+            prompt = beats[lead - 1].get("screen") or beats[lead - 1]["text"]
+            print(f"[{n}/{len(beats)}] {prompt[:70]}")
+            try:
+                generate(out, prompt, aspect)
+                made += 1
+            except RuntimeError as e:
+                failed = e
+                out = None
+        else:
+            out = None
+        if out is None:
+            if not have:
+                continue
+            out = have[(n - 1) % len(have)]              # quota ran out: reuse earlier pictures
+        if not have or have[-1] != out:
+            have.append(out)
         beat["image"] = str(out)
+    if not have:
+        raise failed or RuntimeError("no pictures made")
+    for beat in beats:                                   # beats before the first picture
+        beat.setdefault("image", str(have[0]))
     sp.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"done: {made} new images, {len(s['beats'])} beats now have pictures")
+    print(f"done: {made} new images ({len(set(have))} distinct, 1 per {group} beats), {len(beats)} beats have pictures"
+          + (f"; quota ran out, earlier pictures reused ({failed})" if failed else ""))
 
 
 if __name__ == "__main__":

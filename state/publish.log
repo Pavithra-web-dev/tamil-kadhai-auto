@@ -5,3 +5,54 @@
 2026-12-02 15:02 IST    short-1202-kumbhakarna-sleep: image generation failed - rendering with plain backgrounds
 2026-12-02 15:14 IST  WAITING long-1202-shakuni: no pictures could be made (Cloudflare free limit?) - kept in the queue
 2026-12-02 15:16 IST  WAITING short-1202-kumbhakarna-sleep: no pictures could be made (Cloudflare free limit?) - kept in the queue
+2026-12-02 17:10 IST  UPLOADED long-1202-shakuni -> https://youtu.be/czDw6QJbnRE (public)
+2026-12-02 17:11 IST    long-1202-shakuni: could not archive for compilations ([Errno 28] No space left on device: '/home/runner/work/_temp/render/long-1202-shakuni/out/video.mp4' -> '/home/runner/work/_temp/render/long-1202-shakuni/out/long-1202-shakuni.mp4')
+2026-12-02 17:16 IST  FAILED short-1202-kumbhakarna-sleep
+Traceback (most recent call last):
+  File "/home/runner/work/tamil-kadhai-auto/tamil-kadhai-auto/cloud/run_due.py", line 252, in main
+    upload(yt, name, meta, video, chapters, ledger)
+  File "/home/runner/work/tamil-kadhai-auto/tamil-kadhai-auto/cloud/run_due.py", line 187, in upload
+    _, resp = req.next_chunk()
+              ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 1087, in next_chunk
+    resp, content = _retry_request(
+                    ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 222, in _retry_request
+    raise exception
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 191, in _retry_request
+    resp, content = http.request(uri, method, *args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google_auth_httplib2.py", line 214, in request
+    response, content = self.http.request(
+                        ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httplib2/__init__.py", line 1755, in request
+    (response, content) = self._request(
+                          ^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httplib2/__init__.py", line 1475, in _request
+    (response, content) = self._conn_request(conn, request_uri, method, body, headers)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httplib2/__init__.py", line 1427, in _conn_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1264, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1116, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+

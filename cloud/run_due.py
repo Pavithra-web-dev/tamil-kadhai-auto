@@ -110,6 +110,10 @@ def archive_long(name, video):
         log(f"  {name}: could not archive for compilations ({e})")
 
 
+class NotReady(Exception):
+    pass
+
+
 def build_video(name, meta, ledger=None):
     """Return (video_path, chapters_text) for a job."""
     job_dir = os.path.join(JOBS, name)
@@ -130,7 +134,8 @@ def build_video(name, meta, ledger=None):
     try:
         run([py, os.path.join(ROOT, "pipeline", "gen_image.py"), "fill", s])
     except subprocess.CalledProcessError:
-        log(f"  {name}: image generation failed - rendering with plain backgrounds")
+        # Never publish a video without pictures: leave it queued for the next run.
+        raise NotReady(f"{name}: no pictures could be made (Cloudflare free limit?) - kept in the queue")
     run([py, os.path.join(ROOT, "pipeline", "make_video.py"), s])
     ch_path = os.path.join(out_dir, "out", "chapters.txt")
     chapters = open(ch_path, encoding="utf-8").read().strip() if os.path.exists(ch_path) else ""
@@ -247,6 +252,8 @@ def main():
             upload(yt, name, meta, video, chapters, ledger)
             if name.startswith("long") and not meta.get("compile"):
                 archive_long(name, video)
+        except NotReady as e:
+            log(f"WAITING {e}")
         except BaseException:
             failed += 1
             log(f"FAILED {name}\n{traceback.format_exc()}")

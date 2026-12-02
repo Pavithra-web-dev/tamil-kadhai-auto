@@ -22,7 +22,7 @@ The workflow then commits jobs/, done/ and state/.
 Secrets come from environment variables: YT_TOKEN_JSON (contents of uploader/token.json),
 CF_ACCOUNT_ID + CF_API_TOKEN (images), optional GEMINI_API_KEY, GH_TOKEN (release download).
 """
-import datetime, json, os, shutil, subprocess, sys, traceback
+import datetime, json, os, shutil, subprocess, sys, time, traceback
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOBS = os.path.join(ROOT, "jobs")
@@ -196,9 +196,16 @@ def upload(yt, name, meta, video, chapters, ledger):
     }
     media = MediaFileUpload(video, chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
-    resp = None
+    resp, errors = None, 0
     while resp is None:
-        _, resp = req.next_chunk()
+        try:
+            _, resp = req.next_chunk(num_retries=5)   # resumable: a dropped chunk is re-sent
+        except Exception as e:                       # network drop mid-upload
+            errors += 1
+            if errors > 8:
+                raise
+            log(f"  {name}: upload hiccup ({type(e).__name__}), retrying in {15 * errors}s")
+            time.sleep(15 * errors)
     vid = resp["id"]
     url = f"https://youtu.be/{vid}"
     log(f"UPLOADED {name} -> {url} ({resp.get('status', {}).get('privacyStatus')})")

@@ -14,6 +14,11 @@ on:
       job:
         description: "job folder name (render-only)"
         default: ""
+      pictures:
+        description: "auto = Cloudflare first, GitHub model when used up | github = GitHub model only"
+        default: auto
+        type: choice
+        options: [auto, github]
 
 permissions:
   contents: write
@@ -40,7 +45,17 @@ jobs:
           python-version: "3.12"
 
       - name: Python packages
-        run: pip install -q edge-tts google-api-python-client google-auth google-auth-oauthlib
+        run: |
+          pip install -q edge-tts google-api-python-client google-auth google-auth-oauthlib
+          # free local picture model (used when Cloudflare's daily limit is used up)
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate pillow
+
+      - name: Cache the picture model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-sd-turbo-v1
 
       - name: Publish
         env:
@@ -51,6 +66,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CAPTION_FONT: Noto Sans Tamil
           RENDER_DIR: ${{ runner.temp }}/render
+          LOCAL_FALLBACK: "1"
+          IMAGE_PROVIDER: ${{ inputs.pictures == 'github' && 'local' || '' }}
         run: |
           MODE="${{ inputs.mode || 'publish' }}"
           if [ "$MODE" = "dry-run" ]; then python cloud/run_due.py --dry-run

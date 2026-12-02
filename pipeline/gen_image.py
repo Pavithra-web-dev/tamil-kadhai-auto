@@ -71,19 +71,65 @@ def generate_cf(out, prompt, aspect, creds, tries=4):
                 sys.exit("Stopping: Cloudflare refused the account ID or token (see message above).")
             if e.code == 429:
                 print("  Cloudflare's free daily allowance may be used up; it resets at 00:00 UTC.")
+                if "4006" in msg or "daily free allocation" in msg:
+                    raise QuotaUsedUp(msg)
         except Exception as e:
             print(f"  retry {i + 1}: {e}")
         time.sleep(8 * (i + 1))
     raise RuntimeError("image generation failed: " + prompt[:60])
 
 
+class QuotaUsedUp(RuntimeError):
+    pass
+
+
+_CF_DEAD = False
+_LOCAL = None
+
+
+def generate_local(out, prompt, aspect):
+    """Free fallback that runs on the machine itself (GitHub's computers): SD-Turbo on CPU.
+    Square 512px like Cloudflare's output, upscaled to 1024 so make_video.py can crop it."""
+    global _LOCAL
+    import torch
+    from diffusers import AutoPipelineForText2Image
+    if _LOCAL is None:
+        print("  loading the free local picture model (SD-Turbo)...", flush=True)
+        torch.set_num_threads(os.cpu_count() or 4)
+        _LOCAL = AutoPipelineForText2Image.from_pretrained(
+            os.environ.get("LOCAL_IMAGE_MODEL", "stabilityai/sd-turbo"), torch_dtype=torch.float32)
+        _LOCAL.set_progress_bar_config(disable=True)
+    framing = "centred subject, full figure" if aspect == "9:16" else "wide cinematic shot"
+    # SD-Turbo reads at most 77 tokens, so the scene comes first and the style is kept short.
+    text = (f"{prompt}. {framing}, Indian devotional epic painting, warm golden lamp light, "
+            "saffron maroon and gold, highly detailed, cinematic")
+    img = _LOCAL(prompt=text, num_inference_steps=int(os.environ.get("LOCAL_STEPS", "2")),
+                 guidance_scale=0.0, width=512, height=512).images[0]
+    from PIL import Image, ImageFilter
+    img = img.resize((1024, 1024), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
+    img.convert("RGB").save(out, quality=92)
+    return out
+
+
 def generate(out, prompt, aspect="9:16", tries=4):
+    global _CF_DEAD
     provider = os.environ.get("IMAGE_PROVIDER", "").lower()
     creds = cf_creds()
+    fallback = os.environ.get("LOCAL_FALLBACK") == "1"
+    if provider == "local":
+        return generate_local(out, prompt, aspect)
     if provider == "cloudflare" or (provider != "gemini" and creds):
         if not creds:
             sys.exit(f"No Cloudflare details. Run D:\\tamil-kadhai\\secrets\\save_cloudflare.ps1")
-        return generate_cf(out, prompt, aspect, creds, tries)
+        if not _CF_DEAD:
+            try:
+                return generate_cf(out, prompt, aspect, creds, tries)
+            except RuntimeError as e:
+                if not fallback:
+                    raise
+                _CF_DEAD = isinstance(e, QuotaUsedUp)
+                print(f"  Cloudflare failed ({str(e)[:80]}); using the free GitHub picture model")
+        return generate_local(out, prompt, aspect)
     key = api_key()
     # AI Studio issues both AIza... and AQ.... keys; both work on the Gemini API.
     # Set GEMINI_VERTEX=1 only for a true Vertex AI express-mode key.

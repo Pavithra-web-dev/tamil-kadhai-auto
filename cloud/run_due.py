@@ -110,6 +110,20 @@ def archive_long(name, video):
         log(f"  {name}: could not archive for compilations ({e})")
 
 
+def notify(title, body):
+    """Open (and close) a GitHub issue: the repo owner gets an email and a GitHub-app notification."""
+    if not os.environ.get("GH_TOKEN"):
+        return
+    try:
+        owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
+        body = f"{body}\n\n@{owner}" if owner else body   # the mention makes sure it notifies
+        out = subprocess.run(["gh", "issue", "create", "--title", title, "--body", body],
+                             capture_output=True, text=True, check=True).stdout.strip()
+        subprocess.run(["gh", "issue", "close", out.split("/")[-1]], capture_output=True)
+    except Exception as e:
+        log(f"  notification skipped: {e}")
+
+
 class NotReady(Exception):
     pass
 
@@ -188,6 +202,9 @@ def upload(yt, name, meta, video, chapters, ledger):
     vid = resp["id"]
     url = f"https://youtu.be/{vid}"
     log(f"UPLOADED {name} -> {url} ({resp.get('status', {}).get('privacyStatus')})")
+    notify(f"✅ Uploaded: {meta['title'][:90]}",
+           f"{url}\n\nJob: {name} · scheduled date {meta.get('date')} · "
+           f"{resp.get('status', {}).get('privacyStatus')}")
     if meta.get("playlist"):
         try:
             yt.playlistItems().insert(part="snippet", body={"snippet": {

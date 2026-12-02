@@ -22,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # one closed issue per upload = a notification to the repo owner
 
 concurrency:
   group: publish

@@ -224,19 +224,21 @@ def tts_beat(cfg, beat, i, work, short, voice, rate, pitch, W):
     return text, mood, gap, key, key_file, cached
 
 
-def human_timing(src, beats, work):
+def human_timing(src, beats, work, denoise=True):
     """The creator's own recording: clean it into work/human.wav and split its length across the
     beats by how much text each has, snapping every cut to the nearest real pause."""
     clean = os.path.join(work, "human.wav")
+    trim = os.path.join(work, "human_trim.wav")
+    denoise = "afftdn=nf=-25," if denoise else ""
     ff(["-i", src, "-vn", "-af",
-        "highpass=f=80,lowpass=f=12000,afftdn=nf=-25,"
+        f"highpass=f=80,lowpass=f=12000,{denoise}"
         "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.2,"
-        "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.4,areverse,"
-        "acompressor=threshold=-20dB:ratio=3:attack=5:release=120",
-        "-ar", "44100", "-ac", "2", clean])
+        "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.4,areverse",
+        "-ar", "44100", "-ac", "2", trim])
+    ff(["-i", trim, "-af", "acompressor=threshold=-20dB:ratio=3:attack=5:release=120", clean])
     total = duration(clean)
-    # pauses (midpoints) in the recording
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", clean, "-af",
+    # pauses (midpoints), found before compression (the compressor fills the quiet gaps)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", trim, "-af",
                         "silencedetect=noise=-35dB:d=0.30", "-f", "null", "-"],
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
@@ -255,8 +257,77 @@ def human_timing(src, beats, work):
     edges = [0.0] + cuts + [total]
     d = [max(edges[k + 1] - edges[k], 0.8) for k in range(len(beats))]
     scale = total / sum(d)  # keep the pictures exactly as long as the voice
-    print(f"your recording: {total:.1f}s, {len(pauses)} pauses found, {len(beats)} scenes", flush=True)
+    print(f"voice track: {total:.1f}s, {len(pauses)} pauses found, {len(beats)} scenes", flush=True)
     return [x * scale for x in d]
+
+
+GEMINI_TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+GEMINI_STYLE = ("Read this in Tamil like a warm, gripping village storyteller narrating a Hindu "
+                "mythology story to family at night: natural pauses, emotion, slightly slow, "
+                "dramatic at reveals:\n\n")
+
+
+def gemini_voice(beats, work, voice_name="Orus"):
+    """Natural Google voice for long videos. Beats are sent in chunks (~1,400 characters, cut only
+    between beats) so a 15-min video needs ~15 requests; chunks are cached so a retry resumes.
+    Returns one wav, or raises if the free limit is used up (the caller falls back to edge-tts)."""
+    import base64, hashlib, time, urllib.error, urllib.request
+    key = (os.environ.get("GEMINI_API_KEY") or "").strip().lstrip("﻿")
+    if not key:
+        raise RuntimeError("no GEMINI_API_KEY")
+    chunks, cur = [], []
+    for b in beats:
+        cur.append(b["text"].strip())
+        if sum(len(x) for x in cur) >= 1400:
+            chunks.append(" ".join(cur)); cur = []
+    if cur:
+        chunks.append(" ".join(cur))
+    gap = os.path.join(work, "g_gap.wav")
+    ff(["-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.7", gap])
+    parts = []
+    for n, text in enumerate(chunks):
+        h = hashlib.sha1(f"{voice_name}|{text}".encode()).hexdigest()[:12]
+        wav = os.path.join(work, f"g{n:03d}_{h}.wav")
+        if not os.path.exists(wav):
+            body = {"contents": [{"parts": [{"text": GEMINI_STYLE + text}]}],
+                    "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                        "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice_name}}}}}
+            data, last = None, ""
+            for model in GEMINI_TTS_MODELS:
+                for attempt in range(4):
+                    req = urllib.request.Request(
+                        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                        data=json.dumps(body).encode(),
+                        headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+                    try:
+                        r = json.load(urllib.request.urlopen(req, timeout=300))
+                        data = r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
+                        break
+                    except urllib.error.HTTPError as e:
+                        last = f"{model} HTTP {e.code}"
+                        if e.code == 429 and attempt < 3:
+                            time.sleep(25 * (attempt + 1)); continue
+                        break
+                    except Exception as e:  # network blip or empty answer
+                        last = f"{model} {type(e).__name__}"
+                        time.sleep(5)
+                if data:
+                    break
+            if not data:
+                raise RuntimeError(f"Google voice failed on part {n + 1}/{len(chunks)}: {last}")
+            pcm = wav[:-4] + ".pcm"
+            open(pcm, "wb").write(base64.b64decode(data))
+            ff(["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", pcm, wav])
+            os.remove(pcm)
+            time.sleep(4)   # stay under the free per-minute limit
+        print(f"Google voice part {n + 1}/{len(chunks)} ok", flush=True)
+        parts += [wav, gap]
+    lst = os.path.join(work, "g_list.txt")
+    with open(lst, "w", encoding="utf-8") as f:
+        f.writelines(f"file '{os.path.basename(p)}'\n" for p in parts[:-1])
+    out = os.path.join(work, "g_voice.wav")
+    ff(["-f", "concat", "-safe", "0", "-i", "g_list.txt", "-c", "copy", "g_voice.wav"], cwd=work)
+    return out
 
 
 def main():
@@ -279,7 +350,17 @@ def main():
     human = cfg.get("voice_file")
     if human and not os.path.isabs(human):
         human = os.path.join(base, human)
-    human_d = human_timing(human, cfg["beats"], work) if human else None
+    # Long videos: Google's natural "Orus" voice (picked by the creator 2026-12-05).
+    # Set "voice_engine": "edge" in script.json, or TTS_ENGINE=edge, to use the old voice.
+    clean_rec = True
+    engine = cfg.get("voice_engine") or os.environ.get("TTS_ENGINE") or ("edge" if short else "gemini")
+    if not human and engine == "gemini":
+        try:
+            human = gemini_voice(cfg["beats"], work, cfg.get("gemini_voice", "Orus"))
+            clean_rec = False
+        except Exception as e:
+            print(f"WARNING: {e} - using the standard AI voice for this video", flush=True)
+    human_d = human_timing(human, cfg["beats"], work, denoise=clean_rec) if human else None
 
     events, chapters, seg_list, wav_list, sfx_list = [], [], [], [], []
     t = 0.0

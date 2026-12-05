@@ -58,8 +58,7 @@ and only long videos earn those. Long videos come first. Shorts exist only to se
   `py -I %USERPROFILE%\.claude\skills\yt-script\hookscore.py file.txt`, use the top one.
   Titles: lint English versions with `..\yt-package\title.py`.
 - Never reuse a topic already listed in `episodes.json`.
-- Voice: Shorts use `ta-IN-ValluvarNeural` at "+10%". **Long videos use the creator's own recorded voice**
-  (meta `"voice": "human"`; the AI voice is only a fallback if no recording arrives 2 days after the date).
+- Voice: `ta-IN-ValluvarNeural` (AI) for all videos. Shorts rate "+10%", long "+4%".
 
 ## How to build and queue (all on D:, since C: has no space)
 1. Script → `D:\tamil-kadhai\weekly\<YYYY-MM-DD>\<slug>\script.json` (format in make_video.py docstring).

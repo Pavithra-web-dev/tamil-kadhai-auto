@@ -57,12 +57,10 @@ Do NOT add `image` fields; the Action fills them.
 ```json
 {"date": "YYYY-MM-DD", "title": "...", "description": "...", "tags": ["..."],
  "privacy": "public", "category": "24", "made_for_kids": false,
- "thumb_text": "2-3 Tamil words (long videos only; use \n for a second line)", "thumb_beat": 0,
- "voice": "human"}
+ "thumb_text": "2-3 Tamil words (long videos only; use \n for a second line)", "thumb_beat": 0}
 ```
-Long videos: `"voice": "human"` - the creator reads and records the script; the Action sends
-them the reading text and waits for the recording. So write long-video text to be READ ALOUD
-easily: one idea per beat, short sentences, no tongue-twisters, no stage directions in `text`.
+Voice: the AI voice for everything. Do NOT add `"voice": "human"` (the creator can't record
+regularly; that option exists only if they ask for one specific video).
 Long videos: beat 0's `screen` is the thumbnail picture - one deity/character close-up, strong
 emotion, bright rim light, darker empty area at the lower left (the text goes there).
 Long-video descriptions: put `{chapters}` where the chapter list should go (the Action fills

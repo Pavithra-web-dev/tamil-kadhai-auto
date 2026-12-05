@@ -1,0 +1,11 @@
+[
+ {"id": "s1-selfie", "seconds": 4,
+  "prompt": "Vertical phone video. A 25-year-old Tamil man with short black hair and a light beard, wearing a plain grey t-shirt, holds his phone at arm's length and takes a casual selfie on a busy Chennai street in flat afternoon daylight. Auto-rickshaws and shop signs blur behind him. He gives a small bored smile. Handheld, ordinary, everyday look. Street noise, horns.",
+  "image_prompt": "Ordinary vertical phone selfie of a 25-year-old Tamil man with short black hair and a light beard in a plain grey t-shirt, on a busy Chennai street in flat afternoon daylight, auto-rickshaws behind, small bored smile, casual and unedited."},
+ {"id": "s2-hero", "seconds": 8,
+  "prompt": "Vertical cinematic shot. The same 25-year-old Tamil man with short black hair and a light beard, now in a black shirt with rolled sleeves, walks slowly toward the camera down a wet Chennai street at night in heavy rain. Orange sodium streetlights behind him, sparks drift through the air, rain splashes in slow motion around his feet. He lifts his head and looks straight into the lens with a confident half smile. The camera slowly pushes in. Deep thunder, rain, a powerful drum hit as he looks up.",
+  "image_prompt": "Cinematic vertical movie still: a 25-year-old Tamil man with short black hair and a light beard in a black shirt with rolled sleeves walks toward camera on a wet Chennai street at night in heavy rain, orange streetlights, sparks in the air, confident half smile, mass hero entry, dramatic backlight."},
+ {"id": "s3-clouds", "seconds": 6,
+  "prompt": "Vertical cinematic shot. A 24-year-old Tamil woman with long black hair in an orange silk saree stands above soft golden clouds at sunrise. The wind lifts her hair and the end of her saree. She turns her head toward the camera and smiles. The camera slowly circles her. Gentle wind, soft strings.",
+  "image_prompt": "Cinematic vertical portrait: a 24-year-old Tamil woman with long black hair in an orange silk saree stands above soft golden clouds at sunrise, wind lifting her hair and saree, turning to camera with a warm smile, dreamy film look."}
+]

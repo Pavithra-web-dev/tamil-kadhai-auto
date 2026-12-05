@@ -21,16 +21,14 @@ doesn't cover. When the plan runs out within the next 2 weeks, add a line to you
 
 ## What to make
 For the 7 days Monday → Sunday after this run (India time), per BRIEF.md:
-- 3 long videos (Mon, Wed, Fri) and 4 Shorts (Tue, Thu, Sat, Sun).
-- Skip any date that already has a job in `jobs/` (count format too: a long-video date that
-  already has a long job is done).
+- 3 long videos (Mon, Wed, Fri) and 7 Shorts (one every day, Mon–Sun).
+- Skip what already exists in `jobs/` or `done/`: a date is done when it has a Short, and on
+  Mon/Wed/Fri also a long job. Write only the missing piece.
 - Shorts must link a long video whose date is on or before the Short's date, using
   `{link:<that job's folder name>}` in the description.
-- Never add extra uploads beyond this plan (no second video per day). Length and quality are
-  what get the channel through the YouTube Partner Program review.
-- **First Sunday of the month** (the Sunday of the coming week falls on day 1–7): replace that
-  Sunday's Short with a **Compilation job** (below), if a series has 4+ published long videos
-  (see `state/uploaded.json` / `done/`) that are not already in an earlier compilation.
+- Never add uploads beyond this plan (max one long + one Short per day). Every script is a new,
+  distinct story: quality is what gets the channel through the YouTube Partner Program review.
+- Compilations: only when MONTH-PLAN.md schedules one (then use the Compilation job below).
 
 ## Compilation job (once a month, no new script)
 Folder `jobs/comp-MMDD-<series>/` with only a `meta.json`:
@@ -58,8 +56,11 @@ Do NOT add `image` fields; the Action fills them.
 `meta.json`:
 ```json
 {"date": "YYYY-MM-DD", "title": "...", "description": "...", "tags": ["..."],
- "privacy": "public", "category": "24", "made_for_kids": false}
+ "privacy": "public", "category": "24", "made_for_kids": false,
+ "thumb_text": "2-3 Tamil words (long videos only; use \n for a second line)", "thumb_beat": 0}
 ```
+Long videos: beat 0's `screen` is the thumbnail picture - one deity/character close-up, strong
+emotion, bright rim light, darker empty area at the lower left (the text goes there).
 Long-video descriptions: put `{chapters}` where the chapter list should go (the Action fills
 in the real timestamps after rendering).
 
@@ -68,13 +69,13 @@ in the real timestamps after rendering).
   `python tools/hookscore.py <file.txt>` and use the top one.
 - Titles: lint the English version with `python tools/title.py "<title>"`.
 - Validate: every `script.json` and `meta.json` parses as JSON. Every Short is 45–75 s
-  (roughly 110–190 Tamil words at +10%). Every long video is 2,000–2,600 Tamil words
-  (20–25 min), 8–12 chapters - count the words with a quick script; if short, extend the
+  (roughly 110–190 Tamil words at +10%). Every long video is 1,200–1,600 Tamil words
+  (12–15 min), 6–8 chapters, and has `thumb_text` - count the words with a quick script; if short, extend the
   story with real detail from the epic, never filler.
 - Retell the epics faithfully: no invented scenes, no fake numbers.
 
 ## Finish
 1. Append each new video to `guide/episodes.json` (same shape as the existing entries).
-2. `git add jobs guide/episodes.json && git commit -m "week of YYYY-MM-DD: 7 scripts" && git push`
+2. `git add jobs guide/episodes.json && git commit -m "week of YYYY-MM-DD: scripts" && git push`
    (if the push is rejected, `git pull --rebase` then push again).
 3. Reply with a short table: date, format, slug, title.

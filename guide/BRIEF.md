@@ -9,14 +9,16 @@ The channel already has 1,000+ subscribers. What's missing is **4,000 public wat
 and only long videos earn those. Long videos come first. Shorts exist only to send viewers to them.
 
 ## Weekly output (Monday → Sunday of the coming week)
-- **3 long videos**, dated Monday, Wednesday and Friday, **20–25 min** once rendered
-  (the reference channels run 13 min to 2.8 h; longer stories earn more hours per viewer).
-  Never shorter than 18 min. Do not add more uploads per day: quality and length win the YPP
-  review, while mass-produced, templated uploads get rejected as "inauthentic content".
-- **4 Shorts**, dated Tuesday, Thursday, Saturday and Sunday, 45–75 s (YouTube allows Shorts up to 3 min; longer than 90 s loses viewers). Each one is a
+- **3 long videos**, dated Monday, Wednesday and Friday, **12–15 min** once rendered.
+  (Changed 2026-12-05: our 20–26 min videos got 12–171 views; this channel's audience finishes
+  shorter stories. See guide/MONTH-PLAN.md "Why this plan changed".) Every long video needs
+  `thumb_text` in meta.json (2–3 Tamil words, not the title) - the Action builds the thumbnail.
+  Each video must be a distinct story with its own script: no templated or repeated uploads
+  (YPP rejects "inauthentic content").
+- **7 Shorts, one EVERY day** (on Mon/Wed/Fri it goes out with that day's long video), 45–75 s (YouTube allows Shorts up to 3 min; longer than 90 s loses viewers). Each one is a
   standalone "ஏன்?" mystery taken from a long video that is already out, and its description links
   that long video.
-- **Once a month (first Sunday):** one "full story compilation" (60–120 min) joining 4–8 already
+- **Once a month (first Sunday), only when MONTH-PLAN.md asks for it:** one "full story compilation" (60–120 min) joining 4–8 already
   published long videos of one series (for example all Garuda Puranam parts) into one video.
   Deep Tamil Audiobooks' 2.8 h Siva Puranam has 1.67M views. People play these in the background,
   so they earn the most watch hours. No new script: see "Compilation job" in ROUTINE.md.
@@ -29,7 +31,8 @@ and only long videos earn those. Long videos come first. Shorts exist only to se
   sentence, then "முழு கதை channel-ல இருக்கு".
 - Title: the Tamil question + one emoji + "| Mahabharatham shorts" (or Ramayanam / Puranam).
   Keep it under 70 characters.
-- Rotate sources: about 4 Mahabharatham, 2 Ramayanam, 1 Shiva/Murugan/Puranam per week.
+- Rotate sources, devotional first (that is what this channel's audience watches): about 3 Vishnu /
+  avatar / Perumal, 2 Shiva / Murugan / Ayyappan / Amman, 1 Ramayanam, 1 Mahabharatham per week.
 
 ## Long-video formula
 - Three series, one long video each per week: (a) **Mahabharatham full stories** in story order
@@ -38,7 +41,9 @@ and only long videos earn those. Long videos come first. Shorts exist only to se
   the dead; (c) **Murugan / Shiva / temple origin stories** ("எவ்வாறு தோன்றினார்?", "Untold Story of
   ..."), the format of the 730K–790K reference videos. Tie these to the coming festival when one is
   near (Karthigai Deepam, Thaipusam, Shivaratri, Kandha Sashti, Vaikunta Ekadasi).
-- 2,000–2,600 Tamil words ≈ 20–25 min at rate "+4%". Split into 8–12 chapters.
+- 1,200–1,600 Tamil words ≈ 12–15 min at rate "+4%". Split into 6–8 chapters.
+- The best-performing videos on this channel are deity stories (Parashurama 20.6K, Vamana 17.6K,
+  Shiva-Sati 6.1K, Krishna 6.4K). Prefer those over war politics and death rituals.
 - Titles: Tamil question or "முழு கதை" + English keyword tail, as in
   "திருப்பதி எழுமலையான் எவ்வாறு தோன்றினார்? Untold Story of Tirupati Balaji in Tamil".
 - Pictures: one per beat, a beat being 6–10 s of speech, with every scene different.

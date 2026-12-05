@@ -136,12 +136,13 @@ def build_video(name, meta, ledger=None):
     if meta.get("compile"):
         return build_compilation(name, meta, out_dir, ledger or {})
     if meta.get("video_asset"):
-        run(["gh", "release", "download", RELEASE, "-p", meta["video_asset"], "-D", out_dir,
-             "--clobber"])
-        return os.path.join(out_dir, meta["video_asset"]), ""
+        # Never again: old pre-rendered videos have no pictures. Every video is built
+        # fresh from script.json with AI pictures, or it waits in the queue.
+        raise NotReady(f"{name}: has an old pre-rendered video_asset (no pictures) - "
+                       "needs a script.json; kept in the queue, NOT posted")
     script = os.path.join(job_dir, "script.json")
     if not os.path.exists(script):
-        raise SystemExit(f"{name}: no script.json and no video_asset")
+        raise NotReady(f"{name}: no script.json yet - kept in the queue")
     shutil.copy(script, os.path.join(out_dir, "script.json"))
     s = os.path.join(out_dir, "script.json")
     py = sys.executable
@@ -151,9 +152,47 @@ def build_video(name, meta, ledger=None):
         # Never publish a video without pictures: leave it queued for the next run.
         raise NotReady(f"{name}: no pictures could be made (Cloudflare free limit?) - kept in the queue")
     run([py, os.path.join(ROOT, "pipeline", "make_video.py"), s])
+    try:
+        make_thumbnail(s, meta, out_dir)
+    except Exception as e:
+        log(f"  {name}: thumbnail skipped ({e})")
     ch_path = os.path.join(out_dir, "out", "chapters.txt")
     chapters = open(ch_path, encoding="utf-8").read().strip() if os.path.exists(ch_path) else ""
     return os.path.join(out_dir, "out", "video.mp4"), chapters
+
+
+def make_thumbnail(script_path, meta, out_dir):
+    """Long videos only: a 1280x720 thumbnail from the strongest picture + 2-3 big Tamil words.
+    meta: "thumb_text" (<=3 words, NOT a copy of the title), optional "thumb_beat" (beat index)."""
+    s = json.load(open(script_path, encoding="utf-8"))
+    if s.get("format") == "short":
+        return
+    beats = s.get("beats", [])
+    idx = int(meta.get("thumb_beat", 0))
+    imgs = [b.get("image") for b in beats if b.get("image") and os.path.exists(b["image"])]
+    pick = beats[idx].get("image") if idx < len(beats) else None
+    pick = pick if pick and os.path.exists(pick) else (imgs[0] if imgs else None)
+    if not pick:
+        return
+    text = (meta.get("thumb_text") or "").strip()
+    font = os.environ.get("CAPTION_FONT", "Noto Sans Tamil")
+    ass = os.path.join(out_dir, "thumb.ass")
+    lines = text.replace("\\n", "\n").split("\n")
+    body = "\\N".join(l.strip() for l in lines if l.strip())
+    with open(ass, "w", encoding="utf-8") as f:
+        f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1280\nPlayResY: 720\n\n"
+                "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, "
+                "BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
+                f"Style: T,{font},118,&H0000F0FF,&H00000000,&H96000000,1,1,9,4,1,40,40,46\n\n"
+                "[Events]\nFormat: Layer, Start, End, Style, Text\n"
+                f"Dialogue: 0,0:00:00.00,0:00:05.00,T,{body}\n")
+    out = os.path.join(out_dir, "thumb.jpg")
+    vf = ("scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,"
+          "eq=contrast=1.12:saturation=1.25,vignette=PI/5")
+    if body:
+        vf += ",subtitles=thumb.ass"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.abspath(pick), "-vf", vf,
+         "-frames:v", "1", "-q:v", "3", "thumb.jpg"], cwd=out_dir)
 
 
 def youtube():
@@ -212,6 +251,14 @@ def upload(yt, name, meta, video, chapters, ledger):
     notify(f"✅ Uploaded: {meta['title'][:90]}",
            f"{url}\n\nJob: {name} · scheduled date {meta.get('date')} · "
            f"{resp.get('status', {}).get('privacyStatus')}")
+    thumb = os.path.join(WORK, name, "thumb.jpg")
+    if os.path.exists(thumb):
+        try:
+            from googleapiclient.http import MediaFileUpload as MFU
+            yt.thumbnails().set(videoId=vid, media_body=MFU(thumb, mimetype="image/jpeg")).execute()
+            log(f"  {name}: custom thumbnail set")
+        except Exception as e:
+            log(f"  {name}: thumbnail upload skipped ({str(e)[:160]})")
     if meta.get("playlist"):
         try:
             yt.playlistItems().insert(part="snippet", body={"snippet": {

@@ -9,7 +9,7 @@ on:
         description: "list = show models | video = Veo clips | image = Gemini images | cloudflare = free FLUX images"
         default: video
         type: choice
-        options: [list, video, image, cloudflare]
+        options: [list, video, image, cloudflare, local]
       shots:
         description: "shots file in the repo"
         default: ig/shots.json
@@ -20,10 +20,17 @@ permissions:
 jobs:
   clips:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - name: Free local model (no key)
+        if: inputs.mode == 'local'
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate safetensors
+          python3 ig/local_gen.py ${{ inputs.shots }} || echo "local generator exited $?"
       - name: Generate
+        if: inputs.mode != 'local'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}

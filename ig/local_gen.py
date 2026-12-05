@@ -3,7 +3,7 @@
 """
 import json, os, sys, time
 import torch
-from diffusers import StableDiffusionPipeline, DPMSolverMultistepScheduler
+from diffusers import StableDiffusionPipeline, DPMSolverMultistepScheduler, AutoencoderKL
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 os.makedirs(OUT, exist_ok=True)
@@ -24,8 +24,10 @@ def log(line):
 
 torch.set_num_threads(os.cpu_count() or 4)
 log(f"loading {MODEL}")
-pipe = StableDiffusionPipeline.from_pretrained(MODEL, torch_dtype=torch.float32, safety_checker=None)
-pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
+vae = AutoencoderKL.from_pretrained("stabilityai/sd-vae-ft-mse", torch_dtype=torch.float32)
+pipe = StableDiffusionPipeline.from_pretrained(MODEL, vae=vae, torch_dtype=torch.float32, safety_checker=None)
+pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, algorithm_type="dpmsolver++", solver_type="midpoint",
+                                                         use_karras_sigmas=True, final_sigmas_type="sigma_min")
 pipe.set_progress_bar_config(disable=True)
 pipe.enable_attention_slicing()
 

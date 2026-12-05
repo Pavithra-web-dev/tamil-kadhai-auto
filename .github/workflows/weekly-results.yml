@@ -1,0 +1,37 @@
+name: Weekly results
+
+on:
+  schedule:
+    - cron: "0 2 * * 0"    # Sunday 7:30 AM India time, before the weekly writer (9:00 AM)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write   # the weekly report arrives as a phone notification (a closed issue)
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-api-python-client google-auth
+      - name: Results report
+        env:
+          ANALYTICS_TOKEN_JSON: ${{ secrets.ANALYTICS_TOKEN_JSON }}
+          GH_TOKEN: ${{ github.token }}
+        run: python cloud/weekly_report.py --notify
+      - name: Save
+        run: |
+          git config user.name "tamil-kadhai-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guide/RESULTS.md state/results-history.json
+          git diff --cached --quiet || git commit -m "results: $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase -q && git push -q || echo "nothing to push"

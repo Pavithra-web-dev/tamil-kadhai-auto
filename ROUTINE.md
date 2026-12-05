@@ -13,7 +13,18 @@ week's videos as job folders and push them. You do not render or upload anything
 4. `guide/episodes.json` + `state/uploaded.json` + the folder names in `jobs/` and `done/`:
    never repeat a topic that appears in any of them.
 
-## Month plan comes first
+## Results come first (every run)
+Read `guide/RESULTS.md` (real YouTube Analytics, refreshed before each run) BEFORE choosing anything:
+- Topics/characters behind the best Shorts and the long videos with the best "still watching at
+  2:00" -> do more of them next week. Weak ones (low views AND low % watched) -> drop that angle.
+- You may swap the month plan's topics for dates you are writing (not already written ones) when
+  the results clearly favour another topic; keep festival dates. Note every swap in MONTH-PLAN.md
+  under a heading "Changes from results (<date>)" with the one-line reason.
+- Long videos under 30% at 2:00: open the next ones INSIDE the most dramatic moment, first line =
+  the shocking fact; no greeting, no "இந்த வீடியோவில" before 0:20.
+- End your final reply with 3 lines: what worked, what didn't, what you changed this week.
+
+## Month plan comes next
 If `guide/MONTH-PLAN.md` lists topics for the coming week's dates, use exactly those topics,
 formats and link targets (it overrides the rotation below). Only invent topics for dates it
 doesn't cover. When the plan runs out within the next 2 weeks, add a line to your final reply:

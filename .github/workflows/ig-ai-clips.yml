@@ -9,7 +9,7 @@ on:
         description: "list = show models | video = Veo clips | image = Gemini images | cloudflare = free FLUX images"
         default: video
         type: choice
-        options: [list, video, image, cloudflare, local]
+        options: [list, video, image, cloudflare, local, tts]
       shots:
         description: "shots file in the repo"
         default: ig/shots.json
@@ -29,8 +29,14 @@ jobs:
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q diffusers transformers accelerate safetensors
           python3 ig/local_gen.py ${{ inputs.shots }} || echo "local generator exited $?"
+      - name: Voice (Gemini TTS)
+        if: inputs.mode == 'tts'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 ig/tts.py ${{ inputs.shots }} || echo "tts exited $?"
       - name: Generate
-        if: inputs.mode != 'local'
+        if: inputs.mode != 'local' && inputs.mode != 'tts'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}

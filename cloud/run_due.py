@@ -128,6 +128,113 @@ class NotReady(Exception):
     pass
 
 
+VOICE = os.path.join(ROOT, "voice")
+AUDIO_EXT = (".m4a", ".mp3", ".wav", ".aac", ".ogg", ".opus", ".amr", ".3gp", ".flac", ".webm", ".mp4")
+VOICE_FALLBACK_DAYS = 2   # a long video waits this many days past its date for a recording, then uses the AI voice
+REPO_URL = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "Pavithra-web-dev/tamil-kadhai-auto")
+
+
+def voice_files():
+    if not os.path.isdir(VOICE):
+        return []
+    return [f for f in os.listdir(VOICE) if f.lower().endswith(AUDIO_EXT)]
+
+
+def find_voice(name):
+    for f in voice_files():
+        if os.path.splitext(f)[0] == name:
+            return os.path.join(VOICE, f)
+    return None
+
+
+def waiting_for_voice(ledger):
+    out = []
+    if not os.path.isdir(JOBS):
+        return out
+    for n in os.listdir(JOBS):
+        m = load(os.path.join(JOBS, n, "meta.json"), {})
+        if m.get("voice") == "human" and n not in ledger and not find_voice(n):
+            out.append((m.get("date", ""), n, m))
+    return sorted(out)
+
+
+def assign_recordings(ledger):
+    """Recordings uploaded with any file name: match by job name or MMDD in the name, otherwise
+    give them, oldest upload first, to the waiting long videos in date order."""
+    waiting = waiting_for_voice(ledger)
+    names = {n for _, n, _ in waiting}
+    loose = [f for f in voice_files() if os.path.splitext(f)[0] not in
+             (set(os.listdir(JOBS)) if os.path.isdir(JOBS) else set())]
+    def uploaded_at(f):
+        r = subprocess.run(["git", "log", "--format=%ct", "-1", "--", os.path.join("voice", f)],
+                           capture_output=True, text=True, cwd=ROOT)
+        return int(r.stdout.strip() or 0)
+    loose.sort(key=uploaded_at)
+    for f in list(loose):
+        hit = next((n for n in names if n in f or n.split("-")[1] in f), None)
+        if hit:
+            loose.remove(f); names.discard(hit); _rename(f, hit)
+    for (_, n, _) in waiting:
+        if n in names and loose:
+            _rename(loose.pop(0), n); names.discard(n)
+
+
+def _rename(f, name):
+    new = name + os.path.splitext(f)[1].lower()
+    os.replace(os.path.join(VOICE, f), os.path.join(VOICE, new))
+    log(f"  recording {f} -> {new}")
+
+
+def reading_script(name):
+    s = load(os.path.join(JOBS, name, "script.json"), {})
+    parts = []
+    for b in s.get("beats", []):
+        if b.get("chapter"):
+            parts.append(f"\n### 🔸 {b['chapter']}  _(2 second pause)_\n")
+        parts.append(b["text"].strip())
+    return "\n\n".join(parts)
+
+
+def ask_for_voice(ledger, today):
+    """Open one issue per long video that needs the creator's recording (within the next 9 days)."""
+    if not os.environ.get("GH_TOKEN"):
+        return
+    soon = (datetime.date.fromisoformat(today) + datetime.timedelta(days=9)).isoformat()
+    for date, n, m in waiting_for_voice(ledger):
+        marker = os.path.join(JOBS, n, ".voice-asked")
+        if date > soon or os.path.exists(marker):
+            continue
+        words = len(reading_script(n).split())
+        body = (f"**Posts on {date}** · about {max(1, round(words / 95))} min of reading\n\n"
+                f"1. Open your phone's voice recorder, quiet room, phone 15 cm from your mouth.\n"
+                f"2. Read the text below slowly, like telling a story to family. "
+                f"Take a short breath between paragraphs; pause 2 seconds at each 🔸 heading.\n"
+                f"3. Small mistakes are fine - keep going, don't restart.\n"
+                f"4. Upload the recording here: {REPO_URL}/upload/main/voice "
+                f"(any file name; record in date order). Then press **Commit changes**.\n\n"
+                f"Title: {m.get('title', '')}\n\n---\n\n{reading_script(n)}")
+        try:
+            owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
+            subprocess.run(["gh", "issue", "create", "--title", f"🎙️ Record: {date} · {n}",
+                            "--body", body[:64000] + (f"\n\n@{owner}" if owner else "")],
+                           capture_output=True, text=True, check=True)
+            open(marker, "w").write(today)
+            log(f"  asked for your recording: {n}")
+        except Exception as e:
+            log(f"  recording request skipped: {e}")
+
+
+def close_voice_issue(name):
+    try:
+        r = subprocess.run(["gh", "issue", "list", "--state", "open", "--search", f"{name} in:title",
+                            "--json", "number", "-q", ".[].number"], capture_output=True, text=True)
+        for num in r.stdout.split():
+            subprocess.run(["gh", "issue", "close", num, "-c", "Recording used - video is live."],
+                           capture_output=True)
+    except Exception:
+        pass
+
+
 def build_video(name, meta, ledger=None):
     """Return (video_path, chapters_text) for a job."""
     job_dir = os.path.join(JOBS, name)
@@ -145,6 +252,19 @@ def build_video(name, meta, ledger=None):
         raise NotReady(f"{name}: no script.json yet - kept in the queue")
     shutil.copy(script, os.path.join(out_dir, "script.json"))
     s = os.path.join(out_dir, "script.json")
+    if meta.get("voice") == "human":
+        rec = find_voice(name)
+        late = (datetime.datetime.now(IST).date() - datetime.date.fromisoformat(meta["date"])).days
+        if rec:
+            cfg = json.load(open(s, encoding="utf-8"))
+            cfg["voice_file"] = os.path.abspath(rec)
+            json.dump(cfg, open(s, "w", encoding="utf-8"), ensure_ascii=False)
+            log(f"  {name}: using YOUR recording {os.path.basename(rec)}")
+        elif late < VOICE_FALLBACK_DAYS:
+            raise NotReady(f"{name}: waiting for your voice recording (AI voice after "
+                           f"{VOICE_FALLBACK_DAYS} days late)")
+        else:
+            log(f"  {name}: no recording {late} days after its date - using the AI voice")
     py = sys.executable
     try:
         run([py, os.path.join(ROOT, "pipeline", "gen_image.py"), "fill", s])
@@ -312,17 +432,26 @@ def main():
         for date, name, meta in jobs:
             print(f"  {date}  {name}  ->  {meta['title']}")
         return
+    assign_recordings(ledger)
+    ask_for_voice(ledger, today)
     if not jobs:
         log(f"nothing due today ({upcoming} queued for later)")
         return
     yt = youtube()
-    failed = 0
-    for _, name, meta in jobs[:MAX_PER_RUN]:
+    failed = done = 0
+    for _, name, meta in jobs:
+        if done >= MAX_PER_RUN:
+            break
         try:
             video, chapters = build_video(name, meta, ledger)
             upload(yt, name, meta, video, chapters, ledger)
+            done += 1
             if name.startswith("long") and not meta.get("compile"):
                 archive_long(name, video)
+            rec = find_voice(name)
+            if rec:   # the video holds it now; keep the repo small
+                os.remove(rec)
+                close_voice_issue(name)
         except NotReady as e:
             log(f"WAITING {e}")
         except BaseException:

@@ -24,7 +24,7 @@ script.json:
 
 Needs: ffmpeg + ffprobe on PATH (with libass), `py -m pip install edge-tts`.
 """
-import asyncio, json, os, subprocess, sys
+import asyncio, json, os, re, subprocess, sys
 
 import edge_tts
 
@@ -199,6 +199,66 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 
 
+def tts_beat(cfg, beat, i, work, short, voice, rate, pitch, W):
+    """AI voice for one beat (edge-tts). Returns text, mood, gap, cache key, key file, cached."""
+    text = beat["text"].strip()
+    mood = beat.get("mood", "calm")
+    dr, dp, gap = MOODS.get(mood, MOODS["calm"])
+    if short:  # Shorts: keep the mood, halve the drama pauses and slow-downs
+        dr, gap = dr // 2, gap * 0.5
+    b_rate, b_pitch = shift(rate, dr, "%"), shift(pitch, dp, "Hz")
+    mp3 = os.path.join(work, f"b{i:03d}.mp3")
+    key = f"v3|{pick_fx(beat)}|{voice}|{b_rate}|{b_pitch}|{text}|{beat.get('image', '')}|{W}"
+    key_file = os.path.join(work, f"b{i:03d}.key")
+    cached = (os.path.exists(key_file) and open(key_file, encoding="utf-8").read() == key
+              and os.path.exists(mp3) and os.path.exists(os.path.join(work, f"s{i:03d}.mp4")))
+    print(f"[{i + 1}/{len(cfg['beats'])}] {'cached' if cached else 'voice'}", flush=True)
+    if not cached:
+        for attempt in range(3):
+            try:
+                asyncio.run(speak(text, voice, b_rate, b_pitch, mp3))
+                break
+            except Exception as e:  # edge-tts is a network call; retry blips
+                if attempt == 2:
+                    sys.exit(f"voice failed on beat {i + 1}: {e}")
+    return text, mood, gap, key, key_file, cached
+
+
+def human_timing(src, beats, work):
+    """The creator's own recording: clean it into work/human.wav and split its length across the
+    beats by how much text each has, snapping every cut to the nearest real pause."""
+    clean = os.path.join(work, "human.wav")
+    ff(["-i", src, "-vn", "-af",
+        "highpass=f=80,lowpass=f=12000,afftdn=nf=-25,"
+        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.2,"
+        "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.4,areverse,"
+        "acompressor=threshold=-20dB:ratio=3:attack=5:release=120",
+        "-ar", "44100", "-ac", "2", clean])
+    total = duration(clean)
+    # pauses (midpoints) in the recording
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", clean, "-af",
+                        "silencedetect=noise=-35dB:d=0.30", "-f", "null", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
+    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
+    pauses = [(a + b) / 2 for a, b in zip(starts, ends)]
+    weights = [max(len(b["text"].strip()), 1) for b in beats]
+    W = sum(weights)
+    cuts, acc, prev = [], 0, 0.0
+    for w in weights[:-1]:
+        acc += w
+        guess = total * acc / W
+        near = [p for p in pauses if abs(p - guess) <= 3.0 and p > prev + 1.0]
+        cut = min(near, key=lambda p: abs(p - guess)) if near else max(guess, prev + 1.0)
+        cuts.append(cut)
+        prev = cut
+    edges = [0.0] + cuts + [total]
+    d = [max(edges[k + 1] - edges[k], 0.8) for k in range(len(beats))]
+    scale = total / sum(d)  # keep the pictures exactly as long as the voice
+    print(f"your recording: {total:.1f}s, {len(pauses)} pauses found, {len(beats)} scenes", flush=True)
+    return [x * scale for x in d]
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -216,33 +276,33 @@ def main():
     os.makedirs(work, exist_ok=True)
     whoosh, boom = make_sfx(work)
 
+    human = cfg.get("voice_file")
+    if human and not os.path.isabs(human):
+        human = os.path.join(base, human)
+    human_d = human_timing(human, cfg["beats"], work) if human else None
+
     events, chapters, seg_list, wav_list, sfx_list = [], [], [], [], []
     t = 0.0
     for i, beat in enumerate(cfg["beats"]):
-        text = beat["text"].strip()
-        mood = beat.get("mood", "calm")
-        dr, dp, gap = MOODS.get(mood, MOODS["calm"])
-        if short:  # Shorts: keep the mood, halve the drama pauses and slow-downs
-            dr, gap = dr // 2, gap * 0.5
-        b_rate, b_pitch = shift(rate, dr, "%"), shift(pitch, dp, "Hz")
-        mp3 = os.path.join(work, f"b{i:03d}.mp3")
-        key = f"v3|{pick_fx(beat)}|{voice}|{b_rate}|{b_pitch}|{text}|{beat.get('image', '')}|{W}"
-        key_file = os.path.join(work, f"b{i:03d}.key")
-        cached = (os.path.exists(key_file) and open(key_file, encoding="utf-8").read() == key
-                  and os.path.exists(mp3) and os.path.exists(os.path.join(work, f"s{i:03d}.mp4")))
-        print(f"[{i + 1}/{len(cfg['beats'])}] {'cached' if cached else 'voice'}", flush=True)
-        if not cached:
-            for attempt in range(3):
-                try:
-                    asyncio.run(speak(text, voice, b_rate, b_pitch, mp3))
-                    break
-                except Exception as e:  # edge-tts is a network call; retry blips
-                    if attempt == 2:
-                        sys.exit(f"voice failed on beat {i + 1}: {e}")
-        d = duration(mp3) + gap
-        wav = os.path.join(work, f"b{i:03d}.wav")
-        ff(["-i", mp3, "-af", f"apad=whole_dur={d:.3f}", "-ar", "44100", "-ac", "2", wav])
-        wav_list.append(wav)
+        if human_d:
+            d = human_d[i]
+            gap, mood = 0.0, beat.get("mood", "calm")
+            text = beat["text"].strip()
+            key = f"h1|{pick_fx(beat)}|{d:.3f}|{beat.get('image', '')}|{W}"
+            key_file = os.path.join(work, f"b{i:03d}.key")
+            cached = (os.path.exists(key_file) and open(key_file, encoding="utf-8").read() == key
+                      and os.path.exists(os.path.join(work, f"s{i:03d}.mp4")))
+            print(f"[{i + 1}/{len(cfg['beats'])}] {'cached' if cached else 'picture'} {d:.1f}s", flush=True)
+        else:
+            d = None
+        if d is None:
+            text, mood, gap, key, key_file, cached = tts_beat(cfg, beat, i, work, short, voice,
+                                                              rate, pitch, W)
+            mp3 = os.path.join(work, f"b{i:03d}.mp3")
+            d = duration(mp3) + gap
+            wav = os.path.join(work, f"b{i:03d}.wav")
+            ff(["-i", mp3, "-af", f"apad=whole_dur={d:.3f}", "-ar", "44100", "-ac", "2", wav])
+            wav_list.append(wav)
         # sound-effects lane: boom on the opening beat, whoosh on every scene change
         sfx = os.path.join(work, f"x{i:03d}.wav")
         src = boom if i == 0 else whoosh
@@ -307,7 +367,11 @@ def main():
 
     print("assembling", flush=True)
     ff(["-f", "concat", "-safe", "0", "-i", "segs.txt", "-c", "copy", "bg.mp4"], cwd=work)
-    ff(["-f", "concat", "-safe", "0", "-i", "wavs.txt", "-c", "copy", "voice.wav"], cwd=work)
+    if human_d:
+        ff(["-i", "human.wav", "-af", f"apad=whole_dur={total:.3f}", "-t", f"{total:.3f}",
+            "voice.wav"], cwd=work)
+    else:
+        ff(["-f", "concat", "-safe", "0", "-i", "wavs.txt", "-c", "copy", "voice.wav"], cwd=work)
     ff(["-f", "concat", "-safe", "0", "-i", "sfx.txt", "-c", "copy", "sfx.wav"], cwd=work)
 
     # burn captions in 60 s chunks: one long libass+x264 pass can run a low-memory PC out of RAM

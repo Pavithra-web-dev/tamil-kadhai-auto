@@ -6,10 +6,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "list = show models | video = Veo clips | image = Gemini images"
+        description: "list = show models | video = Veo clips | image = Gemini images | cloudflare = free FLUX images"
         default: video
         type: choice
-        options: [list, video, image]
+        options: [list, video, image, cloudflare]
       shots:
         description: "shots file in the repo"
         default: ig/shots.json
@@ -26,6 +26,8 @@ jobs:
       - name: Generate
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: |
           python3 ig/gemini_gen.py ${{ inputs.mode }} ${{ inputs.shots }} || echo "generator exited $?"
       - uses: actions/upload-artifact@v4

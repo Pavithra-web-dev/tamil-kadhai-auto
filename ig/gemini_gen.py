@@ -143,7 +143,38 @@ def image(shots):
     return 0 if ok else 1
 
 
+def cloudflare(shots):
+    """Free photoreal pictures: Cloudflare Workers AI FLUX.1 schnell (repo secrets CF_ACCOUNT_ID / CF_API_TOKEN)."""
+    acct = os.environ.get("CF_ACCOUNT_ID", "").strip().lstrip("﻿")
+    tok = os.environ.get("CF_API_TOKEN", "").strip().lstrip("﻿")
+    if not (acct and tok):
+        log("CF secrets missing"); return 3
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    real = (" Shot on 35mm film, photorealistic, real skin texture and pores, natural imperfections, "
+            "shallow depth of field, cinematic colour grade, subject centred, vertical portrait composition. No text, no watermark.")
+    ok = 0
+    for s in shots:
+        for i in range(3):
+            req = urllib.request.Request(url, method="POST", headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
+                                         data=json.dumps({"prompt": (s.get("image_prompt") or s["prompt"]) + real, "steps": 8}).encode())
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    img = json.loads(r.read())["result"]["image"]
+                with open(os.path.join(OUT, f"{s['id']}.jpg"), "wb") as f:
+                    f.write(base64.b64decode(img))
+                log(f"{s['id']}: OK (cloudflare)"); ok += 1; break
+            except urllib.error.HTTPError as e:
+                log(f"{s['id']}: HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}")
+                if e.code in (400, 401, 403): break
+            except Exception as e:
+                log(f"{s['id']}: retry {e}")
+            time.sleep(6)
+    return 0 if ok else 1
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 2 and sys.argv[1] == "cloudflare":
+        sys.exit(cloudflare(json.load(open(sys.argv[2], encoding="utf-8"))))
     if not KEY:
         log("GEMINI_API_KEY is missing")
         sys.exit(3)

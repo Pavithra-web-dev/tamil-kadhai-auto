@@ -1,0 +1,12 @@
+[
+ {"id": "s1-selfie",
+  "image_prompt": "Ordinary unedited vertical phone selfie, slightly soft focus, flat harsh afternoon daylight. A 25-year-old Tamil man with short black hair, a light beard and a plain grey t-shirt holds the phone at arm's length on a busy Chennai street; auto-rickshaws, tea shop and crowd behind him. Small bored smile. Looks like a normal everyday selfie, not a professional photo."},
+ {"id": "s2-hero", "ref": "s1-selfie",
+  "image_prompt": "Use the man in this photo: keep his face, beard, hair and skin exactly the same. Turn him into a mass Tamil movie hero poster still: he walks toward the camera on a wet Chennai street at night in heavy rain, wearing a black shirt with rolled sleeves, orange streetlights and smoke behind him, glowing sparks in the air, rain streaks, strong backlight rim on his shoulders, confident half smile. Vertical 9:16 cinematic film still, no text."},
+ {"id": "s3-hero-close", "ref": "s1-selfie",
+  "image_prompt": "Use the man in this photo: keep his face, beard, hair and skin exactly the same. Extreme cinematic close-up of his face in the night rain, water drops on his skin, orange and teal light, sparks blurred behind, intense eyes looking into the lens, slight smirk. Vertical 9:16 movie still, no text."},
+ {"id": "s4-saree",
+  "image_prompt": "Cinematic vertical portrait: a 24-year-old Tamil woman with long black hair in an orange silk saree stands above soft golden clouds at sunrise, wind lifting her hair and the end of her saree, turning to the camera with a warm smile, dreamy golden film look. Vertical 9:16, no text."},
+ {"id": "s5-poster", "ref": "s1-selfie",
+  "image_prompt": "Use the man in this photo: keep his face, beard, hair and skin exactly the same. He stands on the same busy Chennai street in daylight from the first photo, holding up his phone toward the camera; the phone screen shows his cinematic rain-soaked movie hero version. He grins proudly. Natural vertical phone photo look, no text."}
+]

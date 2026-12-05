@@ -107,19 +107,29 @@ def video(shots):
 
 def image(shots):
     models = list_models()
-    model = os.environ.get("IMAGE_MODEL") or pick(models, ["gemini-2.5-flash-image", "gemini-3-pro-image", "gemini-2.0-flash-preview-image"])
-    if not model:
+    order = ["gemini-3.1-flash-image", "gemini-3-pro-image", "gemini-2.5-flash-image", "gemini-3.1-flash-image-preview"]
+    candidates = [os.environ["IMAGE_MODEL"]] if os.environ.get("IMAGE_MODEL") else [m for p in order for m in models if m == p]
+    if not candidates:
         log("NO_IMAGE_MODEL")
         return 2
-    log(f"using {model}")
     ok = 0
     for s in shots:
-        try:
-            r = call("POST", f"{API}/models/{model}:generateContent", {
-                "contents": [{"parts": [{"text": s.get("image_prompt") or s["prompt"]}]}],
-                "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "9:16"}}})
-        except RuntimeError as e:
-            log(f"{s['id']}: FAILED {e}")
+        parts_in = [{"text": s.get("image_prompt") or s["prompt"]}]
+        ref = s.get("ref")  # id of an earlier shot whose person must stay identical
+        if ref and os.path.exists(os.path.join(OUT, f"{ref}.png")):
+            with open(os.path.join(OUT, f"{ref}.png"), "rb") as f:
+                parts_in.insert(0, {"inlineData": {"mimeType": "image/png", "data": base64.b64encode(f.read()).decode()}})
+        r = None
+        for model in candidates:
+            try:
+                r = call("POST", f"{API}/models/{model}:generateContent", {
+                    "contents": [{"parts": parts_in}],
+                    "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "9:16"}}})
+                log(f"{s['id']}: model {model}")
+                break
+            except RuntimeError as e:
+                log(f"{s['id']}: {model} FAILED {e}")
+        if r is None:
             continue
         parts = r.get("candidates", [{}])[0].get("content", {}).get("parts", [])
         img = next((p["inlineData"]["data"] for p in parts if "inlineData" in p), None)

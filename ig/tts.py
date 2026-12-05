@@ -9,9 +9,11 @@ os.makedirs(OUT, exist_ok=True)
 KEY = os.environ.get("GEMINI_API_KEY", "").strip().lstrip("﻿")
 MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 VOICES = os.environ.get("TTS_VOICES", "Leda,Aoede,Kore").split(",")
-STYLE = ("Speak like a friendly young Chennai woman making an Instagram reel for small business owners: "
+STYLE = ("Read aloud ONLY the script between <script> and </script>. Do not read these directions. "
+         "Voice: a friendly young Chennai woman making an Instagram reel for small business owners, "
          "natural spoken Tamil mixed with English words, warm, confident and lively, quick pace, "
-         "a little smile in the voice, a short pause after each numbered point. Not robotic, not formal:\n\n")
+         "a little smile in the voice, a short pause after each numbered point, not robotic, not formal.\n\n<script>\n")
+END = "\n</script>"
 
 
 def log(line):
@@ -30,7 +32,7 @@ for path, tag in jobs:
   text = open(path, encoding="utf-8").read().strip()
   for voice in VOICES:
       for model in MODELS:
-          body = {"contents": [{"parts": [{"text": STYLE + text}]}],
+          body = {"contents": [{"parts": [{"text": STYLE + text + END}]}],
                   "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                       "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice.strip()}}}}}
           for attempt in range(3):
@@ -43,7 +45,9 @@ for path, tag in jobs:
                   name = f"{tag}.wav" if tag else f"voice-{voice.strip()}.wav"
                   with wave.open(os.path.join(OUT, name), "wb") as w:
                       w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
-                  log(f"{name}: OK {model} {len(pcm) / 48000:.1f}s")
+                  secs = len(pcm) / 48000
+                  limit = len(text.split()) * 0.75 + 6  # far longer than the words means the directions were read too
+                  log(f"{name}: OK {model} {secs:.1f}s" + (f" WARNING longer than expected ({limit:.0f}s): check it did not read the directions" if secs > limit else ""))
                   break
               except urllib.error.HTTPError as e:
                   log(f"{voice} {model}: HTTP {e.code} {e.read().decode('utf-8', 'replace')[:200]}")

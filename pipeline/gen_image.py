@@ -10,7 +10,7 @@ API key: env GEMINI_API_KEY, or the first line of D:\\tamil-kadhai\\secrets\\gem
 Model:   env GEMINI_IMAGE_MODEL (default gemini-2.5-flash-image)
 Only the prompt text is sent to Google. Images already made are reused.
 """
-import argparse, base64, json, os, sys, time, urllib.error, urllib.request
+import argparse, re, base64, json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 KEY_FILE = Path(r"D:\tamil-kadhai\secrets\gemini_key.txt")
@@ -67,6 +67,8 @@ def generate_cf(out, prompt, aspect, creds, tries=4):
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "replace")[:400]
             print(f"  HTTP {e.code}: {msg}")
+            if e.code == 400 and ("NSFW" in msg or "8007" in msg):
+                raise ContentRejected(msg)
             if e.code in (400, 401, 403):
                 sys.exit("Stopping: Cloudflare refused the account ID or token (see message above).")
             if e.code == 429:
@@ -81,6 +83,25 @@ def generate_cf(out, prompt, aspect, creds, tries=4):
 
 class QuotaUsedUp(RuntimeError):
     pass
+
+
+class ContentRejected(RuntimeError):
+    """The safety filter refused one prompt (e.g. hell punishments). Soften it and carry on."""
+
+
+_HARSH = re.compile(r"\b(blood\w*|gor\w*|tortur\w*|naked|nude|corpse\w*|flesh|pierc\w*|impal\w*|"
+                    r"boil\w*|burn\w*|skull\w*|severed|dismember\w*|scream\w*|agony|wound\w*|"
+                    r"beat\w*|whip\w*|kill\w*|dead|death|dying|bod(y|ies)|sinners?|hell|naraka\w*|"
+                    r"demons?|devour\w*|eaten|eating|worms?|snakes? biting|chain\w*)\b", re.I)
+
+
+def soften(prompt):
+    calm = _HARSH.sub("", prompt)
+    calm = re.sub(r"\s*([,.])(\s*[,.])+", r"", calm)        # tidy ", ," left behind
+    calm = re.sub(r"(a|an|the|in|of|with)\s*([,.]|$)", r"", calm, flags=re.I)
+    calm = re.sub(r"\s{2,}", " ", calm).strip(" ,.")
+    return (f"{calm}. Symbolic, non-graphic devotional temple mural style, fully clothed figures, "
+            "no violence shown, solemn mood, glowing divine light")
 
 
 _CF_DEAD = False
@@ -124,6 +145,16 @@ def generate(out, prompt, aspect="9:16", tries=4):
         if not _CF_DEAD:
             try:
                 return generate_cf(out, prompt, aspect, creds, tries)
+            except ContentRejected:
+                print("  safety filter refused this scene; retrying a gentler version")
+                prompt = soften(prompt)
+                try:
+                    return generate_cf(out, prompt, aspect, creds, 2)
+                except RuntimeError as e:
+                    if not fallback:
+                        raise
+                    _CF_DEAD = isinstance(e, QuotaUsedUp)
+                    print(f"  still refused ({str(e)[:60]}); using the free GitHub picture model")
             except RuntimeError as e:
                 if not fallback:
                     raise
@@ -158,6 +189,8 @@ def generate(out, prompt, aspect="9:16", tries=4):
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "replace")[:400]
             print(f"  HTTP {e.code}: {msg}")
+            if e.code == 400 and ("NSFW" in msg or "8007" in msg):
+                raise ContentRejected(msg)
             if e.code in (400, 401, 403):
                 sys.exit("Stopping: the key or model was refused (see message above).")
         except Exception as e:
@@ -194,6 +227,9 @@ def fill(script_path):
             try:
                 generate(out, prompt, aspect)
                 made += 1
+            except ContentRejected as e:      # only this scene: reuse a neighbour picture
+                print(f"  skipped one scene ({str(e)[:60]})")
+                out = None
             except RuntimeError as e:
                 failed = e
                 out = None

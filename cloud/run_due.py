@@ -30,7 +30,10 @@ DONE = os.path.join(ROOT, "done")
 LEDGER = os.path.join(ROOT, "state", "uploaded.json")
 LOG = os.path.join(ROOT, "state", "publish.log")
 WORK = os.environ.get("RENDER_DIR", os.path.join(ROOT, "_render"))
-MAX_PER_RUN = 3
+MAX_PER_RUN = 4            # today's + tomorrow's videos (a long and a Short each)
+GO_LIVE = {"long": "18:00", "short": "18:15", "comp": "18:00"}   # India time; YouTube publishes them
+AHEAD_DAYS = 1             # upload this many days early as private + scheduled
+STOP_STARTING_AFTER = 4 * 3600   # seconds; leave time to finish inside the 340-min job limit
 RELEASE = "queued-videos"
 ARCHIVE = "published-longs"
 SCOPES = ["https://www.googleapis.com/auth/youtube"]
@@ -48,13 +51,26 @@ def load(path, default):
     return json.load(open(path, encoding="utf-8-sig")) if os.path.exists(path) else default
 
 
+def go_live_at(name, meta):
+    """(publishAt UTC ISO string or None, India-time label). None = publish right away."""
+    kind = "comp" if meta.get("compile") else ("long" if name.startswith("long") else "short")
+    hhmm = meta.get("go_live", GO_LIVE[kind])
+    h, m = map(int, hhmm.split(":"))
+    d = datetime.date.fromisoformat(meta["date"])
+    when = datetime.datetime(d.year, d.month, d.day, h, m, tzinfo=IST)
+    if when - datetime.datetime.now(IST) < datetime.timedelta(minutes=20):
+        return None, "now"
+    return when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),         when.strftime("%a %d %b, %I:%M %p IST")
+
+
 def due_jobs(today, ledger):
     jobs = []
     for name in sorted(os.listdir(JOBS)) if os.path.isdir(JOBS) else []:
         meta = load(os.path.join(JOBS, name, "meta.json"), None)
         if not meta or name in ledger:
             continue
-        if meta.get("date", "9999") <= today:
+        ahead = (datetime.date.fromisoformat(today) + datetime.timedelta(days=AHEAD_DAYS)).isoformat()
+        if meta.get("date", "9999") <= ahead:
             jobs.append((meta["date"], name, meta))
     jobs.sort()
     return jobs
@@ -353,6 +369,9 @@ def upload(yt, name, meta, video, chapters, ledger):
         "status": {"privacyStatus": meta.get("privacy", "public"),
                    "selfDeclaredMadeForKids": bool(meta.get("made_for_kids", False))},
     }
+    publish_at, live_label = go_live_at(name, meta)
+    if publish_at and meta.get("privacy", "public") == "public":
+        body["status"].update({"privacyStatus": "private", "publishAt": publish_at})
     media = MediaFileUpload(video, chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
     resp, errors = None, 0
@@ -367,10 +386,10 @@ def upload(yt, name, meta, video, chapters, ledger):
             time.sleep(15 * errors)
     vid = resp["id"]
     url = f"https://youtu.be/{vid}"
-    log(f"UPLOADED {name} -> {url} ({resp.get('status', {}).get('privacyStatus')})")
-    notify(f"✅ Uploaded: {meta['title'][:90]}",
-           f"{url}\n\nJob: {name} · scheduled date {meta.get('date')} · "
-           f"{resp.get('status', {}).get('privacyStatus')}")
+    when = f"goes live {live_label}" if publish_at else "public now"
+    log(f"UPLOADED {name} -> {url} ({when})")
+    notify(("⏰ Scheduled: " if publish_at else "✅ Live: ") + meta["title"][:85],
+           f"{url}\n\n{when} · job {name} · date {meta.get('date')}")
     thumb = os.path.join(WORK, name, "thumb.jpg")
     if os.path.exists(thumb):
         try:
@@ -435,12 +454,13 @@ def main():
     assign_recordings(ledger)
     ask_for_voice(ledger, today)
     if not jobs:
-        log(f"nothing due today ({upcoming} queued for later)")
+        log(f"nothing due today or tomorrow ({upcoming} queued for later)")
         return
     yt = youtube()
     failed = done = 0
+    started = time.time()
     for _, name, meta in jobs:
-        if done >= MAX_PER_RUN:
+        if done >= MAX_PER_RUN or time.time() - started > STOP_STARTING_AFTER:
             break
         try:
             video, chapters = build_video(name, meta, ledger)

@@ -2,8 +2,12 @@ name: Daily publish
 
 on:
   schedule:
-    - cron: "47 9 * * *"   # 3:17 PM India time, every day
-    - cron: "23 11 * * *"  # 4:53 PM backup: uploads only what the first run missed (state/uploaded.json)
+    # Uploads today's AND tomorrow's videos as private; YouTube makes them public at 6:00 PM
+    # (long) / 6:15 PM (Short) India time on their date. GitHub often starts these hours late,
+    # which no longer matters because each video is uploaded a day ahead.
+    - cron: "30 1 * * *"   # 7:00 AM India time
+    - cron: "30 7 * * *"   # 1:00 PM backup (does nothing if everything is already uploaded)
+    - cron: "23 11 * * *"  # 4:53 PM second backup
   workflow_dispatch:
     inputs:
       mode:

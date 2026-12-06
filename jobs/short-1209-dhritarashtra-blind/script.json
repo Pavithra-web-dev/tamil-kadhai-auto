@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "மகாபாரதம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "பத்தாயிரம் யானை பலம். ஆனா கண் மட்டும் இல்ல. திருதராஷ்டிரன் ஏன் குருடனா பிறந்தான்?",
+   "mood": "suspense",
+   "screen": "Dhritarashtra: powerfully built blind king, broad shoulders, pale unseeing eyes, golden crown, maroon robes, crushing a pillar with his bare hands in a dark palace hall, close-up of his unseeing eyes, torch light"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, ஏதோ முன் ஜென்ம பாவம்னு. ஆனா வியாசர் சொல்ற காரணம் வேற.",
+   "mood": "calm",
+   "screen": "Vyasa: dark-skinned sage with matted reddish-brown locks, long beard, fiery eyes, bark robes, writing on palm leaves in a forest hermitage, morning light, medium shot"
+  },
+  {
+   "text": "ஹஸ்தினாபுர ராஜா விசித்திரவீரியன் இளம் வயசுலயே இறந்துட்டான். குரு வம்சத்துக்கு வாரிசே இல்ல.",
+   "mood": "emotional",
+   "screen": "A young king lying lifeless on a white bed in a palace, two young queens weeping beside him, oil-lamp glow, wide shot"
+  },
+  {
+   "text": "பீஷ்மரோ கல்யாணம் பண்ண மாட்டேன்னு சபதம் எடுத்தவர். அதனால ராணி சத்யவதி, தன் மூத்த மகன் வியாசரை கூப்பிட்டா.",
+   "mood": "calm",
+   "screen": "Satyavati: dignified elderly queen in a white silk sari, silver hair, closing her eyes in prayer in a palace courtyard, dusk, medium shot"
+  },
+  {
+   "text": "நடு ராத்திரி. விளக்கு வெளிச்சம். கருத்த மேனி, ஜடாமுடி, எரியற கண்களோட வியாசர் உள்ளே வந்தாரு.",
+   "mood": "suspense",
+   "screen": "Vyasa: dark-skinned sage with matted reddish-brown locks, long beard, fiery eyes, bark robes, entering a dim palace chamber through a doorway, single oil lamp, low angle, deep shadows"
+  },
+  {
+   "text": "இளவரசி அம்பிகா அவரை பார்த்ததும் பயந்து, கண்ணை இறுக்கி மூடிக்கிட்டா. ராத்திரி முழுக்க திறக்கவே இல்ல.",
+   "mood": "suspense",
+   "screen": "Close-up of Ambika: young queen in a deep red silk sari, gold jewellery, long braided hair, eyes squeezed shut in fear, lamp light on one side of her face"
+  },
+  {
+   "text": "காலையில வியாசர் சொன்னாரு. பிறக்கப் போற பையனுக்கு பத்தாயிரம் யானை பலம் இருக்கும்.",
+   "mood": "calm",
+   "screen": "Vyasa: dark-skinned sage with matted reddish-brown locks, long beard, fiery eyes, bark robes, speaking to Satyavati: dignified elderly queen in a white silk sari, silver hair, in a palace corridor at dawn, medium shot"
+  },
+  {
+   "text": "ஆனா அம்மா கண்ணை மூடினதால, அவன் கண் தெரியாதவனா தான் பிறப்பான்.",
+   "mood": "reveal",
+   "screen": "Close-up of Vyasa: dark-skinned sage with matted reddish-brown locks, long beard, fiery eyes, bark robes, grave face, dawn light behind him"
+  },
+  {
+   "text": "அப்படியே பிறந்தான் திருதராஷ்டிரன். மூத்தவனா இருந்தும், கண் இல்லாததால கிரீடம் தம்பி பாண்டுவுக்கு போச்சு.",
+   "mood": "emotional",
+   "screen": "Dhritarashtra: powerfully built blind king, broad shoulders, pale unseeing eyes, golden crown, maroon robes as a young man standing aside in a royal court while a pale young prince in white is crowned, courtiers cheering, wide shot"
+  },
+  {
+   "text": "அந்த வலி தான் பின்னாடி, மகன் துரியோதனன் மேல குருட்டு பாசமா மாறிச்சு.",
+   "mood": "suspense",
+   "screen": "Dhritarashtra: powerfully built blind king, broad shoulders, pale unseeing eyes, golden crown, maroon robes, holding his young son Duryodhana close, his face tense, dark throne room, medium shot"
+  },
+  {
+   "text": "ஒரு ராத்திரி ஒருத்தி கண்ணை மூடினா. அதோட விலை, குருக்ஷேத்திர யுத்தம். முழு கதை channel-ல இருக்கு.",
+   "mood": "reveal",
+   "screen": "The vast Kurukshetra battlefield at sunset, broken chariots and fallen banners, wide shot, dust in golden light"
+  }
+ ]
+}

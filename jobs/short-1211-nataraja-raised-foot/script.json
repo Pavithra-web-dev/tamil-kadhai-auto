@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "சிவன் கதைகள்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "சிவன் கால் மாத்தி ஆடலைன்னா உயிரை விடுவேன்னு ஒரு ராஜா வாளை எடுத்தான். நடராஜர் ஏன் ஒரு காலை தூக்கியே ஆடுறாரு?",
+   "mood": "suspense",
+   "screen": "King Rajasekhara Pandya: young Tamil king with a thin moustache, gold crown with a fish emblem, white and gold silk veshti, holding a sword to his own chest before a silver Nataraja shrine, tears in his eyes, lamp light, close-up"
+  },
+  {
+   "text": "இது வெறும் நடன போஸ்னு தான் நிறைய பேர் நினைக்கிறாங்க. ஆனா அந்த ஒரு கால்ல ஒரு ரகசியம் இருக்கு.",
+   "mood": "calm",
+   "screen": "Wide shot of devotees in a dim stone temple hall looking at a bronze Nataraja in a ring of fire, warm lamp glow"
+  },
+  {
+   "text": "உண்மை விளக்கம்னு ஒரு சைவ சித்தாந்த நூல் சொல்லுது. சிவனோட நடனத்துல அஞ்சு தொழில் இருக்கு.",
+   "mood": "calm",
+   "screen": "An old Tamil scholar reading a palm-leaf manuscript beside a small bronze Nataraja, oil lamp, medium shot"
+  },
+  {
+   "text": "கையில டமருகம் படைப்பு. அபய கை காப்பு. இன்னொரு கையில நெருப்பு அழிப்பு.",
+   "mood": "action",
+   "screen": "Close-up of the hands of Shiva as Nataraja: blue-grey four-armed dancing god, flying matted locks with a crescent moon, third eye, serene smile, damaru in one right hand, flame in one left hand, soft golden halo, the damaru sounding, the raised palm, the flame blazing, ring of fire behind"
+  },
+  {
+   "text": "முயலகனை மிதிக்கிற வலது கால், உயிர்களை மாயையில மறைச்சு வைக்கிற மறைப்பு.",
+   "mood": "suspense",
+   "screen": "Close-up of the right foot of Shiva as Nataraja: blue-grey four-armed dancing god, flying matted locks with a crescent moon, third eye, serene smile, damaru in one right hand, flame in one left hand, soft golden halo pressing down on Muyalakan: small dark dwarf with a scowling face and curly hair, red light, low angle"
+  },
+  {
+   "text": "தூக்கின இடது கால் தான் அஞ்சாவது தொழில். அருள். பிறவியில இருந்து விடுதலை.",
+   "mood": "reveal",
+   "screen": "Shiva as Nataraja: blue-grey four-armed dancing god, flying matted locks with a crescent moon, third eye, serene smile, damaru in one right hand, flame in one left hand, soft golden halo, left leg raised high across his body, glowing with golden light, cosmic background, wide shot"
+  },
+  {
+   "text": "அதனால தான் ஒரு இடது கை அந்தக் காலை நோக்கி காட்டுது. இங்க வந்து சரணடைன்னு.",
+   "mood": "emotional",
+   "screen": "Medium shot of Shiva as Nataraja: blue-grey four-armed dancing god, flying matted locks with a crescent moon, third eye, serene smile, damaru in one right hand, flame in one left hand, soft golden halo, one left arm stretched across pointing down to his raised foot, soft halo, temple lamps"
+  },
+  {
+   "text": "அதுக்கு குஞ்சித பாதம்னு பேரு. அந்த பாதத்தை பாக்க மனுஷ பிறவியே வேணும்னு திருநாவுக்கரசர் பாடினாரு.",
+   "mood": "emotional",
+   "screen": "Appar: elderly Tamil saint with shaved head, sacred ash, white cloth, holding a small hoe, singing with tears before a Nataraja shrine, golden light, medium shot"
+  },
+  {
+   "text": "ஆனா ஒரு கோவில்ல மட்டும் நடராஜர் வலது காலை தூக்கி ஆடுறாரு. அந்த ராஜா கதை அது தான்.",
+   "mood": "suspense",
+   "screen": "The silver-roofed Velliambalam hall inside the Madurai Meenakshi temple, lamp-lit night, wide shot"
+  },
+  {
+   "text": "மதுரை ராஜசேகர பாண்டியன் நடனம் கத்துக்கிட்டப்போ தான் தெரிஞ்சுது. ஒரே காலை தூக்கி ஆடுறது எவ்வளவு வலிக்கும்னு.",
+   "mood": "emotional",
+   "screen": "King Rajasekhara Pandya: young Tamil king with a thin moustache, gold crown with a fish emblem, white and gold silk veshti, practising a dance pose alone in a palace hall, wincing as he holds one leg up, evening light, medium shot"
+  },
+  {
+   "text": "சுவாமிக்கு வலிக்காதா? கால் மாத்தி ஆடுங்க, இல்லைன்னா உயிரை விடுவேன்னு வேண்டினான். அவனுக்காக சிவன் கால் மாத்தி ஆடினாருன்னு திருவிளையாடல் புராணம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Shiva as Nataraja: blue-grey four-armed dancing god, flying matted locks with a crescent moon, third eye, serene smile, damaru in one right hand, flame in one left hand, soft golden halo, dancing with his RIGHT leg raised in the silver hall, King Rajasekhara Pandya: young Tamil king with a thin moustache, gold crown with a fish emblem, white and gold silk veshti falling at his feet in joy, golden light, wide shot"
+  },
+  {
+   "text": "ஒரு பக்தனோட அன்புக்காக காலையே மாத்தின கடவுள். சிதம்பரம் நடராஜர் முழு கதை channel-ல இருக்கு.",
+   "mood": "reveal",
+   "screen": "The golden roof of the Chidambaram temple hall at dawn with a lamp-lit Nataraja inside, wide shot, soft golden halo"
+  }
+ ]
+}

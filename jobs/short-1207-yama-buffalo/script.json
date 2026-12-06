@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "கருட புராணம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "உயிரை எடுக்க உங்களை தேடி வர்றவர், ஏன் உலகத்துலயே மெதுவா நடக்கிற மிருகம் மேல வர்றாரு? யமன் ஏன் எருமை மேல?",
+   "mood": "suspense",
+   "screen": "Yama: huge dark-skinned god of death, dark storm-cloud complexion, golden crown, fierce eyes, a heavy mace-staff and a noose rope, riding a massive black water buffalo, emerging from thick black mist straight toward the viewer, glowing red eyes of the buffalo, low angle close-up, dark night"
+  },
+  {
+   "text": "குதிரை இல்ல. சிங்கம் இல்ல. எல்லாரும் நினைக்கிறது, அது வெறும் பயமுறுத்தற உருவம்னு.",
+   "mood": "calm",
+   "screen": "A galloping white horse and a roaring lion on either side, faded, with a slow black buffalo walking between them, symbolic, dusk, wide shot"
+  },
+  {
+   "text": "யமன் சூரிய பகவானோட மகன். வேதம் சொல்லுது, இந்த உலகத்துல முதல் முதல்ல இறந்தவரே யமன் தான்.",
+   "mood": "calm",
+   "screen": "Surya: radiant sun god on a golden chariot drawn by seven horses, looking down at his young son Yama standing on earth, dawn rays, wide shot"
+  },
+  {
+   "text": "அவர் கண்டுபிடிச்ச வழியில தான் இன்னிக்கும் எல்லா ஆன்மாவும் போகுது. அதனால அவர் பேரு தர்மராஜா.",
+   "mood": "reveal",
+   "screen": "A long misty path of light stretching into darkness, countless small glowing souls walking along it, a dark crowned figure at the far end, wide shot"
+  },
+  {
+   "text": "கருட புராணம் சொல்லுது. பாவம் பண்ணவன் கண்ணுக்கு யமன், கரு மேகம் மாதிரி உடம்போட, கையில தண்டத்தோட, எருமை மேல பயங்கரமா தெரிவாரு.",
+   "mood": "suspense",
+   "screen": "Yama: huge dark-skinned god of death, dark storm-cloud complexion, golden crown, fierce eyes, a heavy mace-staff and a noose rope, riding a massive black water buffalo, towering over a terrified sinner kneeling on cracked dark ground, lightning behind, low angle, stormy night"
+  },
+  {
+   "text": "ஆனா நல்லது பண்ணவன் கண்ணுக்கு, அதே யமன் விஷ்ணு மாதிரி அமைதியான முகத்தோட தெரிவாரு.",
+   "mood": "reveal",
+   "screen": "A gentle four-armed god with a calm smiling face and golden halo, Vishnu-like, welcoming a peaceful old man with folded hands, soft golden light, medium shot"
+  },
+  {
+   "text": "அப்போ எருமை ஏன்? பெரியவங்க சொல்லுவாங்க. எருமை மெதுவா தான் நடக்கும். ஆனா எதுக்கும் பயந்து நிக்காது. திரும்பி போகாது.",
+   "mood": "calm",
+   "screen": "A massive black water buffalo walking steadily through a flooded river at dusk, water splashing, side view, wide shot"
+  },
+  {
+   "text": "சாவும் அப்படித்தான். அவசரப்படாது. ஆனா நேரம் வந்தா, யாராலயும் தடுக்க முடியாது.",
+   "mood": "reveal",
+   "screen": "Close-up of the black buffalo's hoof stepping onto a stone temple threshold, an oil lamp flickering out beside it, dark night"
+  },
+  {
+   "text": "கருப்பு எருமை இருட்டை குறிக்குது. உடம்பை விட்டு ஆன்மா போற அந்த இருட்டு பயணத்தை.",
+   "mood": "emotional",
+   "screen": "A faint glowing soul leaving the body of an old man on a mat, a dark buffalo silhouette waiting at the doorway, oil-lamp glow, medium shot"
+  },
+  {
+   "text": "ஆனா ஒரு தடவை, எருமை மேல வந்த யமனே தோத்துப் போனாரு. பதினாறு வயசு மார்க்கண்டேயன் சிவலிங்கத்தை கட்டிப்பிடிச்சப்போ.",
+   "mood": "suspense",
+   "screen": "Markandeya: sixteen-year-old boy with sacred ash on his forehead, white dhoti, hugging a Shiva lingam in a stone temple as a noose rope flies toward him, lamp-lit night, close-up"
+  },
+  {
+   "text": "யமன் வீசின பாசக்கயிறு லிங்கத்தையும் சேர்த்து சுத்திச்சு. சிவன் வெளியே வந்து யமனை காலால உதைச்சாருன்னு திருக்கடையூர் கதை சொல்லுது.",
+   "mood": "action",
+   "screen": "Shiva bursting out of the lingam in blazing fire, kicking Yama: huge dark-skinned god of death, dark storm-cloud complexion, golden crown, fierce eyes, a heavy mace-staff and a noose rope, riding a massive black water buffalo who falls backward off the buffalo, Markandeya clinging to the lingam, dramatic action shot"
+  },
+  {
+   "text": "யமன் கிட்ட இருந்து தப்பிக்க முடியாது. ஆனா நாம வாழற வாழ்க்கை தான் அவர் முகத்தையே மாத்துது. இருபத்தெட்டு நரகங்களோட முழு கதை channel-ல இருக்கு.",
+   "mood": "reveal",
+   "screen": "Yama: huge dark-skinned god of death, dark storm-cloud complexion, golden crown, fierce eyes, a heavy mace-staff and a noose rope, riding a massive black water buffalo, now calm, seated on his throne in a vast dark hall with soft golden light falling on him, wide shot"
+  }
+ ]
+}

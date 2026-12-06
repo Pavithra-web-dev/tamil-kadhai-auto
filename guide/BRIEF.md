@@ -52,6 +52,8 @@ and only long videos earn those. Long videos come first. Shorts exist only to se
   the next episode's name.
 
 ## Rules
+- Pictures follow YouTube's guidelines: nothing graphic (no blood, gore, torture, nudity);
+  hell, war and punishment shown symbolically. Details in ROUTINE.md "Pictures must follow".
 - Retell the epic faithfully: no invented scenes, no "this is real history", no fake numbers.
   When versions differ, use the most widely known Tamil telling.
 - Hooks: write 5 per video, translate each to English, score with

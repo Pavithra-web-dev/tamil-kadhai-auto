@@ -23,7 +23,10 @@ STYLE = ("Cinematic digital painting in the style of Indian devotional epic art.
          "lamp-light and volumetric sun rays, rich saffron, maroon and gold tones, misty temple "
          "or mountain backdrop, traditional Indian clothing, jewellery and ornaments, expressive "
          "faces, epic composition, highly detailed. Respectful depiction of Hindu deities. "
-         "No text, no letters, no watermark, no logo.")
+         "No text, no letters, no watermark, no logo. "
+         # YouTube advertiser-friendly: nothing graphic, ever
+         "Family-friendly and advertiser-friendly: no blood, no gore, no wounds, no torture, "
+         "no nudity, all figures modestly and fully clothed, violence only implied or symbolic.")
 
 
 def api_key():
@@ -98,7 +101,7 @@ _HARSH = re.compile(r"\b(blood\w*|gor\w*|tortur\w*|naked|nude|corpse\w*|flesh|pi
 def soften(prompt):
     calm = _HARSH.sub("", prompt)
     calm = re.sub(r"\s*([,.])(\s*[,.])+", r"", calm)        # tidy ", ," left behind
-    calm = re.sub(r"(a|an|the|in|of|with)\s*([,.]|$)", r"", calm, flags=re.I)
+    calm = re.sub(r"\b(a|an|the|in|of|with)\s*([,.]|$)", r"", calm, flags=re.I)
     calm = re.sub(r"\s{2,}", " ", calm).strip(" ,.")
     return (f"{calm}. Symbolic, non-graphic devotional temple mural style, fully clothed figures, "
             "no violence shown, solemn mood, glowing divine light")
@@ -123,7 +126,7 @@ def generate_local(out, prompt, aspect):
     framing = "centred subject, full figure" if aspect == "9:16" else "wide cinematic shot"
     # SD-Turbo reads at most 77 tokens, so the scene comes first and the style is kept short.
     text = (f"{prompt}. {framing}, Indian devotional epic painting, warm golden lamp light, "
-            "saffron maroon and gold, highly detailed, cinematic")
+            "saffron maroon and gold, highly detailed, cinematic, family friendly, no blood")
     img = _LOCAL(prompt=text, num_inference_steps=int(os.environ.get("LOCAL_STEPS", "2")),
                  guidance_scale=0.0, width=512, height=512).images[0]
     from PIL import Image, ImageFilter
@@ -132,8 +135,22 @@ def generate_local(out, prompt, aspect):
     return out
 
 
+# Words that make a picture graphic. Removed from EVERY prompt before it is drawn, so pictures
+# stay within YouTube's community guidelines and advertiser-friendly rules (monetization).
+_GRAPHIC = re.compile(r"\b(blood\w*|bleed\w*|gor(e|y)|gruesome|tortur\w*|mutilat\w*|naked|nude|"
+                      r"topless|bare[- ]chested women|corpses?|severed|dismember\w*|decapitat\w*|"
+                      r"impal\w*|flesh|wounds?|wounded|entrails|guts|skinned|maggots?|vomit\w*)\b", re.I)
+
+
+def youtube_safe(prompt):
+    p = _GRAPHIC.sub("", prompt)
+    p = re.sub(r"\s*([,.])(\s*[,.])+", r"", p)
+    return re.sub(r"\s{2,}", " ", p).strip(" ,.")
+
+
 def generate(out, prompt, aspect="9:16", tries=4):
     global _CF_DEAD
+    prompt = youtube_safe(prompt)
     provider = os.environ.get("IMAGE_PROVIDER", "").lower()
     creds = cf_creds()
     fallback = os.environ.get("LOCAL_FALLBACK") == "1"

@@ -77,6 +77,18 @@ emotion, bright rim light, darker empty area at the lower left (the text goes th
 Long-video descriptions: put `{chapters}` where the chapter list should go (the Action fills
 in the real timestamps after rendering).
 
+## Pictures must follow YouTube's guidelines (monetization depends on it)
+Every `screen` prompt and every thumbnail must be family-friendly and advertiser-friendly:
+- No blood, gore, wounds, torture, corpses or severed body parts; no nudity; women and men fully
+  and modestly clothed. Deities shown respectfully (no mocking, no sexualised poses).
+- Violence, war, hell and punishments are shown SYMBOLICALLY: the moment before, a shadow, flames
+  in the background, a frightened face, Yama's court, a dark river - never the injury itself.
+- No real people, celebrities, politicians, logos or film/TV stills; nothing that looks like news
+  footage or a real event.
+- Thumbnails: no shocking or gory images, no misleading scenes that are not in the video.
+The Action also strips graphic words from prompts automatically, but write them clean in the
+first place - a stripped prompt can lose its meaning.
+
 ## Quality checks before pushing
 - Hooks: write 5 per video, translate each to English, score them with
   `python tools/hookscore.py <file.txt>` and use the top one.

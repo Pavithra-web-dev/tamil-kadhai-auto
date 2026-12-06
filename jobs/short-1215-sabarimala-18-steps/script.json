@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "series": "ஐயப்பன் கதை",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "நீங்க சபரிமலையில பதினெட்டு படி ஏறுறீங்க. ஆனா ஒவ்வொரு படியிலயும் உண்மையில எதை விட்டுட்டு போறீங்க தெரியுமா?",
+   "mood": "suspense",
+   "screen": "Low angle close-up of the 18 golden temple steps lit by camphor flames, a pilgrim's bare foot on the first step"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அது வெறும் கோயில் படிக்கட்டுன்னு. ஆனா இருமுடி இல்லாம அந்த படியில கால் வைக்கவே முடியாது.",
+   "mood": "calm",
+   "screen": "Medium shot of a pilgrim in black with a cloth bundle on his head standing before the steps, others behind him"
+  },
+  {
+   "text": "ஏன் சரியா பதினெட்டு? பக்தர்கள் சொல்ற விளக்கம் இது.",
+   "mood": "suspense",
+   "screen": "Close-up of a coconut filled with ghee being broken on the ground beside the steps, splashes in lamplight"
+  },
+  {
+   "text": "முதல் அஞ்சு படி, நம்ம அஞ்சு புலன்கள். கண், காது, மூக்கு, நாக்கு, தோல்.",
+   "mood": "calm",
+   "screen": "Five glowing steps with faint symbols of an eye, an ear, a nose, a tongue and a hand above them, temple night"
+  },
+  {
+   "text": "அடுத்த எட்டு படி, எட்டு குணங்கள். காமம், குரோதம், லோபம், மோகம், மதம், மாச்சர்யம், அசூயை, டம்பம்.",
+   "mood": "action",
+   "screen": "Eight dark shadowy shapes dissolving into smoke as a pilgrim climbs past them on golden steps, dramatic light"
+  },
+  {
+   "text": "அடுத்த மூணு படி, மூணு குணங்கள். சத்வம், ரஜஸ், தமஸ்.",
+   "mood": "calm",
+   "screen": "Three steps glowing white, red and deep blue, a pilgrim's feet climbing them, camphor smoke"
+  },
+  {
+   "text": "கடைசி ரெண்டு படி, வித்யை, அவித்யை. அறிவும் அறியாமையும்.",
+   "mood": "reveal",
+   "screen": "The last two steps glowing gold beneath the sanctum door, a pilgrim's hand touching the step in reverence"
+  },
+  {
+   "text": "அஞ்சும் எட்டும் மூணும் ரெண்டும் சேர்ந்தா, மொத்தம் பதினெட்டு.",
+   "mood": "reveal",
+   "screen": "Wide shot of all 18 steps shining in a column of golden light leading up to the temple"
+  },
+  {
+   "text": "இன்னொரு நம்பிக்கையும் இருக்கு. சபரிமலையை சுத்தி பதினெட்டு மலைகள். ஒவ்வொரு படியும் ஒரு மலையோட நினைவுன்னு சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Aerial wide shot of misty green mountain ranges around a small hilltop temple at dawn"
+  },
+  {
+   "text": "மகிஷியை வீழ்த்தின பிறகு, மணிகண்டன் தன் ஆயுதங்களை இந்த படிகள்ல வச்சதாவும் ஒரு கதை உண்டு.",
+   "mood": "suspense",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) laying his bow and weapons one by one on stone steps at twilight, glowing, medium shot"
+  },
+  {
+   "text": "அதனால தான் நாப்பத்தொரு நாள் விரதம் இருந்து, இருமுடியோட வந்தவங்க மட்டும் இந்த படிகளை ஏறுறாங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a tired, joyful pilgrim with tears, climbing with a bundle on his head, crowd chanting around him"
+  },
+  {
+   "text": "படி ஏறி முடிச்சதும் கோயில் முன்னாடி எழுதியிருக்கிற வார்த்தை, தத்வமசி. நீயும் அதுவே.",
+   "mood": "reveal",
+   "screen": "Wide shot of the temple facade with a glowing inscription above the entrance, Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) visible inside the sanctum"
+  },
+  {
+   "text": "எல்லாத்தையும் தாண்டின மனசு தான் ஐயப்பனை பாக்குது. ஐயப்பன் பிறப்போட முழு கதை channel-ல இருக்கு. சுவாமியே சரணம்!",
+   "mood": "emotional",
+   "screen": "Close-up of Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) with serene eyes, camphor flame reflected, golden light"
+  }
+ ]
+}

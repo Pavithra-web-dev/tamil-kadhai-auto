@@ -1,0 +1,623 @@
+{
+ "format": "long",
+ "series": "ஐயப்பன் கதை",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "இந்த சீசன்ல நீங்க சபரிமலை பதினெட்டு படி ஏறுறதுக்கு முன்னாடி, ஐயப்பன் எப்படி பிறந்தாருன்னு தெரிஞ்சுக்கணும்.",
+   "mood": "suspense",
+   "screen": "Thumbnail close-up of Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck), eyes half-open with intense calm, bright golden rim light from behind, deep saffron glow on the right, dark empty shadow area at the lower left",
+   "chapter": "சபரிமலையின் ரகசியம்"
+  },
+  {
+   "text": "ஏன்னா, எந்த தேவனாலும் கொல்ல முடியாத ஒரு அரக்கியை, தலையில ஒரு மூட்டையோட வந்த பன்னிரண்டு வயசு பையன் தான் வீழ்த்தினான்!",
+   "mood": "reveal",
+   "screen": "Low angle wide shot of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) with a cloth bundle on his head facing the towering Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) in a dark jungle, lightning in the sky"
+  },
+  {
+   "text": "அவன் கழுத்துல ஒரு சின்ன மணி. அதனால தான் அவன் பேரு மணிகண்டன்.",
+   "mood": "emotional",
+   "screen": "Extreme close-up of a small gold bell on a thread glinting on a boy's chest, soft firelight"
+  },
+  {
+   "text": "இந்த வீடியோவில, மோகினி, சிவன், மகிஷி, பந்தள ராஜா, புலிப்பால், இருமுடி, பதினெட்டு படி... ஐயப்பன் பிறப்போட முழு கதையையும் பாக்கப் போறோம்.",
+   "mood": "calm",
+   "screen": "Wide dawn shot of the Sabarimala hill temple above misty green forests, devotees in black climbing with bundles on their heads"
+  },
+  {
+   "text": "கதை ஆரம்பிக்கிறது ஒரு பழிவாங்குற சபதத்துல இருந்து.",
+   "mood": "suspense",
+   "screen": "Close-up of a burning torch in a dark cave, shadows of horns on the rock wall"
+  },
+  {
+   "text": "ரொம்ப காலத்துக்கு முன்னாடி, மகிஷாசுரன்னு ஒரு எருமைத் தலை அசுரன் மூணு உலகத்தையும் நடுங்க வச்சான்.",
+   "mood": "calm",
+   "screen": "Wide shot of a giant buffalo-headed demon king on a black throne, devas kneeling in chains, red smoky sky",
+   "chapter": "மகிஷியின் சபதம்"
+  },
+  {
+   "text": "அவனை துர்கா தேவி போர்ல வதம் பண்ணாங்க. அந்த செய்தி அவன் தங்கச்சி காதுக்குப் போச்சு.",
+   "mood": "action",
+   "screen": "Goddess Durga with many arms on a lion, spear raised over a fallen buffalo demon, battlefield at sunset, wide dramatic shot"
+  },
+  {
+   "text": "அவ பேரு மகிஷி. அண்ணனை மாதிரியே எருமைத் தலை. கண்ணுல நெருப்பு.",
+   "mood": "suspense",
+   "screen": "Close-up of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) screaming in grief and rage, firelight on her horns"
+  },
+  {
+   "text": "தேவர்களை பழிவாங்கணும்னு, காட்டுக்குள்ள போய் பிரம்மாவை நோக்கி கடுமையான தவம் இருந்தா.",
+   "mood": "calm",
+   "screen": "Wide shot of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) standing on one leg in deep meditation inside a ring of fire in a dark forest, smoke rising"
+  },
+  {
+   "text": "தவம் முடிஞ்சதும் பிரம்மா முன்னாடி வந்தாரு. என்ன வரம் வேணும்னு கேட்டாரு.",
+   "mood": "calm",
+   "screen": "Brahma (four-faced, red-gold skin, white beards, seated on a lotus) appearing in golden light before the kneeling Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets), forest glowing, medium shot"
+  },
+  {
+   "text": "அவ சாகாவரம் கேக்கல. ஏன்னா பிறந்த எல்லாருக்கும் ஒரு நாள் சாவு உண்டுன்னு பிரம்மா முன்னாடியே சொல்லிடுவாருன்னு அவளுக்கு தெரியும்.",
+   "mood": "calm",
+   "screen": "Close-up of Brahma (four-faced, red-gold skin, white beards, seated on a lotus) with one hand raised in caution, his four faces calm, lotus glow"
+  },
+  {
+   "text": "மகிஷி ரொம்ப கவனமா ஒரு வரம் கேட்டா.",
+   "mood": "suspense",
+   "screen": "Close-up of the cunning smile of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets), eyes narrowed"
+  },
+  {
+   "text": "சிவனுக்கும் விஷ்ணுவுக்கும் பிறக்கிற ஒரு மகனால மட்டும் தான் எனக்கு சாவு வரணும்.",
+   "mood": "reveal",
+   "screen": "Split composition: Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) on one side and Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) on the other, both in soft halos, with Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) laughing between them"
+  },
+  {
+   "text": "அவ நினைச்சா, ரெண்டு ஆண் தெய்வங்களுக்கு மகன் எப்படி பிறக்க முடியும்? அப்போ நான் சாகவே மாட்டேன்.",
+   "mood": "suspense",
+   "screen": "Medium shot of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) walking away triumphantly from the fire, devas trembling in the distance"
+  },
+  {
+   "text": "சில மரபுகள் இன்னொரு நிபந்தனையும் சொல்லுது. அந்த மகன் பன்னிரண்டு வருஷம் ஒரு மனுஷ ராஜாவுக்கு சேவை செஞ்சிருக்கணும்.",
+   "mood": "calm",
+   "screen": "Old palm-leaf manuscript lying open on a temple floor beside an oil lamp, close-up"
+  },
+  {
+   "text": "பிரம்மா ஒரு நிமிஷம் அமைதியா அவளை பாத்தாரு. அப்புறம் சொன்னாரு, ததாஸ்து. அப்படியே ஆகட்டும்.",
+   "mood": "calm",
+   "screen": "Close-up of Brahma (four-faced, red-gold skin, white beards, seated on a lotus) raising his hand in blessing with a grave expression, golden light"
+  },
+  {
+   "text": "வரம் கிடைச்ச உடனே, மகிஷி தேவலோகத்து மேல படையெடுத்தா.",
+   "mood": "action",
+   "screen": "Wide battle shot of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) leading a demon army storming golden palaces of heaven, devas fleeing, fire everywhere"
+  },
+  {
+   "text": "இந்திரன் சிம்மாசனத்தை விட்டு ஓடினாரு. தேவர்கள் காட்டுல ஒளிஞ்சு வாழ்ந்தாங்க.",
+   "mood": "emotional",
+   "screen": "Indra (king of the devas, tall, golden crown, thunderbolt in hand) running from a burning golden throne hall, crown slipping, smoke, medium shot"
+  },
+  {
+   "text": "யாகம் பண்ணின முனிவர்களோட ஆசிரமங்களை அழிச்சா. பூமியில பசுக்களும் மக்களும் பயந்து நடுங்கினாங்க.",
+   "mood": "action",
+   "screen": "Wide shot of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) trampling a burning forest hermitage, sages fleeing with sacred fire pots, night sky red"
+  },
+  {
+   "text": "தேவர்கள் எல்லாரும் சேர்ந்து விஷ்ணு கிட்டயும் சிவன் கிட்டயும் போய் அழுதாங்க. எங்களை காப்பாத்துங்க.",
+   "mood": "emotional",
+   "screen": "Devas kneeling before Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) and Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) who stand together in a cloud of light, wide shot"
+  },
+  {
+   "text": "ரெண்டு பேரும் ஒருத்தரை ஒருத்தர் பாத்து சிரிச்சாங்க. ஏன்னா அதுக்கான வழி ஏற்கனவே தயாரா இருந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) and Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) exchanging a knowing smile, soft halos"
+  },
+  {
+   "text": "ஆனா அவளோட வரத்துக்குள்ள தான் அவளோட முடிவு ஒளிஞ்சிருந்துச்சு. அது எப்படின்னு பாருங்க.",
+   "mood": "suspense",
+   "screen": "Close-up of a single lotus floating on a dark lake under storm clouds, a faint golden glow beneath it"
+  },
+  {
+   "text": "அதுக்கு முன்னாடியே, பாற்கடல் கடைஞ்ச காலத்துல ஒரு நிகழ்ச்சி நடந்திருந்துச்சு.",
+   "mood": "calm",
+   "screen": "Wide shot of devas and asuras pulling the great serpent Vasuki wrapped around Mount Mandara in the milky ocean, golden sky",
+   "chapter": "மோகினியும் சிவனும்"
+  },
+  {
+   "text": "துர்வாச முனிவர் குடுத்த மாலையை இந்திரன் அவமதிச்சதால, சாபம் வந்து தேவர்கள் சக்தியை இழந்திருந்தாங்க.",
+   "mood": "emotional",
+   "screen": "Indra (king of the devas, tall, golden crown, thunderbolt in hand) on his white elephant as the elephant tramples a flower garland, an angry sage with matted hair cursing him, medium shot"
+  },
+  {
+   "text": "சக்தி திரும்ப வரணும்னா அமிர்தம் வேணும். அதுக்காக தான் பாற்கடலை கடைஞ்சாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of the great serpent coiled around the mountain, waves of milk splashing, golden light"
+  },
+  {
+   "text": "அமிர்தம் வெளிய வந்ததும், தேவர்களுக்கும் அசுரர்களுக்கும் சண்டை வந்துச்சு.",
+   "mood": "action",
+   "screen": "Close-up of a glowing golden pot of nectar rising from white foaming waves, demons and gods reaching for it"
+  },
+  {
+   "text": "அப்போ விஷ்ணு மோகினின்னு ஒரு அழகான பெண் உருவம் எடுத்தாரு.",
+   "mood": "reveal",
+   "screen": "Full shot of Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile) rising gracefully from the ocean foam holding the nectar pot, everyone frozen in awe"
+  },
+  {
+   "text": "அசுரர்கள் அவ அழகுல மயங்கி நின்னாங்க. அமிர்தம் முழுக்க தேவர்களுக்கு போய் சேர்ந்துச்சு.",
+   "mood": "calm",
+   "screen": "Medium shot of Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile) pouring nectar into the cups of seated devas while enchanted asuras stare, soft golden light"
+  },
+  {
+   "text": "இந்த கதை கைலாசத்துக்கு போச்சு. சிவன் விஷ்ணுகிட்ட சொன்னாரு. அந்த மோகினி ரூபத்தை நானும் பாக்கணும்.",
+   "mood": "calm",
+   "screen": "Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) speaking to Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) on the snowy peak of Kailash, moonlight, medium shot"
+  },
+  {
+   "text": "விஷ்ணு மறுபடியும் மோகினியா வந்தாரு. சிவன் அந்த ரூபத்தை பாத்து மயங்கினாருன்னு பாகவதம் சொல்லுது.",
+   "mood": "emotional",
+   "screen": "Wide shot of Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile) walking through a flowering forest grove, Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) watching from a distance, enchanted, golden evening light"
+  },
+  {
+   "text": "அந்த அரி ஹர சங்கமத்துல, ஒரு தெய்வக் குழந்தை பிறந்ததுன்னு சபரிமலை மரபு சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Divine golden light bursting between Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) and Mohini (Vishnu as an enchantress: dusky blue-tinged skin, gold-and-green silk saree, jasmine in a long braid, gold jewellery, gentle mysterious smile), a glowing infant appearing in the centre, petals floating, wide shot"
+  },
+  {
+   "text": "அரிக்கும் ஹரனுக்கும் பிறந்தவன். அதனால ஹரிஹரபுத்திரன்னு பேரு. சாஸ்தான்னும் சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of baby Manikandan (radiant infant with a soft golden glow, small gold bell on a thread around his neck) glowing on a lotus leaf, smiling, soft halo"
+  },
+  {
+   "text": "சைவமும் வைணவமும் ஒண்ணா சேர்ந்த ஒரு தெய்வம். அதனால தான் ஐயப்பன் கோயில்ல எல்லாரும் சமம்.",
+   "mood": "emotional",
+   "screen": "Wide shot of pilgrims of every age and background sitting together on a temple floor sharing food, lamplight"
+  },
+  {
+   "text": "மகிஷியோட வரத்துல சொன்ன அந்த மகன் இவன் தான்!",
+   "mood": "reveal",
+   "screen": "Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) on her throne suddenly startled, looking up as a distant golden star rises in the sky, medium shot"
+  },
+  {
+   "text": "சிவன் அந்த குழந்தை கழுத்துல ஒரு மணி கட்டினாரு. பம்பை நதிக்கரையில விட்டாரு.",
+   "mood": "emotional",
+   "screen": "Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) gently placing baby Manikandan (radiant infant with a soft golden glow, small gold bell on a thread around his neck) on soft grass on the banks of the Pampa river, misty forest dawn, wide shot"
+  },
+  {
+   "text": "ஏன் அப்படி விட்டாரு? ஏன்னா அந்த குழந்தை ஒரு மனுஷ ராஜா வீட்டுல வளரணும்.",
+   "mood": "suspense",
+   "screen": "Close-up of the baby's tiny hand gripping a blade of grass by the rippling river, mist around"
+  },
+  {
+   "text": "அதே நேரம், பந்தள நாட்டுல ராஜசேகரன்னு ஒரு ராஜா இருந்தாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of a Kerala palace with sloping tiled roofs among coconut palms, King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) on the veranda",
+   "chapter": "பந்தள ராஜாவின் கண்ணீர்"
+  },
+  {
+   "text": "நல்ல ராஜா. சிவ பக்தர். ஆனா ஒரே ஒரு குறை. அவருக்கு குழந்தை இல்ல.",
+   "mood": "emotional",
+   "screen": "Close-up of King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) praying before a Shiva lingam with tears in his eyes, oil lamps"
+  },
+  {
+   "text": "ராணியும் ராஜாவும் வருஷக்கணக்கா வேண்டிக்கிட்டு இருந்தாங்க.",
+   "mood": "emotional",
+   "screen": "King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) and the Pandalam queen (Kerala queen in a cream-and-gold kasavu saree, hair in a side bun, gold necklaces) lighting lamps together in a temple corridor at dusk, sad faces, medium shot"
+  },
+  {
+   "text": "ஒரு நாள் ராஜா பம்பை ஆத்து பக்கத்துல வேட்டைக்கு போனாரு.",
+   "mood": "action",
+   "screen": "King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) riding a horse with hunters through a dense forest along a river, morning light, wide shot"
+  },
+  {
+   "text": "திடீர்னு, காட்டுக்குள்ள ஒரு குழந்தை அழுற சத்தம் கேட்டுச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) pulling the reins, turning his head, listening, sunlight through leaves"
+  },
+  {
+   "text": "ஓடிப் போய் பாத்தாரு. நதிக்கரையில ஒரு அழகான ஆண் குழந்தை. கழுத்துல ஒரு மணி. உடம்பு முழுக்க ஒளி.",
+   "mood": "reveal",
+   "screen": "King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) kneeling in wonder before baby Manikandan (radiant infant with a soft golden glow, small gold bell on a thread around his neck) lying on the riverbank, golden light radiating, wide shot"
+  },
+  {
+   "text": "தூக்கலாமா வேண்டாமான்னு யோசிச்சப்போ, அங்க ஒரு முனிவர் வந்தாரு. அவர் சிவனே தான்னு பக்தர்கள் சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "An old sage with a white beard and staff emerging from the forest mist, mysterious glow in his eyes, medium shot"
+  },
+  {
+   "text": "ராஜா, இவனை எடுத்துட்டு போ. இவனுக்கு மணிகண்டன்னு பேரு வை. இவன் யாருன்னு பன்னிரண்டு வயசுல உனக்கு தெரியும்.",
+   "mood": "reveal",
+   "screen": "Close-up of the old sage pointing at baby Manikandan (radiant infant with a soft golden glow, small gold bell on a thread around his neck) as King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) listens with folded hands"
+  },
+  {
+   "text": "ராஜா கண்ணீரோட குழந்தையை நெஞ்சோட அணைச்சுக்கிட்டாரு.",
+   "mood": "emotional",
+   "screen": "Close-up of King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) hugging baby Manikandan (radiant infant with a soft golden glow, small gold bell on a thread around his neck) to his chest, tears and a smile, golden backlight"
+  },
+  {
+   "text": "பந்தளம் முழுக்க கொண்டாட்டம். ஆனா அந்த மகிழ்ச்சி தான் அரண்மனைக்குள்ள பொறாமையையும் கொண்டு வந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Wide shot of the palace courtyard filled with celebrating people and drums, the scheming minister (thin man with sharp narrow eyes, white mundu, black shawl, sandal-paste marks on his forehead) watching coldly from a pillar"
+  },
+  {
+   "text": "ராஜா அந்த குழந்தையை தூக்கிட்டு அரண்மனைக்கு வந்தாரு. ராணி அவனை பாத்ததும், தன் சொந்த மகன் மாதிரி அணைச்சுக்கிட்டாங்க.",
+   "mood": "emotional",
+   "screen": "the Pandalam queen (Kerala queen in a cream-and-gold kasavu saree, hair in a side bun, gold necklaces) receiving baby Manikandan (radiant infant with a soft golden glow, small gold bell on a thread around his neck) from King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) at the palace door with joyful tears, lamps and flowers, medium shot"
+  },
+  {
+   "text": "மணிகண்டன் வளர்ந்தான். சின்ன வயசுலயே வில்வித்தையிலயும், சாஸ்திரத்துலயும் எல்லாரையும் மிஞ்சினான்.",
+   "mood": "calm",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) drawing a bow at a target in the palace grounds, guru watching proudly, morning light, wide shot"
+  },
+  {
+   "text": "குருகுலம் முடிஞ்சதும், குருவுக்கு தட்சிணை தரணும்னு போனான்.",
+   "mood": "calm",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) bowing before an old guru in a forest ashram hut, folded hands, soft light"
+  },
+  {
+   "text": "குரு சொன்னாரு, எனக்கு பணம் வேண்டாம். என் மகனுக்கு கண்ணும் தெரியாது, பேச்சும் வராது.",
+   "mood": "emotional",
+   "screen": "Close-up of the old guru's tearful face, a silent boy with blank eyes sitting beside him"
+  },
+  {
+   "text": "மணிகண்டன் அந்த பையன் தலையில கை வச்சான். அவனுக்கு பார்வையும் பேச்சும் வந்துச்சுன்னு கதை சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) placing his hand on the head of the boy, golden light flowing, the boy opening his eyes in wonder, close-up"
+  },
+  {
+   "text": "அதே நேரம் அரண்மனையில, ராணிக்கு ஒரு ஆண் குழந்தை பிறந்தான். ராஜராஜன்னு பேரு.",
+   "mood": "calm",
+   "screen": "the Pandalam queen (Kerala queen in a cream-and-gold kasavu saree, hair in a side bun, gold necklaces) holding a newborn baby in a palace chamber, maids around, warm lamplight"
+  },
+  {
+   "text": "மணிகண்டன் அந்த தம்பியை ரொம்ப பாசமா பாத்துக்கிட்டான். தோள்ல தூக்கிட்டு அரண்மனை முழுக்க சுத்துவான்.",
+   "mood": "emotional",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) carrying a laughing toddler prince on his shoulders through a palace garden, warm afternoon light, medium shot"
+  },
+  {
+   "text": "ஆனா ராஜா, மூத்த மகன் மணிகண்டனுக்கு தான் பட்டம் கட்டணும்னு முடிவு பண்ணாரு.",
+   "mood": "action",
+   "screen": "King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) announcing in the royal court, pointing to Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back), courtiers surprised, medium shot"
+  },
+  {
+   "text": "அது திவானுக்கு பிடிக்கல. ஒரு காட்டுக் குழந்தை ராஜாவா? அவன் ராணியோட காதுல விஷம் ஊத்தினான்.",
+   "mood": "suspense",
+   "screen": "the scheming minister (thin man with sharp narrow eyes, white mundu, black shawl, sandal-paste marks on his forehead) whispering into the ear of the Pandalam queen (Kerala queen in a cream-and-gold kasavu saree, hair in a side bun, gold necklaces) in a dim corridor, her face troubled, close-up"
+  },
+  {
+   "text": "உங்க சொந்த மகன் இருக்கும்போது, எங்கிருந்தோ வந்தவன் ராஜாவா?",
+   "mood": "suspense",
+   "screen": "Close-up of the Pandalam queen (Kerala queen in a cream-and-gold kasavu saree, hair in a side bun, gold necklaces)'s eyes turning cold as she looks at her baby"
+  },
+  {
+   "text": "அப்போ தான் அவங்க ஒரு பயங்கரமான திட்டம் போட்டாங்க.",
+   "mood": "suspense",
+   "screen": "Close-up of a flickering oil lamp blown out in a dark room, smoke curling"
+  },
+  {
+   "text": "ஒரு நாள், ராணி தாங்க முடியாத தலைவலின்னு படுக்கையில விழுந்தாங்க.",
+   "mood": "emotional",
+   "screen": "the Pandalam queen (Kerala queen in a cream-and-gold kasavu saree, hair in a side bun, gold necklaces) lying on a bed clutching her head, maids fanning her, dim chamber, medium shot",
+   "chapter": "புலிப்பால் சதி"
+  },
+  {
+   "text": "அரண்மனை வைத்தியர் வந்தாரு. அவரை முன்னாடியே திவான் விலைக்கு வாங்கியிருந்தான்.",
+   "mood": "suspense",
+   "screen": "the scheming minister (thin man with sharp narrow eyes, white mundu, black shawl, sandal-paste marks on his forehead) slipping a pouch of gold coins into the hand of a nervous physician behind a pillar, close-up"
+  },
+  {
+   "text": "வைத்தியர் சொன்னாரு, புலிப்பால் கொண்டு வந்தா தான் இந்த வலி தீரும்.",
+   "mood": "reveal",
+   "screen": "Close-up of the physician speaking gravely to the worried king, lamp shadows on his face"
+  },
+  {
+   "text": "புலிப்பால்? அதுக்கு யார் உயிரோட காட்டுக்குள்ள போவாங்க? அது தான் அவங்க திட்டம்.",
+   "mood": "suspense",
+   "screen": "Wide shot of a dark jungle at dusk, glowing eyes of tigers among the trees"
+  },
+  {
+   "text": "மணிகண்டன் எழுந்து நின்னான். அம்மாவுக்காக நான் போறேன்.",
+   "mood": "action",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) standing up boldly in the court, hand on his chest, everyone turning, low angle"
+  },
+  {
+   "text": "ராஜா கதறினாரு. வேண்டாம்டா மகனே. உனக்கு பன்னிரண்டு வயசு தான்.",
+   "mood": "emotional",
+   "screen": "Close-up of King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) holding the shoulders of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back), pleading with tears"
+  },
+  {
+   "text": "ராஜா படை வீரர்களை கூட அனுப்புறேன்னு சொன்னாரு. மணிகண்டன் மறுத்தான். நான் தனியா தான் போவேன்.",
+   "mood": "calm",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) shaking his head gently as soldiers with spears stand ready behind King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes), palace hall, medium shot"
+  },
+  {
+   "text": "மணிகண்டன் கேக்கல. ராஜா கடைசியா மகனுக்கு வழியில சாப்பிட ஒரு மூட்டை கட்டி குடுத்தாரு.",
+   "mood": "emotional",
+   "screen": "King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) tying a two-part cloth bundle with coconut and food, Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) waiting, palace lamplight, medium shot"
+  },
+  {
+   "text": "ஒரு பக்கம் சாப்பாடு, இன்னொரு பக்கம் சிவனுக்கு படைக்க நெய் தேங்காய்.",
+   "mood": "calm",
+   "screen": "Close-up of a coconut filled with ghee and rice packed into a cloth bundle"
+  },
+  {
+   "text": "இன்னிக்கு ஐயப்ப பக்தர்கள் தலையில சுமக்கிற இருமுடி, அந்த மூட்டையோட நினைவு தான்னு மரபு சொல்லுது.",
+   "mood": "reveal",
+   "screen": "King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) placing the bundle on the head of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) at the palace gate at dawn, wide shot"
+  },
+  {
+   "text": "அம்மா தன்னை கொல்ல தான் அனுப்புறாங்கன்னு அவனுக்கு தெரியுமா? தெரிஞ்சும் போனான்னு தான் பக்தர்கள் சொல்லுவாங்க.",
+   "mood": "suspense",
+   "screen": "Close-up of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) glancing back once at the palace with calm knowing eyes, dawn light"
+  },
+  {
+   "text": "தனியா, தலையில மூட்டையோட, அந்த பையன் காட்டுக்குள்ள நடந்தான்.",
+   "mood": "suspense",
+   "screen": "Wide shot from behind of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) walking alone into a misty jungle with the bundle on his head"
+  },
+  {
+   "text": "வழியில வாவர்னு ஒரு வீரன் அவனை எதிர்த்தான். ஆனா மணிகண்டனோட வீரத்தையும் அன்பையும் பாத்து, அவனுக்கு உயிர் நண்பனா மாறினான்.",
+   "mood": "action",
+   "screen": "A bearded warrior with a curved sword and turban clashing with a young prince on a forest path, then lowering his sword, medium shot"
+  },
+  {
+   "text": "அதனால தான் இன்னிக்கும் பக்தர்கள் எருமேலியில வாவர் பள்ளிவாசலுக்கு போய் வணங்கிட்டு தான் மலை ஏறுறாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of pilgrims in black clothes visiting a small white mosque at Erumeli, morning light, palm trees"
+  },
+  {
+   "text": "காட்டுக்குள்ள, தேவர்கள் அவனுக்காக காத்துக்கிட்டு இருந்தாங்க.",
+   "mood": "calm",
+   "screen": "Indra (king of the devas, tall, golden crown, thunderbolt in hand) and devas appearing in golden light among giant forest trees, bowing to Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back), medium shot",
+   "chapter": "மகிஷி வதம்"
+  },
+  {
+   "text": "எங்களை மகிஷி கிட்ட இருந்து காப்பாத்துன்னு கெஞ்சினாங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of devas with folded hands and tearful eyes, forest light"
+  },
+  {
+   "text": "அப்போ ஒரு பெரிய கர்ஜனை. மரங்கள் சாஞ்சு விழுந்துச்சு. மகிஷி வந்தா!",
+   "mood": "action",
+   "screen": "Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) smashing through falling trees, roaring, dust and fire, low angle wide shot"
+  },
+  {
+   "text": "ஒரு சின்ன பையனை பாத்து அவ சிரிச்சா. இவனா என்னை கொல்லப் போறான்?",
+   "mood": "suspense",
+   "screen": "Close-up of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) laughing with her horns lowered, Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) small in the foreground"
+  },
+  {
+   "text": "மணிகண்டன் வில்லை எடுத்தான். அழுதா நதிக்கரையில பயங்கரமான போர் நடந்துச்சு.",
+   "mood": "action",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) firing glowing arrows at Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) on the rocky banks of a rushing river, sparks, wide shot"
+  },
+  {
+   "text": "அவ கொம்பால மோதினா. அவன் தாவி தப்பிச்சான். அம்பு மேல அம்பு.",
+   "mood": "action",
+   "screen": "Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) charging with horns as Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) leaps into the air above her, motion blur, medium shot"
+  },
+  {
+   "text": "கடைசியா மணிகண்டன் அவளை தூக்கி வீசினான். அவ உடம்பு அழுதா நதிக்கு அந்தப் பக்கம் போய் விழுந்துச்சு.",
+   "mood": "reveal",
+   "screen": "Wide shot of the huge body of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) crashing down on the far riverbank, water exploding"
+  },
+  {
+   "text": "இந்த போரை பாக்க சிவனே தன்னோட காளையை ஒரு இடத்துல கட்டிட்டு நின்னாருன்னு சொல்லுவாங்க. அந்த இடம் தான் காளகெட்டி.",
+   "mood": "calm",
+   "screen": "Shiva (tall, ash-smeared blue-grey skin, matted hair piled high with a crescent moon and the river Ganga, third eye on his forehead, cobra around his neck, rudraksha beads) standing on a hill tying his white bull to a tree, watching a distant battle by the river, sunset, wide shot"
+  },
+  {
+   "text": "அவ நெஞ்சு மேல ஏறி நின்னு, மணிகண்டன் ஆனந்தமா நடனம் ஆடினான்.",
+   "mood": "action",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) dancing triumphantly on the fallen demoness, devas showering flowers from the sky, low angle"
+  },
+  {
+   "text": "மகிஷியோட உடம்பு திரும்ப எழுந்து வரக்கூடாதுன்னு, தேவர்கள் அதுமேல கல்லை போட்டு மூடினாங்களாம்.",
+   "mood": "calm",
+   "screen": "Devas piling river stones over a huge dark mound by a forest riverbank, dusk light, wide shot"
+  },
+  {
+   "text": "அதனால தான் இன்னிக்கும் பக்தர்கள் அழுதா நதியில முங்கி, ஒரு கல்லை எடுத்து, கல்லிடும்குன்னுல போடுறாங்க.",
+   "mood": "reveal",
+   "screen": "Pilgrims in black dipping in a clear forest river and picking up small stones, then dropping them on a heap of stones on a hill, medium shot"
+  },
+  {
+   "text": "அந்த இடம் தான் எருமேலின்னு பக்தர்கள் நம்புறாங்க. அங்க ஆடுற பேட்டை துள்ளல், அந்த வெற்றி நடனத்தோட நினைவு.",
+   "mood": "calm",
+   "screen": "Wide shot of devotees with painted faces dancing with arrows and drums at Erumeli, colourful powder in the air"
+  },
+  {
+   "text": "ஆனா கதையில யாரும் எதிர்பார்க்காத திருப்பம் இதுக்கப்புறம் தான் வருது.",
+   "mood": "suspense",
+   "screen": "Close-up of a soft glow rising from the fallen buffalo body, mist swirling"
+  },
+  {
+   "text": "மகிஷி உடம்புல இருந்து ஒரு ஒளி வெளிய வந்துச்சு. ஒரு அழகான பெண்ணா மாறுச்சு.",
+   "mood": "reveal",
+   "screen": "Leela (graceful young woman with a soft glow, red silk saree, jasmine flowers in her hair, folded hands) emerging from golden light above the riverbank, the buffalo form dissolving behind her, wide shot"
+  },
+  {
+   "text": "அவ பேரு லீலை. முன்ஜென்மத்துல ஒரு சாபத்தால தான் எருமை உருவத்துல பிறந்தான்னு மரபு சொல்லுது.",
+   "mood": "emotional",
+   "screen": "Close-up of Leela (graceful young woman with a soft glow, red silk saree, jasmine flowers in her hair, folded hands) with tears of relief, folded hands, soft halo"
+  },
+  {
+   "text": "சாப விமோசனம் குடுத்த மணிகண்டன் கிட்ட, என்னை கல்யாணம் பண்ணிக்கோங்கன்னு கேட்டா.",
+   "mood": "emotional",
+   "screen": "Leela (graceful young woman with a soft glow, red silk saree, jasmine flowers in her hair, folded hands) kneeling before Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) in a forest clearing, golden evening light, medium shot"
+  },
+  {
+   "text": "அவன் சொன்னான், நான் பிரம்மச்சாரி. என் பக்தர்களுக்காக இங்க இருக்கப் போறேன்.",
+   "mood": "calm",
+   "screen": "Close-up of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) speaking gently with calm eyes, forest light behind him"
+  },
+  {
+   "text": "என் பக்கத்துலயே உனக்கு ஒரு இடம் உண்டு. கன்னி சாமி ஒருத்தர் கூட வராத வருஷம், உன்னை கல்யாணம் பண்ணிக்கிறேன்.",
+   "mood": "reveal",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) pointing to a nearby hill as Leela (graceful young woman with a soft glow, red silk saree, jasmine flowers in her hair, folded hands) listens with hope, wide shot"
+  },
+  {
+   "text": "அதனால தான் முதல் தடவை மலை ஏறுற கன்னி சாமிகள், சரங்குத்தியில ஒரு அம்பை குத்திட்டு போறாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of first-time pilgrims thrusting small wooden arrows into the ground under a big tree, torchlight"
+  },
+  {
+   "text": "அவ தான் இன்னிக்கு சபரிமலையில இருக்கிற மாளிகைப்புறத்தம்மா. அவ இன்னும் காத்துக்கிட்டு இருக்கா.",
+   "mood": "emotional",
+   "screen": "Wide shot of the small Malikappuram shrine near Sabarimala at dusk, lamps glowing, devotees praying"
+  },
+  {
+   "text": "ஏன் இன்னும் கல்யாணம் நடக்கல? அந்த ரகசியத்தை இன்னிக்கு வந்த ஷார்ட்ல சொல்லியிருக்கேன்.",
+   "mood": "suspense",
+   "screen": "Close-up of a pile of arrows left by first-time pilgrims under a tree, lamplight"
+  },
+  {
+   "text": "இப்போ புலிப்பால். மணிகண்டன் எப்படி திரும்பி வந்தான் தெரியுமா?",
+   "mood": "suspense",
+   "screen": "Dark jungle path at dawn with mist, the sound of a deep roar suggested by birds flying up",
+   "chapter": "புலி மேல் வந்த மகன்"
+  },
+  {
+   "text": "தேவர்கள் சொன்னாங்க, புலிப்பால் தானே வேணும்? நாங்களே வர்றோம்.",
+   "mood": "calm",
+   "screen": "Indra (king of the devas, tall, golden crown, thunderbolt in hand) smiling and bowing before Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) in a forest clearing at dawn, devas behind him, medium shot"
+  },
+  {
+   "text": "இந்திரனே ஒரு புலியா மாறினாரு. மற்ற தேவர்கள் புலிக் கூட்டமா மாறினாங்க.",
+   "mood": "reveal",
+   "screen": "Indra transforming into a majestic tiger in a burst of golden light, other devas turning into tigers around him, wide shot"
+  },
+  {
+   "text": "மணிகண்டன் ஒரு பெண் புலி மேல ஏறி உக்காந்து, புலிக் கூட்டத்தோட பந்தளத்துக்கு வந்தான்.",
+   "mood": "action",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) riding a tigress at the head of a pack of tigers out of the forest towards the palace, low angle hero shot"
+  },
+  {
+   "text": "நகர மக்கள் பயந்து ஓடினாங்க. அரண்மனை கதவுகள் படபடன்னு மூடிச்சு.",
+   "mood": "action",
+   "screen": "Wide shot of villagers running and palace gates slamming as tigers approach, dust in the air"
+  },
+  {
+   "text": "ராணியும் திவானும் நடுங்கிட்டாங்க. அவங்க செஞ்ச சதி அவங்க கண்ணு முன்னாடி நின்னுச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of the Pandalam queen (Kerala queen in a cream-and-gold kasavu saree, hair in a side bun, gold necklaces) and the scheming minister (thin man with sharp narrow eyes, white mundu, black shawl, sandal-paste marks on his forehead) trembling behind a window shutter"
+  },
+  {
+   "text": "ராணி ஓடி வந்து மணிகண்டன் காலுல விழுந்தாங்க. என்னை மன்னிச்சிடுப்பா.",
+   "mood": "emotional",
+   "screen": "the Pandalam queen (Kerala queen in a cream-and-gold kasavu saree, hair in a side bun, gold necklaces) falling at the feet of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back), tears, the tigress standing calmly beside him, medium shot"
+  },
+  {
+   "text": "அவன் சிரிச்சுக்கிட்டே மன்னிச்சான். இப்போ தான் ராஜாவுக்கு புரிஞ்சுது, இவன் சாதாரண பையன் இல்ல.",
+   "mood": "reveal",
+   "screen": "Close-up of King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) looking at Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) with awe, the boy glowing with a faint divine halo"
+  },
+  {
+   "text": "முனிவர் சொன்ன பன்னிரண்டு வருஷம் முடிஞ்சிருந்துச்சு.",
+   "mood": "calm",
+   "screen": "Close-up of an hourglass of sand running out beside a royal lamp"
+  },
+  {
+   "text": "ராஜா கேட்டாரு, உன்னை கொல்ல பாத்தவங்களுக்கு என்ன தண்டனை? மணிகண்டன் சொன்னான், அவங்களை மன்னிச்சிடுங்க அப்பா.",
+   "mood": "emotional",
+   "screen": "King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) angrily pointing at the scheming minister (thin man with sharp narrow eyes, white mundu, black shawl, sandal-paste marks on his forehead) who kneels in fear, Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) raising a calm hand to stop him, palace court, medium shot"
+  },
+  {
+   "text": "மணிகண்டன் சொன்னான், அப்பா, நான் வந்த வேலை முடிஞ்சது. இனிமே நான் போகணும்.",
+   "mood": "emotional",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) with his hand on the shoulder of the weeping King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes), palace courtyard at sunset, medium shot"
+  },
+  {
+   "text": "ராஜா கதறினாரு. உனக்கு ஒரு கோயில் கட்டணும். எங்கேன்னு சொல்லு.",
+   "mood": "emotional",
+   "screen": "Close-up of King Rajasekhara of Pandalam (middle-aged Kerala king, thick moustache, white-and-gold mundu, gold crown, kind tired eyes) with folded hands, crying"
+  },
+  {
+   "text": "மணிகண்டன் ஒரு அம்பை எடுத்து வானத்தை நோக்கி விட்டான்.",
+   "mood": "action",
+   "screen": "Low angle shot of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) releasing an arrow high into the evening sky, golden trail"
+  },
+  {
+   "text": "அந்த அம்பு போய் விழுந்த இடம் தான் சபரிமலை.",
+   "mood": "reveal",
+   "screen": "An arrow descending in a golden streak onto a forested hilltop among mountains, wide aerial shot"
+  },
+  {
+   "text": "ராமாயணத்துல ராமருக்காக காத்திருந்த சபரி தவம் பண்ண மலை அதுன்னு பக்தர்கள் நம்புறாங்க. அதனால தான் சபரிமலை.",
+   "mood": "calm",
+   "screen": "An old devoted woman sage with grey hair offering berries in a forest hermitage on a hill, soft morning light"
+  },
+  {
+   "text": "அங்க கோயில் கட்டு. என்னை பாக்க வர்றவங்க நாப்பத்தொரு நாள் விரதம் இருக்கணும். இருமுடி சுமந்து வரணும்.",
+   "mood": "reveal",
+   "screen": "Close-up of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) giving his instructions with a raised hand, glowing"
+  },
+  {
+   "text": "அப்படி சொல்லிட்டு, மணிகண்டன் எல்லார் கண்ணு முன்னாடியும் மறைஞ்சு போனான்.",
+   "mood": "emotional",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) dissolving into golden light before the stunned court, petals in the air, wide shot"
+  },
+  {
+   "text": "ராஜா அந்த மலையில கோயில் கட்டினாரு. பரசுராமர் தான் ஐயப்பன் விக்கிரகத்தை பிரதிஷ்டை பண்ணினாருன்னு கேரள மரபு சொல்லுது.",
+   "mood": "calm",
+   "screen": "A tall sage-warrior with an axe on his shoulder installing a stone idol in a forest shrine on a hilltop, dawn rays, medium shot"
+  },
+  {
+   "text": "பதினெட்டு படிகளுக்கு மேல ஐயப்பன் யோக நிலையில அமர்ந்தாரு. முட்டியை சுத்தி ஒரு பட்டை. கையில சின் முத்திரை.",
+   "mood": "calm",
+   "screen": "Wide shot of the Sabarimala temple with its golden flagstaff and 18 steps, Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) glowing inside the sanctum"
+  },
+  {
+   "text": "அந்த பதினெட்டு படிகளுக்கு ஒரு ரகசியம் இருக்கு. அதை நாளைக்கு வர்ற ஷார்ட்ல பாக்கலாம்.",
+   "mood": "suspense",
+   "screen": "Close-up of the 18 golden steps lit by camphor flames, a devotee's bare foot on the first step"
+  },
+  {
+   "text": "இன்னிக்கும் கோடிக்கணக்கான பக்தர்கள் கருப்பு வேஷ்டி கட்டி, விரதம் இருந்து, இருமுடியோட மலை ஏறுறாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of pilgrims in black clothes with bundles on their heads walking a forest path at night, torches",
+   "chapter": "சுவாமியே சரணம்"
+  },
+  {
+   "text": "ஒவ்வொரு வருஷமும் மகரவிளக்குக்கு, ஐயப்பனோட திருவாபரணம் பந்தளம் அரண்மனையில இருந்து தான் ஊர்வலமா சபரிமலைக்கு போகுது.",
+   "mood": "reveal",
+   "screen": "Night procession of men carrying decorated wooden boxes of sacred ornaments on their heads through a forest path, torches, devotees bowing"
+  },
+  {
+   "text": "யோசிச்சு பாருங்க. இன்னிக்கும் பந்தள ராஜ குடும்பம், ஐயப்பனோட சொந்த குடும்பம் மாதிரி தான் மதிக்கப்படுது.",
+   "mood": "emotional",
+   "screen": "Wide shot of the old Pandalam palace by a river at dusk, an oil lamp burning before a small picture of Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck)"
+  },
+  {
+   "text": "ஒவ்வொரு பக்தனையும் சாமின்னு கூப்பிடுறாங்க. ஏன்னா மலை ஏறும்போது, பக்தனும் ஐயப்பனும் ஒண்ணு தான்.",
+   "mood": "emotional",
+   "screen": "Close-up of two pilgrims in black greeting each other with folded hands and smiles, firelight"
+  },
+  {
+   "text": "தன்னை கொல்லப் போட்ட சதியை கூட மன்னிச்சவன். தன்னை கொல்ல வந்தவளுக்கு கூட மோட்சம் குடுத்தவன். அவன் தான் ஐயப்பன்.",
+   "mood": "reveal",
+   "screen": "Close-up of Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) with soft compassionate eyes, golden light on his face"
+  },
+  {
+   "text": "நீங்க எத்தனை தடவை சபரிமலைக்கு போயிருக்கீங்க? கமெண்ட்ல சொல்லுங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a pilgrim touching his forehead to the first of the 18 steps, camphor smoke"
+  },
+  {
+   "text": "அடுத்த வீடியோவில, மார்கழி ஸ்பெஷல், பெருமாளுக்கு மாலை சூடிக்கொடுத்த ஆண்டாளோட முழு கதை.",
+   "mood": "suspense",
+   "screen": "Wide shot of the tall Srivilliputhur temple tower at dawn, a girl's silhouette with a garland in the foreground"
+  },
+  {
+   "text": "இந்த தை ஒண்ணாம் தேதி மகரவிளக்கு அன்னிக்கு, அந்த பொன்னம்பலமேட்டு ஜோதி ஏன் தெரியுதுன்னு தனியா ஒரு வீடியோ வரப்போகுது.",
+   "mood": "calm",
+   "screen": "Wide night shot of a distant hill with a small bright flame on it, thousands of pilgrims watching from Sabarimala with folded hands"
+  },
+  {
+   "text": "எல்லாரும் சேர்ந்து சொல்லுவோம். சுவாமியே சரணம் ஐயப்பா!",
+   "mood": "reveal",
+   "screen": "Wide shot of Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) glowing above the Sabarimala hill at night, thousands of lamps below, devotees raising hands"
+  }
+ ]
+}

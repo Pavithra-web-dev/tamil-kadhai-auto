@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "series": "மார்கழி ஸ்பெஷல்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "ஆண்டாள் ஏன் பெருமாளோட மாலையை முதல்ல தானே போட்டுக்கிட்டா?",
+   "mood": "suspense",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) wearing a temple flower garland, looking at her reflection in still water, moonlight"
+  },
+  {
+   "text": "கடவுளுக்கு போடுற பூவை நாம தொடக் கூட மாட்டோம். அப்படி இருக்கும்போது இது பெரிய தப்பு இல்லையா?",
+   "mood": "calm",
+   "screen": "Close-up of a fresh garland on a brass plate before a temple sanctum, untouched, lamplight"
+  },
+  {
+   "text": "ஸ்ரீவில்லிபுத்தூர். பெரியாழ்வார் தினமும் பெருமாளுக்கு மாலை கட்டுவாரு. அவரோட வளர்ப்பு மகள் கோதை.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) weaving a tulsi and jasmine garland in his garden at dawn, Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) watching beside him"
+  },
+  {
+   "text": "அப்பா சொன்ன கண்ணன் கதைகளை கேட்டு, கோதை மனசு முழுக்க கண்ணன் தான்.",
+   "mood": "emotional",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) hugging a small Krishna idol to her chest, eyes closed, smiling"
+  },
+  {
+   "text": "அப்பா இல்லாத நேரம், அந்த மாலையை எடுத்து தானே போட்டுக்கிட்டு தண்ணில முகம் பாப்பா. இந்த மாலை என் கண்ணனுக்கு பொருந்துமா?",
+   "mood": "suspense",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) secretly lifting the garland over her head in a quiet room, shy smile, window light"
+  },
+  {
+   "text": "அப்புறம் யாருக்கும் தெரியாம கூடையில வச்சிடுவா. அந்த மாலை தான் கோயிலுக்கு போகும்.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) carrying the garland basket to the temple, unaware, Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) watching from the doorway"
+  },
+  {
+   "text": "ஒரு நாள், மாலையில ஒரு நீளமான முடி. பெரியாழ்வார் அதிர்ந்து போனாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of the shocked face of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) holding up a long hair from the garland, lamplight"
+  },
+  {
+   "text": "மகளை திட்டினாரு. அந்த மாலையை கோயிலுக்கு கொண்டு போகல. புதுசா ஒண்ணு கட்டி சாத்தினாரு.",
+   "mood": "action",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) scolding Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) who lowers her eyes in tears, small house interior, medium shot"
+  },
+  {
+   "text": "அன்னிக்கு ராத்திரி கனவுல பெருமாள் வந்தாரு. கோதை சூடின மாலை தான் எனக்கு வேணும்.",
+   "mood": "reveal",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) asleep, a radiant vision of the reclining Perumal of Srivilliputhur (dark blue Vishnu resting on a serpent bed, golden crown, oil-lamp glow in a stone sanctum) smiling above him in the dark room"
+  },
+  {
+   "text": "அந்த மாலையில அவளோட அன்பு இருக்கு. அது தான் எனக்கு உண்மையான பூ.",
+   "mood": "emotional",
+   "screen": "Close-up of the glowing face of the reclining Perumal of Srivilliputhur (dark blue Vishnu resting on a serpent bed, golden crown, oil-lamp glow in a stone sanctum) smiling tenderly"
+  },
+  {
+   "text": "அன்னியில இருந்து அவ பேரு சூடிக்கொடுத்த சுடர்க்கொடி. கடவுளையே ஆண்டவள், ஆண்டாள்.",
+   "mood": "reveal",
+   "screen": "Wide shot of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) placing a garland on the temple deity, golden light flooding the sanctum"
+  },
+  {
+   "text": "இன்னிக்கும் ஸ்ரீவில்லிபுத்தூர்ல ஆண்டாள் சூடின மாலை தான் பெருமாளுக்கு போகுது.",
+   "mood": "calm",
+   "screen": "Close-up of priests carrying a large fresh garland from one shrine to another in a stone temple corridor"
+  },
+  {
+   "text": "கடவுள் கேக்குறது பூ இல்ல, அன்பு. ஆண்டாள் முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) holding a garland out towards the viewer, eyes full of devotion"
+  }
+ ]
+}

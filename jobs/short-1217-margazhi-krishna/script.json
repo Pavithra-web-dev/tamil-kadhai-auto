@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "மார்கழி ஸ்பெஷல்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "நீங்க மார்கழியில அதிகாலையில எழுந்திருக்கீங்க. ஆனா கிருஷ்ணர் ஏன், மாதங்கள்ல நான் மார்கழின்னு சொன்னாரு?",
+   "mood": "suspense",
+   "screen": "Close-up of Krishna (blue-skinned charioteer prince, peacock feather in his crown, yellow silk, gentle smile) on a chariot speaking with one hand raised, dawn light on the battlefield of Kurukshetra"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, மார்கழி குளிர் மாசம், கல்யாணம் கூட வைக்க மாட்டாங்களே, அப்போ அது நல்ல மாசம் இல்லன்னு.",
+   "mood": "calm",
+   "screen": "Wide shot of a misty Tamil village street before dawn, houses quiet, frost on the leaves"
+  },
+  {
+   "text": "ஆனா பகவத் கீதை பத்தாவது அத்தியாயத்துல, தன் மகிமைகளை சொல்லும்போது கிருஷ்ணர் சொல்றாரு.",
+   "mood": "calm",
+   "screen": "Arjuna kneeling in the chariot listening to Krishna (blue-skinned charioteer prince, peacock feather in his crown, yellow silk, gentle smile), golden light around them, wide shot"
+  },
+  {
+   "text": "மாஸானாம் மார்கசீர்ஷோஹம். மாதங்கள்ல நான் மார்கழி.",
+   "mood": "reveal",
+   "screen": "Close-up of Krishna (blue-skinned charioteer prince, peacock feather in his crown, yellow silk, gentle smile) with a radiant halo, eyes calm and deep"
+  },
+  {
+   "text": "ஏன்? பெரியவங்க சொல்ற காரணம் இது. மனுஷங்களோட ஒரு வருஷம், தேவர்களுக்கு ஒரு நாள்.",
+   "mood": "suspense",
+   "screen": "A celestial palace above the clouds with the sun and moon circling below it, dreamy wide shot"
+  },
+  {
+   "text": "தை முதல் ஆனி வரை உத்தராயணம், தேவர்களோட பகல். ஆடி முதல் மார்கழி வரை தட்சிணாயனம், அவங்களோட ராத்திரி.",
+   "mood": "calm",
+   "screen": "The sun moving along an arc across the sky over a temple tower, half day half night, wide shot"
+  },
+  {
+   "text": "அப்போ மார்கழி? தேவர்களோட பகல் விடியறதுக்கு முன்னாடி இருக்கிற அதிகாலை. பிரம்ம முகூர்த்தம்.",
+   "mood": "reveal",
+   "screen": "Wide shot of the first light of dawn breaking over the heavens, gods awakening in a golden palace"
+  },
+  {
+   "text": "பிரம்ம முகூர்த்தம் கடவுளை நினைக்கிற நேரம். அதனால தான் மார்கழி மாசம் முழுக்க கடவுளுக்கே உரியதுன்னு சொல்லுவாங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a woman lighting an oil lamp before dawn, breath visible in the cold"
+  },
+  {
+   "text": "அதுக்கு ஒரு தமிழ் பொண்ணு சாட்சி. ஆண்டாள். மார்கழித் திங்கள் மதி நிறைந்த நன்னாளால்னு முப்பது நாளும் பாடினா.",
+   "mood": "reveal",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) and a group of girls walking to a lotus pond under a fading full moon, lamps in hand"
+  },
+  {
+   "text": "அதனால தான் மார்கழி அதிகாலையில வாசல்ல கோலம், கோயில்ல திருப்பாவை, தெருவுல பஜனை.",
+   "mood": "action",
+   "screen": "Wide shot of a street at dawn with women drawing large kolams, a bhajan group walking past with cymbals"
+  },
+  {
+   "text": "அந்த மாசத்துல தான் வைகுண்ட ஏகாதசியும், திருவாதிரையும் வருது.",
+   "mood": "calm",
+   "screen": "Wide shot of a temple gate decorated with lamps at dawn, devotees queuing"
+  },
+  {
+   "text": "கிருஷ்ணர் நான் மார்கழின்னு சொன்னது, இந்த மாசம் முழுக்க உங்க கூடவே இருக்கேன்னு சொன்ன மாதிரி. ஆண்டாள் முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Close-up of Krishna (blue-skinned charioteer prince, peacock feather in his crown, yellow silk, gentle smile) smiling softly, morning mist and golden light behind him"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "மார்கழி ஸ்பெஷல்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "நீங்க ஏகாதசி அன்னிக்கு விரதம் இருக்கீங்க. ஆனா ஏகாதசிங்கிறது ஒரு அசுரனை கொன்ன தேவியோட பேருன்னு தெரியுமா?",
+   "mood": "suspense",
+   "screen": "Close-up of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) with fierce glowing eyes, hair flying, divine light behind her"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, ஏகாதசி வெறும் ஒரு திதி, பதினொன்னாவது நாள்னு. ஆனா பத்ம புராணம் சொல்ற கதை வேற.",
+   "mood": "calm",
+   "screen": "Close-up of a traditional calendar with moon phases beside an oil lamp"
+  },
+  {
+   "text": "முரன்னு ஒரு அசுரன். தேவர்களை துரத்தி, சொர்க்கத்தையே பிடிச்சான்.",
+   "mood": "action",
+   "screen": "Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) storming the golden gates of heaven with a demon army, fire and smoke, wide shot"
+  },
+  {
+   "text": "அவனோட ரொம்ப காலம் போர் செஞ்ச விஷ்ணு, இமயமலையில ஒரு குகைக்குள்ள போய் தூங்கினாரு.",
+   "mood": "calm",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) lying asleep on a stone ledge inside a Himalayan cave, a faint glow around him"
+  },
+  {
+   "text": "முரன் பின்னாடியே வந்தான். தூங்குற விஷ்ணு மேல வாளை ஓங்கினான்.",
+   "mood": "suspense",
+   "screen": "Low angle shot of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) raising his curved sword over the sleeping god, cold moonlight"
+  },
+  {
+   "text": "அந்த நொடியே விஷ்ணு உடம்புல இருந்து ஒரு தேவி வெளிய வந்தா. ஒரு ஹூங்காரத்துலயே முரனை சாம்பலாக்கினா.",
+   "mood": "reveal",
+   "screen": "Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) bursting out of light, the demon crumbling into glowing ash before her, cave lit up, wide shot"
+  },
+  {
+   "text": "விஷ்ணு கண் விழிச்சாரு. நீ பிறந்தது ஏகாதசி திதியில. அதனால உன் பேரு ஏகாதசி. என்ன வரம் வேணும்?",
+   "mood": "calm",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) waking and blessing Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) who stands with folded hands, crescent moon outside the cave"
+  },
+  {
+   "text": "அவ கேட்டது நமக்காக. என் நாள் அன்னிக்கு விரதம் இருந்து உங்களை நினைக்கிறவங்க பாவம் தீரணும். அவங்களுக்கு வைகுண்டம் கிடைக்கணும்.",
+   "mood": "reveal",
+   "screen": "Close-up of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) looking up at Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) with compassion, light on her face"
+  },
+  {
+   "text": "விஷ்ணு அப்படியே ஆகட்டும்னு சொன்னாரு. அது தான் ஏகாதசி விரதம்.",
+   "mood": "emotional",
+   "screen": "Close-up of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) smiling, hand raised in blessing, soft golden light"
+  },
+  {
+   "text": "அந்த விரதத்தை காக்க, அம்பரீஷ ராஜாவுக்காக சுதர்சன சக்கரமே துர்வாசரை துரத்தினதுன்னு பாகவதம் சொல்லுது.",
+   "mood": "action",
+   "screen": "A blazing golden discus chasing an old sage across the sky, King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) praying calmly below, wide shot"
+  },
+  {
+   "text": "அதனால தான் அன்னிக்கு அரிசி சாப்பிட மாட்டாங்க. ராத்திரி கண் விழிச்சு, மறுநாள் துவாதசி அதிகாலையில விரதத்தை முடிப்பாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of a family awake at night around a lamp singing bhajans, a pot of rice set aside"
+  },
+  {
+   "text": "ஏகாதசி விரதம் பட்டினி இல்ல. நம்மள காப்பாத்த பிறந்த ஒரு தேவிக்கு நாம சொல்ற நன்றி. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Close-up of a woman lighting a ghee lamp before a Vishnu picture at dawn, hands folded"
+  }
+ ]
+}

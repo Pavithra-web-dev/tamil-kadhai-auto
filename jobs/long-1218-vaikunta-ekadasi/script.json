@@ -1,0 +1,558 @@
+{
+ "format": "long",
+ "series": "மார்கழி ஸ்பெஷல் • வைகுண்ட ஏகாதசி",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "இந்த வார இறுதியில நீங்க சொர்க்கவாசல் வழியா நடக்குறதுக்கு முன்னாடி, அந்த கதவை முதல்ல யார் திறக்க வச்சாங்கன்னு தெரிஞ்சுக்கணும்.",
+   "mood": "suspense",
+   "screen": "Thumbnail close-up of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head), fierce glowing eyes, hair flying, bright golden rim light, blue-white divine glow on the right, dark empty shadow area at the lower left",
+   "chapter": "சொர்க்கவாசலின் ரகசியம்"
+  },
+  {
+   "text": "ஒரு குகைக்குள்ள விஷ்ணு தூங்கிக்கிட்டு இருந்தாரு. ஒரு அசுரன் வாளை ஓங்கினான். அப்போ விஷ்ணு உடம்புல இருந்து ஒரு பொண்ணு வெளிய வந்தா!",
+   "mood": "reveal",
+   "screen": "Inside a dark mountain cave, Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) raising his sword over the sleeping Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands), a blinding light bursting from Vishnu's body, low angle"
+  },
+  {
+   "text": "அவ ஒரு பார்வையில அந்த அசுரனை சாம்பலாக்கினா. அவ பேரு தான் ஏகாதசி.",
+   "mood": "reveal",
+   "screen": "Close-up of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) glaring as the demon turns to glowing ash before her, sparks flying"
+  },
+  {
+   "text": "இந்த வீடியோவில, ஏகாதசி எப்படி பிறந்தா, சொர்க்கவாசல் ஏன் அந்த ஒரு நாள் மட்டும் திறக்குது, ஏன் விரதம் இருக்கோம்னு முழு கதையையும் பாக்கப் போறோம்.",
+   "mood": "calm",
+   "screen": "Wide night shot of the Srirangam temple towers lit with lamps, long queues of devotees waiting before a huge closed gate"
+  },
+  {
+   "text": "எல்லாம் ஆரம்பிச்சது ஒரு அசுரனோட ஆணவத்துல இருந்து.",
+   "mood": "suspense",
+   "screen": "Close-up of a burning torch on a black fortress wall, storm clouds behind"
+  },
+  {
+   "text": "பத்ம புராணம் சொல்லுது. ரொம்ப காலத்துக்கு முன்னாடி, நாடிஜங்கன்னு ஒரு அசுரனுக்கு முரன்னு ஒரு மகன் பிறந்தான்.",
+   "mood": "calm",
+   "screen": "Wide shot of a dark demon city of black towers by a sea, Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) as a young giant standing on the wall",
+   "chapter": "முரன் என்னும் அசுரன்"
+  },
+  {
+   "text": "சந்திராவதின்னு ஒரு நகரம். கடலுக்குள்ள கோட்டை மாதிரி. அது தான் முரனோட தலைநகரம்.",
+   "mood": "calm",
+   "screen": "Wide shot of a fortified black-stone city rising out of a stormy sea, torches burning on its walls, night"
+  },
+  {
+   "text": "பிறந்ததுல இருந்தே பயங்கரமான பலம். தேவர்களை பாத்தாலே அவனுக்கு வெறுப்பு.",
+   "mood": "suspense",
+   "screen": "Close-up of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) sneering, eyes burning red, torchlight"
+  },
+  {
+   "text": "அவனோட பலமும், அவன் சேர்த்த பெரிய அசுர படையும், அவனை யாராலயும் தொட முடியாதவனா ஆக்கியிருந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Wide shot of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) standing before a vast demon army in black armour, banners in the wind, red sky"
+  },
+  {
+   "text": "ஒரு நாள் பெரிய படையோட தேவலோகத்து மேல பாய்ந்தான்.",
+   "mood": "action",
+   "screen": "Wide battle shot of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) leading a horde of demons storming the golden gates of heaven, fire and smoke"
+  },
+  {
+   "text": "இந்திரன் தோத்துப் போனாரு. சூரியன், சந்திரன், வாயு, அக்னி, எல்லாரும் தங்களோட இடத்தை இழந்தாங்க.",
+   "mood": "emotional",
+   "screen": "Indra (king of the devas, golden crown, thunderbolt in hand) fallen on his knees on a broken golden floor, other gods fleeing behind him, smoke, medium shot"
+  },
+  {
+   "text": "தேவர்கள் சொர்க்கத்தை விட்டு, பூமியில மலைக் குகைகள்ல ஒளிஞ்சு வாழ வேண்டிய நிலைமை வந்துச்சு.",
+   "mood": "emotional",
+   "screen": "Wide shot of frightened gods in faded silks hiding in a dark mountain cave, looking out at a burning sky"
+  },
+  {
+   "text": "உலகத்துல யாகம் நின்னுச்சு. மழை பெய்யல. மக்கள் பசியில வாடினாங்க.",
+   "mood": "emotional",
+   "screen": "Wide shot of cracked dry fields, an abandoned sacrificial altar, villagers looking up at an empty sky"
+  },
+  {
+   "text": "தேவர்கள் முதல்ல கைலாசத்துக்கு ஓடினாங்க. சிவன் சொன்னாரு, இவனை அடக்க வேண்டியவர் விஷ்ணு தான். அவர் கிட்ட போங்க.",
+   "mood": "calm",
+   "screen": "Devas kneeling before Shiva seated on snowy Mount Kailash, Shiva pointing towards a distant ocean of milk, moonlight, wide shot"
+  },
+  {
+   "text": "தேவர்கள் பாற்கடலுக்கு போய் விஷ்ணுவை சரணடைஞ்சாங்க. எங்களை காப்பாத்துங்க பெருமாளே.",
+   "mood": "emotional",
+   "screen": "Devas with folded hands before Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) reclining on the serpent Adisesha in the milky ocean, wide shot"
+  },
+  {
+   "text": "விஷ்ணு கருடன் மேல ஏறி, முரனோட நகரத்துக்கு கிளம்பினாரு.",
+   "mood": "action",
+   "screen": "Low angle shot of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) riding the giant eagle Garuda across a stormy sky towards the black demon city"
+  },
+  {
+   "text": "ஆனா இந்த போர் சாதாரணமா முடியப் போறதில்ல.",
+   "mood": "suspense",
+   "screen": "Close-up of a spinning golden discus glowing in a dark sky, lightning behind"
+  },
+  {
+   "text": "விஷ்ணுவோட சக்கரம் சுழன்றுச்சு. முரனோட படை வீரர்கள் ஆயிரக்கணக்கா விழுந்தாங்க.",
+   "mood": "action",
+   "screen": "Wide shot of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands)'s golden discus cutting through ranks of demons on a battlefield, sparks and dust",
+   "chapter": "குகையில் உறங்கிய பெருமாள்"
+  },
+  {
+   "text": "ஆனா முரன் மட்டும் விழல. அம்பு, கதை, வாள், எல்லாத்தையும் தாங்கி நின்னான்.",
+   "mood": "action",
+   "screen": "Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) blocking arrows with his sword, laughing, demons fallen around him, medium shot"
+  },
+  {
+   "text": "அப்புறம் ஆயுதம் இல்லாம, கைகளாலேயே போர். நாட்கணக்கா இல்ல, ரொம்ப ரொம்ப காலம் அந்த சண்டை நடந்ததுன்னு புராணம் சொல்லுது.",
+   "mood": "action",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) and Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) locked in hand-to-hand combat on a rocky plain, dust swirling, days and nights passing in the sky"
+  },
+  {
+   "text": "பகவானுக்கு களைப்பு வருமா? வராது. ஆனா இதுக்கு பின்னாடி ஒரு பெரிய லீலை இருக்குன்னு பெரியவங்க சொல்லுவாங்க.",
+   "mood": "suspense",
+   "screen": "Close-up of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) with a faint knowing smile in the middle of the battle dust"
+  },
+  {
+   "text": "கடைசியில விஷ்ணு களைப்பா இருக்கிற மாதிரி போர்க்களத்தை விட்டு கிளம்பினாரு.",
+   "mood": "suspense",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) walking away from the battlefield into the misty Himalayan mountains, sunset, wide shot from behind"
+  },
+  {
+   "text": "பத்ரிகாசிரமத்துல, இமயமலையில, ஹைமவதின்னு ஒரு பெரிய குகை. அதுக்குள்ள போய் படுத்தாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of a huge cave mouth in snowy Himalayan cliffs at Badrinath, Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) entering, golden dusk light"
+  },
+  {
+   "text": "அந்த குகைக்கு ஒரே ஒரு வாசல் தான். உள்ள விஷ்ணு யோக நித்திரையில கண்ணை மூடினாரு.",
+   "mood": "calm",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) lying asleep on a stone ledge inside a dark cave, a faint glow around him, medium shot"
+  },
+  {
+   "text": "முரன் சிரிச்சான். இது தான் சரியான நேரம். தூங்குறவனை கொல்றது தான் எளிது.",
+   "mood": "suspense",
+   "screen": "Close-up of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) grinning cruelly at the cave entrance, sword in hand, cold blue moonlight"
+  },
+  {
+   "text": "மெதுவா குகைக்குள்ள நுழைஞ்சான். காலடி சத்தம் கூட கேக்கல.",
+   "mood": "suspense",
+   "screen": "Wide shot from inside the cave of the huge silhouette of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) creeping in, moonlight behind him"
+  },
+  {
+   "text": "தூங்குற விஷ்ணு மேல வாளை ஓங்கினான்...",
+   "mood": "suspense",
+   "screen": "Low angle close-up of the curved sword of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) raised high above the sleeping god, glinting"
+  },
+  {
+   "text": "அந்த நொடியே, விஷ்ணுவோட உடம்புல இருந்து ஒரு பேரொளி வெளிய பாய்ந்துச்சு.",
+   "mood": "reveal",
+   "screen": "A blinding white-gold light bursting out of the sleeping Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands), the cave walls lit up, Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) shielding his eyes",
+   "chapter": "ஏகாதசி தேவி பிறந்தாள்"
+  },
+  {
+   "text": "அந்த ஒளிக்குள்ள இருந்து, கையில ஆயுதங்களோட ஒரு அழகான பெண் வெளிய வந்தா.",
+   "mood": "reveal",
+   "screen": "Full shot of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) stepping out of the light, weapons raised, hair flying, cave glowing"
+  },
+  {
+   "text": "முரன் திகைச்சுப் போனான். யார் நீ? ஒரு பொண்ணா என்னை தடுக்கப் போறா?",
+   "mood": "action",
+   "screen": "Close-up of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) sneering at the goddess, sword pointed at her"
+  },
+  {
+   "text": "அவ பதில் சொல்லல. போர் ஆரம்பிச்சது. அவனோட ஒவ்வொரு அடியையும் அவ தடுத்தா.",
+   "mood": "action",
+   "screen": "Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) parrying the giant sword of Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) with her own blade, sparks lighting the cave, medium shot"
+  },
+  {
+   "text": "அப்புறம் அவ ஒரு ஹூங்காரம் போட்டா. ஒரே ஒரு சத்தம்.",
+   "mood": "suspense",
+   "screen": "Extreme close-up of the face of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) letting out a fierce cry, light blazing from her eyes"
+  },
+  {
+   "text": "அந்த சத்தத்துலயே முரன் எரிஞ்சு சாம்பலா விழுந்தான்னு பத்ம புராணம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Muran (giant demon with dark green skin, wild red hair, tusks, black iron armour, huge curved sword) crumbling into a pile of glowing ash on the cave floor, embers floating upward, wide shot"
+  },
+  {
+   "text": "விஷ்ணு கண்ணை திறந்தாரு. சுத்தி சாம்பல். முன்னாடி ஒரு தேவி கைகூப்பி நிக்கிறா.",
+   "mood": "calm",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) waking and sitting up on the stone ledge, Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) standing before him with folded hands, soft light"
+  },
+  {
+   "text": "யார் நீ அம்மா? நீங்க தூங்கும்போது உங்களை கொல்ல வந்தவனை அழிக்க, உங்க உடம்புல இருந்தே பிறந்தவ நான்.",
+   "mood": "emotional",
+   "screen": "Close-up of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) speaking humbly, eyes lowered, gentle glow"
+  },
+  {
+   "text": "விஷ்ணு சந்தோஷப்பட்டாரு. நீ பிறந்தது பதினொன்னாவது திதி, ஏகாதசி அன்னிக்கு. அதனால உன் பேரு ஏகாதசி.",
+   "mood": "reveal",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) blessing Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) with a raised hand, a crescent moon visible through the cave mouth, medium shot"
+  },
+  {
+   "text": "ஒரு வருஷத்துல இருபத்து நாலு ஏகாதசி வருது. வளர்பிறையில ஒண்ணு, தேய்பிறையில ஒண்ணு. ஒவ்வொண்ணுக்கும் ஒரு பேரு.",
+   "mood": "calm",
+   "screen": "Close-up of a traditional Tamil calendar with moon phases marked, an oil lamp beside it"
+  },
+  {
+   "text": "அதுல மார்கழி வளர்பிறை ஏகாதசி தான் எல்லாத்தையும் விட உயர்ந்ததுன்னு சொல்லுவாங்க. அது தான் வைகுண்ட ஏகாதசி. மோட்ச ஏகாதசின்னும் பேரு.",
+   "mood": "reveal",
+   "screen": "Wide shot of a crescent moon over a temple tower in a misty Margazhi dawn, kolams in the street below"
+  },
+  {
+   "text": "என்ன வரம் வேணும் கேளு. அவ கேட்டது தனக்காக இல்ல. நம்மளுக்காக.",
+   "mood": "suspense",
+   "screen": "Close-up of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) looking up at Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) with compassion, light on her face"
+  },
+  {
+   "text": "என் நாள் அன்னிக்கு யார் விரதம் இருந்து உங்களை நினைக்கிறாங்களோ, அவங்க பாவம் எல்லாம் தீரணும். அவங்களுக்கு உங்க வைகுண்டம் கிடைக்கணும்.",
+   "mood": "reveal",
+   "screen": "Wide shot of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) and Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) glowing in the cave, a vision of devotees fasting and praying appearing in the light between them"
+  },
+  {
+   "text": "அது மட்டும் இல்ல. எல்லா விரதங்கள்லயும் எனக்கு மிகவும் பிடிச்சது உன் விரதம் தான்னும் சொன்னாருன்னு புராணம் சொல்லுது.",
+   "mood": "emotional",
+   "screen": "Close-up of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) placing a hand on the head of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) in blessing, warm light"
+  },
+  {
+   "text": "விஷ்ணு சொன்னாரு, அப்படியே ஆகட்டும். அன்னியில இருந்து தான் ஏகாதசி விரதம் ஆரம்பிச்சதுன்னு புராணம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Close-up of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) smiling as Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) merges back into his body as a stream of light"
+  },
+  {
+   "text": "அதனால தான் ஏகாதசி அன்னிக்கு விரதம் இருக்கிறது, அந்த தேவியோட வரத்தை நாம ஏத்துக்கிற மாதிரி.",
+   "mood": "emotional",
+   "screen": "Close-up of a woman lighting a ghee lamp before a Vishnu picture at dawn, hands folded, peaceful face"
+  },
+  {
+   "text": "ஆனா சொர்க்கவாசல் கதவு திறக்கிறதுக்கு பின்னாடி, இன்னொரு பழைய கதை இருக்கு. அது இன்னும் ஆச்சரியமானது.",
+   "mood": "suspense",
+   "screen": "Close-up of an enormous carved temple door sealed shut, a single lamp burning before it"
+  },
+  {
+   "text": "பிரளய காலம். எங்கயும் தண்ணி. ஆலிலையிலயும், ஆதிசேஷன் மேலயும் விஷ்ணு யோக நித்திரையில இருந்தாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) asleep on the coiled serpent Adisesha floating on an endless dark cosmic ocean, stars above",
+   "chapter": "மது கைடபர் கேட்ட வரம்"
+  },
+  {
+   "text": "அவர் நாபியில இருந்து வந்த தாமரையில பிரம்மா உக்காந்திருந்தாரு.",
+   "mood": "calm",
+   "screen": "Brahma (four-faced, red-gold skin, white beards, seated on a lotus) seated on a giant lotus rising from Vishnu's navel, soft golden glow, wide shot"
+  },
+  {
+   "text": "அப்போ விஷ்ணுவோட காதுல இருந்து ரெண்டு அசுரர்கள் பிறந்தாங்க. மது, கைடபன்.",
+   "mood": "suspense",
+   "screen": "Madhu and Kaitabha (two gigantic dark demons with wild hair and fangs, rising from the cosmic ocean) emerging from the dark waters beside the sleeping god, roaring, lightning"
+  },
+  {
+   "text": "அவங்க பிரம்மாவை கொல்ல பாய்ந்தாங்க. பயந்து போன பிரம்மா விஷ்ணுவை எழுப்ப வேண்டினாரு.",
+   "mood": "action",
+   "screen": "Madhu and Kaitabha (two gigantic dark demons with wild hair and fangs, rising from the cosmic ocean) lunging at Brahma (four-faced, red-gold skin, white beards, seated on a lotus) on the lotus, Brahma raising his hands in fear, wide shot"
+  },
+  {
+   "text": "விஷ்ணு எழுந்தாரு. அவங்க கூட போர் செஞ்சாரு. ஆனா அவங்க தோக்கவே இல்ல.",
+   "mood": "action",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) wrestling the two giant demons on the cosmic ocean, waves crashing, low angle"
+  },
+  {
+   "text": "அந்த போர் ஆயிரக்கணக்கான வருஷம் நடந்ததுன்னு புராணங்கள் சொல்லுது. கடல் கொந்தளிச்சுது. பிரம்மா நடுங்கிக்கிட்டே பாத்துக்கிட்டு இருந்தாரு.",
+   "mood": "action",
+   "screen": "Brahma (four-faced, red-gold skin, white beards, seated on a lotus) watching in fear from his lotus as the cosmic ocean boils around the fighting figures, wide shot"
+  },
+  {
+   "text": "ஆணவத்துல அந்த அசுரர்கள் சொன்னாங்க. உன் போர் எங்களுக்கு பிடிச்சிருக்கு. உனக்கு என்ன வரம் வேணும்னு நாங்களே தர்றோம்.",
+   "mood": "suspense",
+   "screen": "Close-up of Madhu and Kaitabha (two gigantic dark demons with wild hair and fangs, rising from the cosmic ocean) laughing arrogantly, arms crossed"
+  },
+  {
+   "text": "விஷ்ணு புன்னகையோட சொன்னாரு. நீங்க என் கையால சாகணும். அது தான் நான் கேக்குற வரம்.",
+   "mood": "reveal",
+   "screen": "Close-up of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) smiling calmly, golden light on his face"
+  },
+  {
+   "text": "அசுரர்கள் சிரிச்சாங்க. சரி, ஆனா தண்ணி இல்லாத இடத்துல தான் எங்களை கொல்லணும். எங்கயும் தண்ணி தானே, அப்போ முடியாதுன்னு நினைச்சாங்க.",
+   "mood": "suspense",
+   "screen": "Close-up of Madhu and Kaitabha (two gigantic dark demons with wild hair and fangs, rising from the cosmic ocean) grinning slyly, gesturing at the endless ocean around them"
+  },
+  {
+   "text": "விஷ்ணு தன் தொடையை பெருசாக்கினாரு. அந்த தொடை மேல வச்சு, சக்கரத்தால ரெண்டு பேரையும் வதம் பண்ணினாரு.",
+   "mood": "reveal",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) grown vast, holding the two demons across his enormous thigh above the waters, golden discus raised, wide shot"
+  },
+  {
+   "text": "அப்போ தான் அவங்களுக்கு தாங்க யார் கிட்ட பேசிக்கிட்டு இருக்கோம்னு புரிஞ்சுது.",
+   "mood": "emotional",
+   "screen": "Madhu and Kaitabha (two gigantic dark demons with wild hair and fangs, rising from the cosmic ocean) kneeling before Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) who now glows with cosmic light, their faces changing from pride to awe"
+  },
+  {
+   "text": "அவங்க தலை வணங்கி ஒரு வரம் கேட்டாங்கன்னு வைணவ கோயில் மரபுகள் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Close-up of a temple priest reading from an old palm-leaf text by lamplight"
+  },
+  {
+   "text": "பெருமாளே, உங்க கையால செத்தா எங்களுக்கும் வைகுண்டம் தரணும். மார்கழி மாசம் வளர்பிறை ஏகாதசி அன்னிக்கு, வைகுண்டத்தோட வடக்கு வாசலை திறக்கணும்.",
+   "mood": "reveal",
+   "screen": "Vision of a glowing northern gateway of Vaikuntham opening, Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) standing within, Madhu and Kaitabha (two gigantic dark demons with wild hair and fangs, rising from the cosmic ocean) bowing before it, wide shot"
+  },
+  {
+   "text": "அந்த நாள்ல யார் உங்க பின்னாடி அந்த வாசல் வழியா வர்றாங்களோ, அவங்களுக்கும் மோட்சம் கிடைக்கணும்.",
+   "mood": "emotional",
+   "screen": "Wide shot of countless devotees walking through a golden gateway behind a glowing deity, light pouring through"
+  },
+  {
+   "text": "விஷ்ணு ஒத்துக்கிட்டாரு. அது தான் இன்னிக்கு எல்லா பெருமாள் கோயில்லயும் வைகுண்ட ஏகாதசி அன்னிக்கு திறக்கிற பரமபத வாசல். சொர்க்கவாசல்.",
+   "mood": "reveal",
+   "screen": "Wide shot of a decorated northern temple gate swinging open at dawn, lamps everywhere, priests blowing conches"
+  },
+  {
+   "text": "வைகுண்டம்னா குறையே இல்லாத இடம்னு அர்த்தம் சொல்லுவாங்க. அந்த இடத்துக்கு போற வழியை தான் அந்த வாசல் நினைவு படுத்துது.",
+   "mood": "calm",
+   "screen": "Dreamlike vision of a radiant golden city beyond clouds, a long path of light leading to it from a temple gate"
+  },
+  {
+   "text": "அசுரர்கள் கேட்ட வரத்தால, நம்மளுக்கு மோட்சத்துக்கு ஒரு கதவு கிடைச்சிருக்கு. யோசிச்சு பாருங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a devotee's feet stepping across a carved temple threshold, flower petals on the floor"
+  },
+  {
+   "text": "ஆனா விரதம் இருக்கிறவனுக்கு பகவான் எந்த அளவுக்கு துணை நிப்பாருன்னு காட்டின ஒரு ராஜா இருக்காரு.",
+   "mood": "suspense",
+   "screen": "Close-up of King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) praying alone before a lamp at night, calm face"
+  },
+  {
+   "text": "பாகவதம் சொல்ற கதை. அம்பரீஷன்னு ஒரு ராஜா. ஏழு தீவுகளையும் ஆண்டவர். ஆனா மனசு முழுக்க பெருமாள் மேல.",
+   "mood": "calm",
+   "screen": "Wide shot of King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) on a simple throne in a grand palace, an image of Vishnu beside him, morning light",
+   "chapter": "அம்பரீஷனின் விரதம்"
+  },
+  {
+   "text": "ஒரு வருஷம் முழுக்க ஒவ்வொரு ஏகாதசியும் விரதம் இருந்தாரு. கடைசியில மூணு நாள் கடுமையான விரதம்.",
+   "mood": "calm",
+   "screen": "King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) and his queen fasting and worshipping by the Yamuna river, lamps floating, medium shot"
+  },
+  {
+   "text": "அவர் விரதத்துக்கு மெச்சி, விஷ்ணு தன் சுதர்சன சக்கரத்தையே அவரை காக்க வச்சிருந்தாருன்னு பாகவதம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "A faint golden discus glowing invisibly above a peaceful palace at night, stars, wide shot"
+  },
+  {
+   "text": "துவாதசி அன்னிக்கு விரதத்தை முடிக்கணும். அப்போ துர்வாசர் வந்தாரு.",
+   "mood": "suspense",
+   "screen": "sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff) arriving at the palace gate with disciples, stern face, medium shot"
+  },
+  {
+   "text": "ராஜா அவரை சாப்பிட கூப்பிட்டாரு. நான் யமுனையில குளிச்சிட்டு வர்றேன்னு துர்வாசர் போனாரு. ரொம்ப நேரம் வரவே இல்ல.",
+   "mood": "calm",
+   "screen": "sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff) bathing slowly in the Yamuna river, eyes closed in meditation, the sun rising higher, wide shot"
+  },
+  {
+   "text": "விரதம் முடிக்கிற நேரம் கடந்து போயிட்டு இருக்கு. சாப்பிட்டா விருந்தாளியை அவமதிச்ச மாதிரி. சாப்பிடலைன்னா விரதம் முறியும்.",
+   "mood": "suspense",
+   "screen": "Close-up of King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) glancing anxiously at the sun's position, priests around him"
+  },
+  {
+   "text": "பெரியவங்க சொன்னபடி, ராஜா கொஞ்சம் தண்ணி மட்டும் குடிச்சாரு. அது சாப்பிட்டதும் ஆகும், சாப்பிடாததும் ஆகும்.",
+   "mood": "calm",
+   "screen": "Close-up of King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) sipping a little water from his palm, eyes closed"
+  },
+  {
+   "text": "துர்வாசர் திரும்பி வந்தாரு. நடந்ததை ஞான திருஷ்டியில தெரிஞ்சுக்கிட்டாரு. கோபத்துல கண்ணு சிவந்துச்சு.",
+   "mood": "action",
+   "screen": "Close-up of sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff) trembling with rage, eyes blazing red, hair wild"
+  },
+  {
+   "text": "தன் ஜடையில இருந்து ஒரு முடியை பிடுங்கி வீசினாரு. அதுல இருந்து நெருப்பா ஒரு பூதம் கிளம்பி ராஜா மேல பாய்ந்துச்சு.",
+   "mood": "action",
+   "screen": "A fiery demon rising from a strand of hair thrown by sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff), rushing towards King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) who stands calmly with folded hands"
+  },
+  {
+   "text": "ராஜா அசையல. கை கூப்பி நின்னாரு. அப்போ விஷ்ணுவோட சுதர்சன சக்கரம் வந்துச்சு.",
+   "mood": "reveal",
+   "screen": "A blazing golden discus flying in and slicing through the fiery demon, palace hall lit up, wide shot"
+  },
+  {
+   "text": "அந்த பூதத்தை எரிச்சுட்டு, சக்கரம் துர்வாசரை துரத்த ஆரம்பிச்சுது.",
+   "mood": "action",
+   "screen": "sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff) running in terror across the sky with the spinning golden discus chasing him, clouds, wide shot"
+  },
+  {
+   "text": "பிரம்மா கிட்ட ஓடினாரு. சிவன் கிட்ட ஓடினாரு. யாராலயும் காப்பாத்த முடியல.",
+   "mood": "action",
+   "screen": "sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff) begging before Brahma (four-faced, red-gold skin, white beards, seated on a lotus) who shakes his head, the discus glowing behind, medium shot"
+  },
+  {
+   "text": "கடைசியில வைகுண்டத்துக்கு போய் விஷ்ணு கால்ல விழுந்தாரு.",
+   "mood": "emotional",
+   "screen": "sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff) falling at the feet of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) in a golden palace, the discus hovering behind"
+  },
+  {
+   "text": "விஷ்ணு சொன்னாரு, நான் என் பக்தர்களுக்கு கட்டுப்பட்டவன். அம்பரீஷன் கிட்டயே போய் மன்னிப்பு கேளு.",
+   "mood": "reveal",
+   "screen": "Close-up of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) speaking gently but firmly, hand raised"
+  },
+  {
+   "text": "துர்வாசர் திரும்ப ஓடி வந்தாரு. அவர் போன நாள்ல இருந்து ஒரு வருஷம், ராஜா சாப்பிடாம, தண்ணி மட்டும் குடிச்சு காத்திருந்தாருன்னு பாகவதம் சொல்லுது.",
+   "mood": "emotional",
+   "screen": "King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown), thin and weak, still standing at the palace gate with folded hands, waiting, seasons changing around him"
+  },
+  {
+   "text": "துர்வாசர் தன் கால்ல விழ வந்தப்போ, ராஜா பதறிப் போய் அவரை தடுத்தாரு. ஒரு முனிவர் என் கால்ல விழக் கூடாது.",
+   "mood": "emotional",
+   "screen": "King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) rushing forward to stop sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff) from bowing, both men in tears, palace gate, medium shot"
+  },
+  {
+   "text": "நான் பெருமாளுக்கு உண்மையா சேவை செஞ்சிருந்தா, இந்த சக்கரம் அமைதியாகட்டும்னு வேண்டினாரு.",
+   "mood": "calm",
+   "screen": "Close-up of King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) with folded hands looking up at the blazing golden discus, eyes closed in prayer"
+  },
+  {
+   "text": "ராஜா சக்கரத்தை வேண்டினாரு. சக்கரம் அமைதியாச்சு. துர்வாசருக்கு சாப்பாடு போட்டுட்டு தான் தானும் சாப்பிட்டாரு.",
+   "mood": "emotional",
+   "screen": "King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) serving food to sage Durvasa (fierce old sage, wild grey matted hair, burning red eyes, saffron cloth, wooden staff) who weeps with gratitude, warm palace lamplight, medium shot"
+  },
+  {
+   "text": "ஏகாதசி விரதம்ங்கிறது வெறும் பட்டினி இல்ல. அது பகவானையே நம்ம பக்கம் நிக்க வைக்கிற பக்தி.",
+   "mood": "reveal",
+   "screen": "Close-up of King Ambarisha (serene king with a white namam on his forehead, simple white silk, tulsi beads, gold crown) smiling serenely, a faint image of the golden discus glowing behind him"
+  },
+  {
+   "text": "இப்போ ஸ்ரீரங்கம். பூலோக வைகுண்டம்னு சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Aerial wide shot of the Srirangam temple island with its seven walls and towering gopurams between two rivers at dawn",
+   "chapter": "ஸ்ரீரங்கத்தில் ஏகாதசி"
+  },
+  {
+   "text": "அங்க மார்கழியில இருபது நாளுக்கு மேல அத்யயன உற்சவம் நடக்குது. பகல் பத்து, ராப்பத்து.",
+   "mood": "calm",
+   "screen": "Medium shot of priests in rows chanting Tamil hymns before a decorated deity in a pillared hall, lamps"
+  },
+  {
+   "text": "நாலாயிர திவ்ய பிரபந்தம், அதாவது ஆழ்வார்கள் பாடின தமிழ் பாசுரங்கள், பெருமாள் முன்னாடி பாடப்படுது.",
+   "mood": "emotional",
+   "screen": "Close-up of temple singers with cymbals singing in front of a golden deity, flower decorations"
+  },
+  {
+   "text": "இந்த விழாவை திருமங்கை ஆழ்வார் தொடங்கினாரு, பின்னாடி நாதமுனிகள் பெரிசா ஆக்கினாருன்னு மரபு சொல்லுது.",
+   "mood": "calm",
+   "screen": "A saint-poet with a sword and a raised hand singing before a temple deity, devotees listening, lamplight"
+  },
+  {
+   "text": "பகல் பத்து கடைசி நாள், நம்பெருமாள் மோகினி அலங்காரத்துல காட்சி தருவாரு. அமிர்தம் பகிர்ந்த அந்த மோகினி ரூபம்.",
+   "mood": "calm",
+   "screen": "Close-up of a golden processional deity dressed as a beautiful enchantress in silk saree and jewels, temple lamplight"
+  },
+  {
+   "text": "அரையர்கள்னு ஒரு பரம்பரை, பாசுரங்களை பாடிக்கிட்டே அபிநயத்தோட நடிச்சு காட்டுறாங்க. அதுக்கு அரையர் சேவைன்னு பேரு.",
+   "mood": "action",
+   "screen": "Medium shot of temple singers wearing tall conical caps singing and gesturing with cymbals before a deity, lamplight"
+  },
+  {
+   "text": "வைகுண்ட ஏகாதசி அதிகாலையில, நம்பெருமாள் ரத்னாங்கி அணிஞ்சு, பரமபத வாசல் வழியா வெளிய வர்றாரு.",
+   "mood": "reveal",
+   "screen": "Namperumal (the small golden processional Vishnu idol of Srirangam covered in a glittering diamond armour, jewels and garlands, carried on a decorated palanquin) emerging through a decorated northern gate before dawn, conches blowing, devotees shouting, wide shot"
+  },
+  {
+   "text": "ரத்னாங்கின்னா வைரமும் ரத்தினமும் பதிச்ச கவசம். தீப்பந்த வெளிச்சத்துல அது மின்னும்போது, அந்த நொடியே வைகுண்டம் மாதிரி தெரியும்.",
+   "mood": "emotional",
+   "screen": "Extreme close-up of the glittering diamond armour of Namperumal (the small golden processional Vishnu idol of Srirangam covered in a glittering diamond armour, jewels and garlands, carried on a decorated palanquin) catching torchlight, sparkling"
+  },
+  {
+   "text": "கோவிந்தா கோவிந்தான்னு லட்சக்கணக்கான மக்கள் அவர் பின்னாடியே அந்த வாசலை கடக்குறாங்க.",
+   "mood": "action",
+   "screen": "Wide shot of a massive crowd of devotees with raised hands flowing through a temple gate at dawn, lamps and flowers"
+  },
+  {
+   "text": "ஸ்ரீரங்கம் மட்டும் இல்ல. திருமலை, திருவல்லிக்கேணி, எல்லா பெருமாள் கோயில்லயும் அன்னிக்கு வைகுண்ட வாசல் திறக்குது.",
+   "mood": "action",
+   "screen": "Wide shot of a hill temple at night with devotees queuing through a lamp-lit special passage, mountains behind"
+  },
+  {
+   "text": "ராப்பத்து பத்து நாளும், நம்மாழ்வார் பாடின திருவாய்மொழியோட ஆயிரத்து நூத்தி ரெண்டு பாசுரங்களும் பாடப்படுது.",
+   "mood": "calm",
+   "screen": "Medium shot of rows of devotees and priests chanting from palm-leaf books in a night-lit thousand-pillar hall"
+  },
+  {
+   "text": "ராப்பத்து கடைசி நாள், நம்மாழ்வார் மோட்சம். ஆழ்வாரை பெருமாள் திருவடியில வச்சு, துளசியால மூடுறாங்க.",
+   "mood": "emotional",
+   "screen": "Close-up of a small saint idol being laid at the feet of a deity and covered with tulsi leaves by priests, lamplight"
+  },
+  {
+   "text": "அப்புறம் பக்தர்கள் வேண்டுகோளால, ஆழ்வாரை திரும்ப நமக்கு குடுக்கிற மாதிரி நடிச்சு காட்டுவாங்க. பாக்குறவங்க கண்ணுல கண்ணீர் வரும்.",
+   "mood": "emotional",
+   "screen": "Medium shot of devotees weeping with folded hands as priests lift the saint idol back from the tulsi leaves"
+  },
+  {
+   "text": "அப்போ விரதம் எப்படி இருக்கணும்? இதுல தான் பலருக்கு குழப்பம்.",
+   "mood": "suspense",
+   "screen": "Close-up of an empty banana leaf and a brass water pot on a floor by a lamp"
+  },
+  {
+   "text": "விரதம் முந்தின நாள், தசமி அன்னிக்கே ஆரம்பிக்குது. அன்னிக்கு ஒரு வேளை மட்டும் எளிமையான சாப்பாடு.",
+   "mood": "calm",
+   "screen": "Medium shot of a woman serving a single simple meal on a banana leaf in the evening, lamp lit at the shrine"
+  },
+  {
+   "text": "ஏகாதசி அன்னிக்கு அரிசி சாதம் சாப்பிட மாட்டாங்க. அன்னிக்கு பாவம் எல்லாம் அன்னத்துல ஒளிஞ்சிருக்கும்னு புராணம் சொல்லுதுன்னு பெரியவங்க சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of a pot of rice covered with a cloth and set aside in a traditional kitchen, morning light",
+   "chapter": "விரதம் இருப்பது எப்படி?"
+  },
+  {
+   "text": "முடிஞ்சவங்க முழு பட்டினி. முடியாதவங்க பால், பழம். முக்கியம் வயிறு இல்ல, மனசு.",
+   "mood": "emotional",
+   "screen": "Medium shot of an elderly woman offering fruits and milk before a small Vishnu picture at home"
+  },
+  {
+   "text": "குழந்தைகள், வயசானவங்க, உடம்பு சரியில்லாதவங்க கட்டாயம் பட்டினி இருக்க வேண்டாம்னு பெரியவங்களே சொல்லுவாங்க. பெருமாள் நினைப்பு இருந்தா போதும்.",
+   "mood": "calm",
+   "screen": "Medium shot of a grandmother giving fruit to a child while the family prays before a lamp"
+  },
+  {
+   "text": "ராத்திரி முழுக்க கண் விழிச்சு, நாம சங்கீர்த்தனம், பரமபதம் விளையாட்டு, பெருமாள் கதைகள்.",
+   "mood": "action",
+   "screen": "Wide shot of a family sitting awake at night around a lamp singing bhajans, children playing a snakes-and-ladders board"
+  },
+  {
+   "text": "மறுநாள் துவாதசி அதிகாலையில, அகத்திக்கீரை, நெல்லிக்காய், சுண்டைக்காய் சேர்த்து சமைச்சு விரதத்தை முடிப்பாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of a banana leaf with simple dishes of greens, gooseberry and small vegetables, morning sunlight"
+  },
+  {
+   "text": "துவாதசி விரதத்தை ஒரு குறிப்பிட்ட நேரத்துக்குள்ள முடிக்கணும்னு சொல்லுவாங்க. அம்பரீஷன் கதையில அந்த நேரம் தான் முக்கியமே.",
+   "mood": "calm",
+   "screen": "Close-up of the shadow of a sundial moving in the early morning sun beside a brass water pot"
+  },
+  {
+   "text": "அம்பரீஷன் மாதிரி, அன்னிக்கு யாராவது பசியோட இருந்தா, அவங்களுக்கு முதல்ல சாப்பாடு போடணும்.",
+   "mood": "emotional",
+   "screen": "Medium shot of a man serving food to a hungry old traveller at his doorstep at dawn, kolam on the ground"
+  },
+  {
+   "text": "யோசிச்சு பாருங்க. தூங்குற பெருமாளை காப்பாத்த ஒரு தேவி பிறந்தா. அவ கேட்ட வரம் கூட நமக்காக தான்.",
+   "mood": "emotional",
+   "screen": "Close-up of Ekadasi Devi (radiant young goddess born of light, white-and-gold silk, weapons in her many hands, fierce glowing eyes, a ring of light behind her head) with a gentle smile, soft light, eyes full of compassion"
+  },
+  {
+   "text": "அசுரர்கள் கேட்ட வரத்துல கூட மோட்சத்துக்கு ஒரு கதவு திறந்துச்சு. பெருமாளோட கருணைக்கு அளவே இல்ல.",
+   "mood": "reveal",
+   "screen": "Wide shot of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) standing in an open golden gateway, light pouring out over kneeling devotees"
+  },
+  {
+   "text": "நீங்க எந்த கோயில்ல சொர்க்கவாசல் தரிசனம் பண்ணியிருக்கீங்க? கமெண்ட்ல சொல்லுங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a young couple with folded hands stepping through a lamp-lit temple gate at dawn"
+  },
+  {
+   "text": "அடுத்த வீடியோவில, தசாவதாரம் Part 1. மீனா, ஆமையா, பன்றியா விஷ்ணு ஏன் அவதாரம் எடுத்தாருன்னு பாக்கப் போறோம்.",
+   "mood": "suspense",
+   "screen": "Wide shot of a giant golden fish towing a boat through a stormy flood under dark clouds"
+  },
+  {
+   "text": "எல்லாரும் சேர்ந்து சொல்லுவோம். கோவிந்தா கோவிந்தா!",
+   "mood": "reveal",
+   "screen": "Wide shot of Namperumal (the small golden processional Vishnu idol of Srirangam covered in a glittering diamond armour, jewels and garlands, carried on a decorated palanquin) glowing in the open Paramapada gate at dawn, thousands of devotees raising their hands"
+  }
+ ]
+}

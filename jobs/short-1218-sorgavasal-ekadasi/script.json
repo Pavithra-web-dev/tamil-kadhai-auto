@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "மார்கழி ஸ்பெஷல்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "நீங்க ஸ்ரீரங்கத்துல ராத்திரி முழுக்க காத்திருக்கலாம். ஆனா சொர்க்கவாசல் ஏன் ஏகாதசி அன்னிக்கு மட்டும் திறக்குது?",
+   "mood": "suspense",
+   "screen": "Wide night shot of a huge closed temple gate decorated with lamps, long queues of devotees waiting in the cold"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அது ஒரு திருவிழா வழக்கம்னு. ஆனா அதுக்கு பின்னாடி ரெண்டு அசுரர்கள் கேட்ட வரம் இருக்கு.",
+   "mood": "calm",
+   "screen": "Close-up of an enormous carved temple door sealed shut, a single lamp burning before it"
+  },
+  {
+   "text": "பிரளய காலம். விஷ்ணு ஆதிசேஷன் மேல யோக நித்திரையில. அவர் நாபி தாமரையில பிரம்மா.",
+   "mood": "calm",
+   "screen": "Wide shot of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) asleep on the coiled serpent on a dark cosmic ocean, Brahma (four-faced, red-gold skin, white beards, seated on a lotus) on a lotus from his navel"
+  },
+  {
+   "text": "அப்போ மது, கைடபன்னு ரெண்டு அசுரர்கள் பிரம்மாவை கொல்ல பாய்ந்தாங்க.",
+   "mood": "action",
+   "screen": "Madhu and Kaitabha (two gigantic dark demons with wild hair and fangs, rising from the cosmic ocean) lunging at Brahma (four-faced, red-gold skin, white beards, seated on a lotus) on the lotus, waves crashing, lightning"
+  },
+  {
+   "text": "விஷ்ணு எழுந்து அவங்களோட போர் செஞ்சாரு. கடைசியில அவங்களை வதம் பண்ணினாரு.",
+   "mood": "action",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) wrestling the two giant demons above the cosmic ocean, golden discus glowing, low angle"
+  },
+  {
+   "text": "சாகுறதுக்கு முன்னாடி, அவங்க தலை வணங்கி ஒரு வரம் கேட்டாங்கன்னு வைணவ கோயில் மரபு சொல்லுது.",
+   "mood": "suspense",
+   "screen": "Madhu and Kaitabha (two gigantic dark demons with wild hair and fangs, rising from the cosmic ocean) kneeling before the glowing Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands), their faces changing from pride to awe"
+  },
+  {
+   "text": "மார்கழி வளர்பிறை ஏகாதசி அன்னிக்கு, வைகுண்டத்தோட வடக்கு வாசலை திறக்கணும்.",
+   "mood": "reveal",
+   "screen": "Vision of a radiant northern gateway of Vaikuntham swinging open, golden light pouring out"
+  },
+  {
+   "text": "அந்த நாள்ல உங்க பின்னாடி அந்த வாசலை கடக்குற எல்லாருக்கும் மோட்சம் கிடைக்கணும்.",
+   "mood": "emotional",
+   "screen": "Wide shot of countless devotees walking through a golden gateway behind a glowing deity"
+  },
+  {
+   "text": "விஷ்ணு ஒத்துக்கிட்டாரு. அது தான் பரமபத வாசல். நம்ம சொர்க்கவாசல்.",
+   "mood": "reveal",
+   "screen": "A decorated northern temple gate opening at dawn, priests blowing conches, lamps everywhere"
+  },
+  {
+   "text": "அதனால தான் அன்னிக்கு அதிகாலையில, ஸ்ரீரங்கம் நம்பெருமாள் ரத்னாங்கி அணிஞ்சு அந்த வாசல் வழியா வெளிய வர்றாரு.",
+   "mood": "action",
+   "screen": "Namperumal (the small golden processional Vishnu idol of Srirangam covered in a glittering diamond armour, jewels and garlands, carried on a decorated palanquin) emerging through the gate before dawn, sparkling in torchlight, crowds raising hands"
+  },
+  {
+   "text": "அவர் பின்னாடியே கோவிந்தா கோவிந்தான்னு லட்சக்கணக்கான பக்தர்கள் அந்த வாசலை கடக்குறாங்க.",
+   "mood": "emotional",
+   "screen": "Wide shot of a massive crowd flowing through a temple gate at dawn, flower petals in the air"
+  },
+  {
+   "text": "அசுரர்கள் கேட்ட வரத்துல கூட நமக்கு மோட்சத்துக்கு ஒரு கதவு. வைகுண்ட ஏகாதசி முழு கதை channel-ல இருக்கு.",
+   "mood": "reveal",
+   "screen": "Close-up of Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) standing in an open golden gateway, light falling on kneeling devotees"
+  }
+ ]
+}

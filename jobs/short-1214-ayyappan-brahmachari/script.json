@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "series": "ஐயப்பன் கதை",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "நீங்க ஒவ்வொரு வருஷமும் ஐயப்பனை தனியா தான் பாக்குறீங்க. ஆனா சபரிமலையில ஒரு பெண் அவருக்காக காத்துக்கிட்டு இருக்கா. ஐயப்பன் ஏன் பிரம்மச்சாரி?",
+   "mood": "suspense",
+   "screen": "Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) glowing alone in the Sabarimala sanctum, a woman's silhouette in a red saree waiting on a nearby hill at dusk, wide shot"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அவர் யோகி, அதனால கல்யாணம் இல்லன்னு. ஆனா சபரிமலை மரபு சொல்ற கதை வேற.",
+   "mood": "calm",
+   "screen": "Wide dawn shot of the Sabarimala temple above misty forests, pilgrims in black climbing"
+  },
+  {
+   "text": "மகிஷின்னு ஒரு எருமைத் தலை அரக்கி. சிவனுக்கும் விஷ்ணுவுக்கும் பிறக்கிற மகனால மட்டும் தான் அவளுக்கு சாவுன்னு வரம்.",
+   "mood": "suspense",
+   "screen": "Close-up of Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) roaring in a dark forest, firelight on her horns"
+  },
+  {
+   "text": "பன்னிரண்டு வயசு மணிகண்டன், அழுதா நதிக்கரையில அவளை வீழ்த்தினான்.",
+   "mood": "action",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) firing glowing arrows at Mahishi (demoness with a buffalo head and curved horns, dark hulking body, blood-red eyes, gold armlets) on rocky riverbanks, water splashing, wide shot"
+  },
+  {
+   "text": "அப்போ அவ உடம்புல இருந்து ஒரு ஒளி. அதுக்குள்ள இருந்து ஒரு அழகான பெண் வெளிய வந்தா. அவ பேரு லீலை.",
+   "mood": "reveal",
+   "screen": "Leela (graceful young woman with a soft glow, red silk saree, jasmine flowers in her hair, folded hands) rising out of golden light above the fallen buffalo body, mist swirling, medium shot"
+  },
+  {
+   "text": "ஒரு சாபத்தால எருமை உருவத்துல பிறந்தவ அவ. மணிகண்டன் கையால அவளுக்கு விமோசனம் கிடைச்சுது.",
+   "mood": "emotional",
+   "screen": "Close-up of Leela (graceful young woman with a soft glow, red silk saree, jasmine flowers in her hair, folded hands) with tears of relief, hands folded, soft halo"
+  },
+  {
+   "text": "நன்றியோட அவ மணிகண்டன் கிட்ட கேட்டா. என்னை கல்யாணம் பண்ணிக்கோங்க.",
+   "mood": "emotional",
+   "screen": "Leela (graceful young woman with a soft glow, red silk saree, jasmine flowers in her hair, folded hands) kneeling before Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) in a forest clearing at golden hour, medium shot"
+  },
+  {
+   "text": "அவன் சொன்னான், இங்க என்னை தேடி வர்ற ஒவ்வொரு பக்தனுக்காகவும் நான் பிரம்மச்சாரியா இருக்கப் போறேன்.",
+   "mood": "calm",
+   "screen": "Close-up of Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) speaking gently with calm eyes, forest light behind"
+  },
+  {
+   "text": "ஆனா ஒரு வாக்கு குடுத்தான். முதல் தடவை மலை ஏறுற கன்னி சாமி ஒருத்தர் கூட வராத வருஷம், உன்னை கல்யாணம் பண்ணிக்கிறேன்.",
+   "mood": "reveal",
+   "screen": "Manikandan (12-year-old prince: slim, bright-eyed, dark wavy hair tied in a top knot, small gold bell on a thread at his neck, saffron silk dhoti, bow and quiver on his back) pointing to a nearby hill as Leela (graceful young woman with a soft glow, red silk saree, jasmine flowers in her hair, folded hands) listens with hope, wide shot"
+  },
+  {
+   "text": "அவ தான் மாளிகைப்புறத்தம்மா. ஐயப்பன் சன்னதிக்கு பக்கத்துலயே அவளுக்கு ஒரு கோயில் இருக்கு.",
+   "mood": "calm",
+   "screen": "Wide shot of the small Malikappuram shrine near Sabarimala at dusk, lamps glowing, devotees praying"
+  },
+  {
+   "text": "கன்னி சாமிகள் சரங்குத்தியில அம்பு குத்திட்டு போறாங்க. இந்த வருஷமும் புது பக்தர்கள் வந்திருக்காங்கன்னு அவளுக்கு காட்டத்தான்னு சொல்லுவாங்க.",
+   "mood": "suspense",
+   "screen": "Close-up of first-time pilgrims thrusting small wooden arrows into the ground under a big tree, torchlight"
+  },
+  {
+   "text": "ஒவ்வொரு வருஷமும் ஆயிரக்கணக்கான கன்னி சாமிகள் வர்றாங்க. அதனால அந்த கல்யாணம் இன்னும் நடக்கல.",
+   "mood": "reveal",
+   "screen": "Wide night shot of a sea of pilgrims in black with bundles on their heads climbing towards the lit temple"
+  },
+  {
+   "text": "ஐயப்பனோட பிரம்மச்சரியம், அவர் பக்தர்களுக்கு குடுத்த வாக்கு. முழு கதை channel-ல இருக்கு. சுவாமியே சரணம் ஐயப்பா!",
+   "mood": "emotional",
+   "screen": "Close-up of Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) with soft compassionate eyes, golden lamplight"
+  }
+ ]
+}

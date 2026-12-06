@@ -1,0 +1,578 @@
+{
+ "format": "long",
+ "series": "மார்கழி ஸ்பெஷல் • ஆண்டாள்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "இந்த மார்கழியில நீங்க திருப்பாவை பாடுறதுக்கு முன்னாடி, ஆண்டாள் உண்மையில யாருன்னு தெரிஞ்சுக்கணும்.",
+   "mood": "suspense",
+   "screen": "Thumbnail close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand), eyes shining with longing and a faint smile, a fresh flower garland around her neck, bright golden rim light, warm saffron glow on the right, dark empty shadow at the lower left",
+   "chapter": "கடவுள் கேட்ட மாலை"
+  },
+  {
+   "text": "ஏன்னா, கடவுளுக்கு போட வேண்டிய மாலையை, முதல்ல தானே போட்டுக்கிட்ட பொண்ணு அவ. கடவுளோ, வேற எந்த மாலையும் வேண்டாம்னு சொல்லிட்டாரு!",
+   "mood": "reveal",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) looking at her reflection in still water while wearing a temple garland, moonlight"
+  },
+  {
+   "text": "அந்த பொண்ணு கடைசியில ஸ்ரீரங்கம் கருவறைக்குள்ள நடந்து போனா. திரும்பி வரவே இல்ல.",
+   "mood": "suspense",
+   "screen": "Wide shot of a dark temple sanctum doorway glowing with golden light, a girl's silhouette walking in, devotees frozen"
+  },
+  {
+   "text": "இந்த வீடியோவில, துளசிச் செடியடியில கிடைச்ச குழந்தை கோதை, ஆண்டாளா மாறி பெருமாளையே மணந்த முழு கதையையும் பாக்கப் போறோம்.",
+   "mood": "calm",
+   "screen": "Wide dawn shot of the tall Srivilliputhur temple tower above the town, mist, women drawing kolam in the street"
+  },
+  {
+   "text": "ஸ்ரீவில்லிபுத்தூர். அங்க வடபத்ரசாயி பெருமாள் கோயில். அந்த கோயில்ல விஷ்ணுசித்தர்னு ஒரு பக்தர் இருந்தாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) walking with a flower basket through a temple corridor at dawn",
+   "chapter": "பெரியாழ்வார்"
+  },
+  {
+   "text": "அவருக்கு ஒரே வேலை. தன் தோட்டத்துல பூ பறிச்சு, அழகா மாலை கட்டி, தினமும் பெருமாளுக்கு சாத்துறது.",
+   "mood": "emotional",
+   "screen": "Close-up of the hands of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) weaving tulsi and jasmine into a garland, morning light"
+  },
+  {
+   "text": "ஒரு தடவை மதுரையில பாண்டிய ராஜா வல்லபதேவன், பரம்பொருள் யாருன்னு நிரூபிக்கிறவங்களுக்கு ஒரு பொற்கிழின்னு அறிவிச்சாரு.",
+   "mood": "calm",
+   "screen": "the Pandya king Vallabhadeva (Tamil king with a gold crown, red silk, pearl necklaces, fish-emblem banner behind him) on his throne in a grand Madurai court, a bag of gold coins hanging from a tall pole, scholars gathered, wide shot"
+  },
+  {
+   "text": "எளிமையான விஷ்ணுசித்தர் அந்த சபைக்கு போனாரு. நாராயணன் தான் பரம்பொருள்னு வேதத்தை வச்சு பேசினாரு.",
+   "mood": "action",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) speaking passionately with a raised hand before seated scholars, lamplight, medium shot"
+  },
+  {
+   "text": "அப்போ பொற்கிழி தானா வளைஞ்சு அவர் கையில வந்து விழுந்துச்சுன்னு மரபு சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Close-up of the bag of gold coins bending down from the pole into the open palms of the old sage, golden glow"
+  },
+  {
+   "text": "ராஜா அவரை யானை மேல ஏத்தி ஊர்வலம் வச்சாரு. அப்போ வானத்துல கருடன் மேல பெருமாளே தோன்றினாரு.",
+   "mood": "reveal",
+   "screen": "Wide shot of an old sage on a decorated elephant in a street procession, Vishnu on Garuda appearing in the sky above, crowds looking up"
+  },
+  {
+   "text": "அதை பாத்த விஷ்ணுசித்தருக்கு பயம் வந்துச்சு. இவ்வளவு அழகான பெருமாளுக்கு யாரோட கண்ணும் பட்டுடக் கூடாதே!",
+   "mood": "emotional",
+   "screen": "Close-up of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) on the elephant looking up with tears and worry, hands raised"
+  },
+  {
+   "text": "உடனே பாடினாரு. பல்லாண்டு பல்லாண்டு பல்லாயிரத்தாண்டு! அது தான் திருப்பல்லாண்டு.",
+   "mood": "reveal",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) singing with both arms raised towards the sky, crowds joining, golden light, low angle"
+  },
+  {
+   "text": "கடவுளுக்கே திருஷ்டி கழிச்ச அந்த பாசத்தால, அவருக்கு பெரியாழ்வார்னு பேரு வந்துச்சு.",
+   "mood": "calm",
+   "screen": "Medium shot of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) back in his humble garden, smiling, watering tulsi plants"
+  },
+  {
+   "text": "அவர் கண்ணனை பத்தி பாடும்போது, தன்னையே யசோதையா நினைச்சுக்கிட்டு தான் பாடுவாரு.",
+   "mood": "emotional",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) singing with closed eyes in his garden, imagining a mother rocking baby Krishna in a cradle, soft dream glow"
+  },
+  {
+   "text": "குழந்தை கண்ணன் தொட்டில்ல தூங்குறதும், நிலாவை கூப்பிடுறதும், தளர்நடை போடுறதும், எல்லாம் அவர் பாட்டுல உயிரோட வரும்.",
+   "mood": "calm",
+   "screen": "Dreamlike scene of baby young Krishna (blue-skinned cowherd boy, peacock feather in his hair, yellow silk, flute in hand) crawling in a courtyard reaching for the moon, a mother laughing, golden evening"
+  },
+  {
+   "text": "அது தான் பெரியாழ்வார் திருமொழி. தமிழ்ல பிள்ளைத்தமிழ் மரபுக்கே அது ஒரு தொடக்கம்னு சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Close-up of palm-leaf manuscripts tied with string beside a brass lamp in a temple library"
+  },
+  {
+   "text": "ஆனா அவருக்கு கிடைக்கப் போற மிகப்பெரிய பரிசு, அவர் தோட்டத்துலயே காத்துக்கிட்டு இருந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of a tulsi plant in an early morning garden, a faint golden light glowing beneath its leaves"
+  },
+  {
+   "text": "ஒரு ஆடி மாசம், பூர நட்சத்திர நாள். அதிகாலையில பெரியாழ்வார் தோட்டத்துக்கு போனாரு.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) walking into a misty flower garden with a basket at dawn, wide shot",
+   "chapter": "துளசியடியில் ஒரு குழந்தை"
+  },
+  {
+   "text": "துளசிச் செடிக்கு கீழ, மண்ணு மேல, ஒரு பெண் குழந்தை படுத்திருந்துச்சு. சிரிச்சுக்கிட்டு.",
+   "mood": "reveal",
+   "screen": "Close-up of a glowing baby girl lying on soft earth under a tulsi plant, smiling, petals around her, dawn light"
+  },
+  {
+   "text": "யாரோட குழந்தை? சுத்தி பாத்தாரு. யாருமே இல்ல. பூமித்தாயே குடுத்த பரிசுன்னு நினைச்சாரு.",
+   "mood": "emotional",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) kneeling and lifting the baby with trembling hands, tears in his eyes, medium shot"
+  },
+  {
+   "text": "பூமாதேவியே குழந்தையா வந்தாங்கன்னு தான் வைணவ மரபு சொல்லுது.",
+   "mood": "calm",
+   "screen": "A soft vision of a radiant earth goddess with green robes fading into the morning sky over the garden"
+  },
+  {
+   "text": "அந்த குழந்தைக்கு கோதைன்னு பேரு வச்சாரு. மனைவி இல்லாத அந்த பெரியவர், தானே அம்மாவா அப்பாவா வளர்த்தாரு.",
+   "mood": "emotional",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) rocking a cradle in his small house, singing softly, oil lamp glow"
+  },
+  {
+   "text": "கோதைன்னா பூமாலைன்னு ஒரு அர்த்தம் உண்டு. பூந்தோட்டத்துல கிடைச்சவளுக்கு அதை விட பொருத்தமான பேரு இருக்க முடியுமா?",
+   "mood": "calm",
+   "screen": "Close-up of a jasmine garland lying beside a sleeping baby girl in a small cradle, morning light"
+  },
+  {
+   "text": "ராத்திரி தூங்க வைக்கும்போது, கதையா சொன்னது எல்லாம் கிருஷ்ணன் கதை தான்.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) telling stories to little Kodhai (small Tamil girl with big bright eyes, jasmine in her braid, simple red silk pavadai) lying on a mat at night, a small lamp between them"
+  },
+  {
+   "text": "வெண்ணெய் திருடின கண்ணன், கோவர்த்தன மலையை தூக்கின கண்ணன், கோபியர்களோட ஆடின கண்ணன்.",
+   "mood": "action",
+   "screen": "Dreamlike vision of young Krishna (blue-skinned cowherd boy, peacock feather in his hair, yellow silk, flute in hand) lifting Govardhan hill on one finger, cowherds sheltering below, rain"
+  },
+  {
+   "text": "கண்ணனை பத்தி அப்பா பாடின பாட்டை எல்லாம், சின்ன வயசுலயே கோதை மனப்பாடமா பாடுவா.",
+   "mood": "calm",
+   "screen": "little Kodhai (small Tamil girl with big bright eyes, jasmine in her braid, simple red silk pavadai) singing and clapping in the garden while Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) listens with proud tears, morning sun"
+  },
+  {
+   "text": "அந்த கதைகளை கேட்டு கேட்டு, கோதையோட உலகமே கண்ணன் ஆயிடுச்சு.",
+   "mood": "emotional",
+   "screen": "Close-up of little Kodhai (small Tamil girl with big bright eyes, jasmine in her braid, simple red silk pavadai) hugging a small Krishna idol to her chest, eyes closed, smiling"
+  },
+  {
+   "text": "தோழிகளோட விளையாடும்போது கூட, மணல்ல சின்ன வீடு கட்டி, கண்ணன் வந்து இதை உடைக்காதேன்னு பாடுவா.",
+   "mood": "emotional",
+   "screen": "little Kodhai (small Tamil girl with big bright eyes, jasmine in her braid, simple red silk pavadai) and small friends building tiny sand houses on a riverbank, laughing, pretending to scold an invisible boy, golden afternoon"
+  },
+  {
+   "text": "நாச்சியார் திருமொழியில அந்த சிற்றில் விளையாட்டு கூட ஒரு பாட்டா இருக்கு.",
+   "mood": "calm",
+   "screen": "Close-up of small sand houses decorated with flower petals on a riverbank, footprints of a child running away"
+  },
+  {
+   "text": "அவ வளர வளர, அந்த பக்தி ஒரு காதலா மாறிச்சு. அது தான் கதையோட திருப்பம்.",
+   "mood": "suspense",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) standing alone at the garden gate at dusk, looking towards the temple tower with longing"
+  },
+  {
+   "text": "தினமும் அப்பா கட்டி வைக்கிற மாலையை கோயிலுக்கு கொண்டு போறதுக்கு முன்னாடி, கோதை ஒரு ரகசிய வேலை செய்வா.",
+   "mood": "suspense",
+   "screen": "A finished flower garland lying on a wooden plank in a small house, Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) peeking at it from behind a pillar",
+   "chapter": "சூடிக்கொடுத்த சுடர்க்கொடி"
+  },
+  {
+   "text": "அப்பா இல்லாத நேரம், அந்த மாலையை எடுத்து தானே போட்டுப்பா.",
+   "mood": "suspense",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) lifting the garland over her head with a shy smile, alone in the room, soft window light"
+  },
+  {
+   "text": "அப்புறம் தண்ணில தன் முகத்தை பாப்பா. இந்த மாலை என் கண்ணனுக்கு பொருந்துமா? நான் அவனுக்கு ஏத்தவளா?",
+   "mood": "emotional",
+   "screen": "Close-up of the reflection of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) wearing the garland in a still pool of water, her eyes dreamy"
+  },
+  {
+   "text": "அப்புறம் யாருக்கும் தெரியாம அதை மறுபடியும் கூடையில வச்சிடுவா. பெரியாழ்வார் அதை கோயிலுக்கு கொண்டு போவாரு.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) carrying the garland basket to the temple, unaware, Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) watching from the doorway, medium shot"
+  },
+  {
+   "text": "பல நாள் இப்படியே நடந்துச்சு. ஒரு நாள்...",
+   "mood": "suspense",
+   "screen": "Close-up of a garland on a temple plate with a single long black hair tangled among the flowers"
+  },
+  {
+   "text": "மாலையில ஒரு நீளமான முடி. பெரியாழ்வார் அதிர்ந்து போனாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of the shocked face of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) holding up the hair from the garland, lamplight"
+  },
+  {
+   "text": "அந்த ஒரு முடி. அது தான் கோதையோட ரகசியத்தை உலகத்துக்கு காட்டிக் குடுத்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of the trembling fingers of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) holding the long black hair against lamplight"
+  },
+  {
+   "text": "கோதை, இதை நீ போட்டுக்கிட்டியா? பெருமாளுக்கு போட வேண்டியதை நீ எப்படி போடலாம்? இது பெரிய அபச்சாரம்!",
+   "mood": "action",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) scolding Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) who lowers her eyes in tears, small house interior, medium shot"
+  },
+  {
+   "text": "அன்னிக்கு அந்த மாலையை அவர் கோயிலுக்கு கொண்டு போகல. புதுசா ஒரு மாலை கட்டி சாத்தினாரு.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) hurriedly weaving a fresh garland, sad and guilty, by lamplight"
+  },
+  {
+   "text": "அன்னிக்கு ராத்திரி, அவர் கனவுல பெருமாள் வந்தாரு.",
+   "mood": "suspense",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) asleep on a mat, a radiant vision of the reclining Perumal of Srivilliputhur (dark blue Vishnu resting on a serpent bed, golden crown, oil-lamp glow in a stone sanctum) appearing above him in the dark room"
+  },
+  {
+   "text": "ஏன் இன்னிக்கு அந்த மாலையை கொண்டு வரல? எனக்கு கோதை போட்டுக்கிட்ட மாலை தான் வேணும். அதுல தான் அவ அன்போட வாசம் இருக்கு.",
+   "mood": "reveal",
+   "screen": "Close-up of the glowing face of the reclining Perumal of Srivilliputhur (dark blue Vishnu resting on a serpent bed, golden crown, oil-lamp glow in a stone sanctum) smiling tenderly"
+  },
+  {
+   "text": "பெரியாழ்வார் எழுந்து உக்காந்து அழுதாரு. என் மகள் சாதாரண பொண்ணு இல்ல.",
+   "mood": "emotional",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) sitting up in the dark, tears streaming, hands folded, close-up"
+  },
+  {
+   "text": "அன்னியில இருந்து அவளுக்கு ரெண்டு பேரு வந்துச்சு. சூடிக்கொடுத்த சுடர்க்கொடி. கடவுளையே ஆண்டவள், ஆண்டாள்.",
+   "mood": "reveal",
+   "screen": "Wide shot of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) placing a garland around the neck of the temple deity, golden light flooding the sanctum"
+  },
+  {
+   "text": "இன்னிக்கும் ஸ்ரீவில்லிபுத்தூர்ல ஆண்டாள் சூடின மாலை தான் பெருமாளுக்கு சாத்தப்படுது.",
+   "mood": "calm",
+   "screen": "Close-up of priests carrying a large fresh garland from one shrine to another in a stone temple corridor"
+  },
+  {
+   "text": "ஆனா ஆண்டாளுக்கு மாலை போதல. அவ கேட்டது இன்னும் பெரிய விஷயம்.",
+   "mood": "suspense",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) looking up at the temple tower with determined eyes"
+  },
+  {
+   "text": "அப்பா அவளுக்கு கல்யாணம் பேச ஆரம்பிச்சாரு. ஆண்டாள் உறுதியா சொன்னா.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) speaking gently to Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) on the veranda of their house, afternoon light, medium shot",
+   "chapter": "ரங்கனுக்கே என் மனம்"
+  },
+  {
+   "text": "மனுஷங்களுக்கு என்னை குடுக்கிறதா பேச்சு வந்தா கூட, நான் உயிரோட இருக்க மாட்டேன்.",
+   "mood": "reveal",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) with tearful, fierce eyes, hand on her heart"
+  },
+  {
+   "text": "நாச்சியார் திருமொழியில அவளே பாடுறா. மானிடவர்க்கென்று பேச்சுப்படில் வாழகில்லேன்.",
+   "mood": "emotional",
+   "screen": "Close-up of an old palm-leaf manuscript with Tamil verses, a lamp flame beside it"
+  },
+  {
+   "text": "அப்போ யாரை கல்யாணம் பண்ணிக்கப் போறன்னு அப்பா கேட்டாரு. அவர் ஒவ்வொரு திவ்யதேச பெருமாளோட அழகையும் சொன்னாரு.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) describing temples with gestures while Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) listens intently, small lamp, evening"
+  },
+  {
+   "text": "திருமலை, திருமாலிருஞ்சோலை, திருக்குடந்தை... ஸ்ரீரங்கம் வந்ததும், ஆண்டாள் முகம் சிவந்துச்சு.",
+   "mood": "emotional",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) blushing and smiling shyly, eyes lowered"
+  },
+  {
+   "text": "அரங்கநாதன் தான். அவரை தவிர வேற யாரும் இல்ல.",
+   "mood": "reveal",
+   "screen": "Vision of Lord Ranganatha (Vishnu reclining on the coiled five-hooded serpent Adisesha, dark blue skin, golden crown, serene smile) glowing above the Kaveri river, Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) gazing at it from far away, wide shot"
+  },
+  {
+   "text": "அந்த காதல் ஏக்கத்துல, மன்மதனையே வேண்டினா. என்னை அந்த வேங்கடவனோட சேர்த்து வை.",
+   "mood": "emotional",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) drawing a kolam and offering flowers to a small image of the god of love by a river at dawn, longing face"
+  },
+  {
+   "text": "குயிலை பாத்து பாடினா. நீ கூவி கூவி என் கண்ணனை இங்க வரவழை.",
+   "mood": "emotional",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) in a mango grove speaking to a black koel bird on a branch, tears in her eyes, soft morning light"
+  },
+  {
+   "text": "வானத்துல போற மேகங்களை தூது அனுப்பினா. திருவேங்கடத்துல இருக்கிற அவன் கிட்ட, என் நிலைமையை போய் சொல்லுங்க.",
+   "mood": "emotional",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) on a rooftop raising her hands to dark rain clouds drifting towards distant hills, wind in her hair, wide shot"
+  },
+  {
+   "text": "இந்த ஏக்கம் எல்லாம் சேர்ந்து தான் நூத்தி நாப்பத்து மூணு பாசுரங்கள் கொண்ட நாச்சியார் திருமொழி.",
+   "mood": "calm",
+   "screen": "Close-up of an old Tamil manuscript page lit by a single lamp, a jasmine flower resting on it"
+  },
+  {
+   "text": "அப்போ தான் அவ ஒரு நோன்பு எடுத்தா. அந்த நோன்போட பேரு தான், இன்னிக்கு ஒவ்வொரு மார்கழியும் நாம பாடுற திருப்பாவை.",
+   "mood": "suspense",
+   "screen": "Close-up of a clay oil lamp being lit in the dark before dawn, frost on the window"
+  },
+  {
+   "text": "ஆண்டாள் தன்னை ஒரு கோபிகையா நினைச்சுக்கிட்டா. ஸ்ரீவில்லிபுத்தூரே ஆயர்பாடியா மாறிச்சு.",
+   "mood": "calm",
+   "screen": "Wide pre-dawn shot of a village street transformed into a cowherd village, Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) walking with lamp in hand, cows by the houses",
+   "chapter": "திருப்பாவை என்னும் நோன்பு"
+  },
+  {
+   "text": "மார்கழி மாசம். அதிகாலை குளிர். தோழிகளை எழுப்ப ஒவ்வொரு வீட்டு வாசல்லயும் போய் நின்னு பாடினா.",
+   "mood": "action",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) knocking at a wooden door at dawn, other girls sleepily opening, breath visible in the cold, medium shot"
+  },
+  {
+   "text": "மார்கழித் திங்கள் மதி நிறைந்த நன்னாளால், நீராடப் போதுவீர் போதுமினோ.",
+   "mood": "reveal",
+   "screen": "Wide shot of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) and a group of girls walking to a lotus pond under a fading full moon, lamps in their hands"
+  },
+  {
+   "text": "நாராயணனே நமக்கே பறை தருவான். இது தான் முதல் பாசுரத்தோட வாக்குறுதி.",
+   "mood": "emotional",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) singing with eyes closed and hands folded, moonlight on her face"
+  },
+  {
+   "text": "நோன்புக்கு விதிகளும் சொன்னா. நெய் உண்ணோம், பால் உண்ணோம். அதிகாலையிலயே நீராடுவோம்.",
+   "mood": "calm",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) and girls bathing in a misty river before sunrise, lamps floating on leaves, wide shot"
+  },
+  {
+   "text": "கண்ணுக்கு மை இட மாட்டோம். தலையில பூ முடிய மாட்டோம். செய்யக் கூடாததை செய்ய மாட்டோம்.",
+   "mood": "emotional",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) without flowers in her hair, simple and radiant, praying by the riverbank"
+  },
+  {
+   "text": "மூணாவது பாசுரத்துல, ஓங்கி உலகளந்த உத்தமன்னு, மூணடியில உலகத்தை அளந்த வாமனரை பாடுறா.",
+   "mood": "reveal",
+   "screen": "Giant cosmic figure of Vishnu as Trivikrama with one foot raised over the sky, a tiny king bowing below, stars around, wide shot"
+  },
+  {
+   "text": "அந்த வாமனர் ஏன் மூணடி மட்டும் கேட்டாருன்னு, இந்த ஞாயிற்றுக்கிழமை ஒரு ஷார்ட் வருது.",
+   "mood": "suspense",
+   "screen": "Close-up of a small boy-priest with an umbrella and water pot smiling mysteriously before a king"
+  },
+  {
+   "text": "ஒவ்வொரு நாளும் ஒரு பாசுரம். மொத்தம் முப்பது. தூங்குற தோழியை கிண்டல் பண்ணுவா, நந்தகோபன் வீட்டு வாசல்ல காவல்காரனை கெஞ்சுவா.",
+   "mood": "calm",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) pleading with a gatekeeper at the carved door of a cowherd chief's mansion at dawn, girls behind her, medium shot"
+  },
+  {
+   "text": "புள்ளும் சிலம்பின காண். பறவைகள் கூவுது, கோயில் சங்கு ஊதுது, இன்னும் தூங்குறியான்னு தோழியை எழுப்புவா.",
+   "mood": "calm",
+   "screen": "Close-up of birds chirping on a temple wall at dawn, a conch being blown in the distance, a sleeping girl stirring at a window"
+  },
+  {
+   "text": "இருபத்தேழாவது பாசுரத்துல, கூடாரை வெல்லும் சீர் கோவிந்தான்னு பாடுறா. நெய் முழங்கை வழிய ஓடுற பால் சோறு.",
+   "mood": "emotional",
+   "screen": "Close-up of a brass pot of sweet milk rice overflowing with ghee being offered before a temple deity, lamps"
+  },
+  {
+   "text": "அதனால தான் மார்கழி இருபத்தேழாம் நாள் கூடாரவல்லின்னு, இன்னிக்கும் வீடுகள்லயும் கோயில்கள்லயும் அக்காரவடிசல் படைக்கிறாங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a Tamil family offering sweet pongal in a brass vessel before a small home shrine at dawn, kolam on the floor"
+  },
+  {
+   "text": "கடைசியில கண்ணனையே எழுப்பி, அவன் முன்னாடி நின்னு சொல்லுவா.",
+   "mood": "suspense",
+   "screen": "young Krishna (blue-skinned cowherd boy, peacock feather in his hair, yellow silk, flute in hand) waking on a couch as Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) and the girls stand before him with folded hands, lamplight, wide shot"
+  },
+  {
+   "text": "சிற்றஞ்சிறுகாலே வந்து உன்னை சேவிக்கிறோம். நாங்க கேக்குற பறை இன்னிக்கு மட்டும் இல்ல கோவிந்தா...",
+   "mood": "emotional",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) and the girls bowing low before young Krishna (blue-skinned cowherd boy, peacock feather in his hair, yellow silk, flute in hand) in the first light of dawn, lamps on the floor, medium shot"
+  },
+  {
+   "text": "இந்த ஒரு பிறவிக்கு மட்டும் இல்ல. ஏழேழ் பிறவிக்கும் உன்னோட தான் நாங்க இருப்போம்.",
+   "mood": "reveal",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) looking into the eyes of young Krishna (blue-skinned cowherd boy, peacock feather in his hair, yellow silk, flute in hand) with tears of devotion"
+  },
+  {
+   "text": "முப்பதாவது பாசுரத்துல அவளே கையெழுத்து போடுறா. பட்டர்பிரான் கோதை சொன்ன, அதாவது பெரியாழ்வாரோட மகள் கோதை சொன்ன பாட்டு.",
+   "mood": "calm",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) placing a finished palm-leaf manuscript at the feet of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes), smiling"
+  },
+  {
+   "text": "அந்த அன்பு தான் திருப்பாவை. அதனால தான் மார்கழி முழுக்க, திருமலையில கூட சுப்ரபாதத்துக்கு பதிலா திருப்பாவை பாடுறாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of priests chanting before the Tirumala temple sanctum doors at dawn, lamps, devotees waiting"
+  },
+  {
+   "text": "ஆனா ஆண்டாளுக்கு இது போதல. கனவுல அவ கல்யாணமே நடந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) asleep on a mat, a faint golden wedding procession appearing in a dream cloud above her"
+  },
+  {
+   "text": "வாரணம் ஆயிரம் சூழ வலம் செய்து, நாரண நம்பி நடக்கின்றான் என்று எதிர்...",
+   "mood": "reveal",
+   "screen": "Dream vision of a grand wedding procession with a thousand decorated elephants circling a temple town, golden pots and festoons everywhere"
+  },
+  {
+   "text": "ஆயிரம் யானைகள் சூழ, நாராயணன் நடந்து வர்றான். பொற்குடம் வச்சு, தோரணம் கட்டி, ஊரே காத்திருக்கு. இப்படி ஒரு கனவு கண்டேன் தோழி.",
+   "mood": "emotional",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) telling her dream to a friend in a garden, glowing with happiness, medium shot"
+  },
+  {
+   "text": "மத்தளம் கொட்ட, சங்கு ஊத, முத்துப் பந்தல் கீழ, மதுசூதனன் வந்து என் கையை பிடிக்கிற மாதிரி கனவு கண்டேன்னு பாடுறா.",
+   "mood": "emotional",
+   "screen": "Dream vision of a wedding pavilion hung with strings of pearls, drums and conches playing, a divine groom taking a bride's hand, golden light"
+  },
+  {
+   "text": "இன்னிக்கும் வைணவ கல்யாணங்கள்ல பாடுற வாரணம் ஆயிரம் பாசுரங்கள், ஆண்டாளோட அந்த கனவு தான்.",
+   "mood": "calm",
+   "screen": "Close-up of a Tamil bride and groom exchanging garlands at a temple wedding while elders sing, lamplight"
+  },
+  {
+   "text": "இதை எல்லாம் பாத்த பெரியாழ்வாருக்கு கவலை. என் பொண்ணை ஸ்ரீரங்கம் பெருமாளுக்கு எப்படி கட்டி குடுப்பேன்?",
+   "mood": "emotional",
+   "screen": "Close-up of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) sitting alone by a lamp at night, worried and praying"
+  },
+  {
+   "text": "அன்னிக்கு ராத்திரி மறுபடியும் கனவு. இந்த முறை அரங்கநாதனே வந்தாரு.",
+   "mood": "suspense",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) asleep as a radiant vision of Lord Ranganatha (Vishnu reclining on the coiled five-hooded serpent Adisesha, dark blue skin, golden crown, serene smile) appears above him, dark room filling with light"
+  },
+  {
+   "text": "கவலைப்படாதே. கோதையை அலங்காரம் பண்ணி ஸ்ரீரங்கத்துக்கு கூட்டிட்டு வா. நான் அவளை ஏத்துக்கிறேன்.",
+   "mood": "reveal",
+   "screen": "Close-up of the gentle smiling face of Lord Ranganatha (Vishnu reclining on the coiled five-hooded serpent Adisesha, dark blue skin, golden crown, serene smile)"
+  },
+  {
+   "text": "பெரியாழ்வார் எழுந்து ஓடி வந்து மகள் கிட்ட சொன்னாரு. கோதை, உன் அரங்கன் உன்னை கூப்பிடுறான்.",
+   "mood": "emotional",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) holding the hands of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) at dawn, both crying with joy, small house doorway, medium shot"
+  },
+  {
+   "text": "அதே ராத்திரி, ஸ்ரீரங்கம் கோயில் அர்ச்சகர்களுக்கும் பாண்டிய ராஜாவுக்கும் இதே கனவு வந்ததுன்னு மரபு சொல்லுது.",
+   "mood": "calm",
+   "screen": "the Pandya king Vallabhadeva (Tamil king with a gold crown, red silk, pearl necklaces, fish-emblem banner behind him) waking suddenly in his palace bedchamber, astonished, moonlight through the window"
+  },
+  {
+   "text": "இதுக்கப்புறம் நடந்தது தான் இந்த கதையோட உச்சக்கட்டம்.",
+   "mood": "suspense",
+   "screen": "Close-up of a decorated wedding palanquin waiting at dawn, silk curtains moving in the wind"
+  },
+  {
+   "text": "ராஜா பெரிய ஊர்வலம் ஏற்பாடு பண்ணினாரு. ஆண்டாள் மணப்பெண்ணா அலங்காரம் பண்ணி பல்லக்குல ஏறினா.",
+   "mood": "action",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) dressed as a bride in red silk and jewels stepping into a golden palanquin, crowds and drums around, wide shot",
+   "chapter": "ஸ்ரீரங்கத்தில் ஒரு திருமணம்"
+  },
+  {
+   "text": "மேளம், நாதஸ்வரம், வேத மந்திரம். ஸ்ரீவில்லிபுத்தூரில இருந்து ஸ்ரீரங்கம் வரைக்கும் ஊர் ஊரா மக்கள் வழியில நின்னாங்க.",
+   "mood": "action",
+   "screen": "Wide shot of a long royal procession with a palanquin, elephants and musicians moving along a road through green paddy fields"
+  },
+  {
+   "text": "காவேரியும் கொள்ளிடமும் சுத்தி ஓடுற தீவு ஸ்ரீரங்கம். ஏழு பிரகாரங்களுக்கு நடுவுல அரங்கன் பள்ளிகொண்டிருக்கார்.",
+   "mood": "calm",
+   "screen": "Aerial wide shot of a river island temple town with seven concentric walls and towering gopurams, the river glittering at dawn"
+  },
+  {
+   "text": "காவேரியை தாண்டி, ஸ்ரீரங்கம் கோபுரம் கண்ணுக்கு தெரிஞ்சதும், ஆண்டாள் பல்லக்கை விட்டு இறங்கினா.",
+   "mood": "emotional",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) stepping down from the palanquin, gazing at the great Srirangam temple towers across the Kaveri, dawn light"
+  },
+  {
+   "text": "ஊரே அவளை பாக்க கூடியிருந்துச்சு. அவ கண்ணு மட்டும் அந்த கோபுரத்தையே பாத்துக்கிட்டு இருந்துச்சு.",
+   "mood": "emotional",
+   "screen": "Crowds bowing on both sides of a temple street as Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) walks past in bridal silk, eyes fixed ahead, medium shot"
+  },
+  {
+   "text": "யாரையும் பாக்கல. நேரா கருவறையை நோக்கி நடந்தா.",
+   "mood": "suspense",
+   "screen": "Wide shot from behind of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) walking alone down a long pillared corridor towards the glowing sanctum"
+  },
+  {
+   "text": "ஆதிசேஷன் மேல பள்ளிகொண்ட அரங்கநாதன் முன்னாடி போய் நின்னா. கண்ணுல கண்ணீர்.",
+   "mood": "emotional",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) standing before Lord Ranganatha (Vishnu reclining on the coiled five-hooded serpent Adisesha, dark blue skin, golden crown, serene smile), tears of joy, golden lamplight"
+  },
+  {
+   "text": "அவர் திருவடியை தொட்டா. அந்த நொடியே ஒரு பேரொளி. ஆண்டாள் அரங்கனோட ஒண்ணா கலந்துட்டா.",
+   "mood": "reveal",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) dissolving into a blaze of golden light at the feet of Lord Ranganatha (Vishnu reclining on the coiled five-hooded serpent Adisesha, dark blue skin, golden crown, serene smile), priests and the king falling to their knees, wide shot"
+  },
+  {
+   "text": "அந்த சன்னதிக்குள்ள போனவ திரும்பி வரவே இல்ல.",
+   "mood": "emotional",
+   "screen": "Close-up of an empty golden palanquin outside the temple, a single jasmine garland lying on its seat"
+  },
+  {
+   "text": "பெரியாழ்வார் தனியா நின்னாரு. மகளை இழந்த அப்பா. ஆனா கடவுளுக்கே மாமனாரான அப்பா.",
+   "mood": "emotional",
+   "screen": "Close-up of Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) weeping and smiling at the same time, hands folded towards the sanctum"
+  },
+  {
+   "text": "ஒரு மகளை பெத்தேன், திருமகள் மாதிரி வளர்த்தேன், செங்கண்மால் கொண்டு போயிட்டான்னு பெரியாழ்வார் பாடின வரிகள், இந்த பிரிவோட வலின்னு சொல்லுவாங்க.",
+   "mood": "emotional",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) walking back alone along the Kaveri bank at sunset, looking back at the temple towers, wide shot"
+  },
+  {
+   "text": "ஒவ்வொரு பங்குனி உத்திரம் அன்னிக்கும், ஸ்ரீவில்லிபுத்தூர்ல ஆண்டாள் ரங்கமன்னார் திருக்கல்யாணம் இன்னிக்கும் நடக்குது.",
+   "mood": "calm",
+   "screen": "Wide shot of a temple wedding festival with decorated processional deities of a bride and groom, priests chanting, crowds of devotees"
+  },
+  {
+   "text": "அதனால தான் ஸ்ரீவில்லிபுத்தூர் கோயில்ல பெருமாள் ரங்கமன்னாரா, ஆண்டாள் பக்கத்துலயே நிக்கிறாரு. கூடவே கருடனும்.",
+   "mood": "calm",
+   "screen": "Wide shot of a temple sanctum with a bride goddess, a groom deity and the eagle Garuda standing together, decorated with flowers"
+  },
+  {
+   "text": "பின்னாடி வந்த ராமானுஜர், திருப்பாவையை எப்பவும் பாடிக்கிட்டே இருந்ததால, அவருக்கு திருப்பாவை ஜீயர்னு பேரு வந்துச்சு.",
+   "mood": "calm",
+   "screen": "An elderly saint in saffron robes with a tridandam staff walking in a temple street at dawn, singing, disciples behind him, medium shot"
+  },
+  {
+   "text": "நாச்சியார் திருமொழியில, திருமாலிருஞ்சோலை அழகருக்கு நூறு தடா அக்காரவடிசலும் நூறு தடா வெண்ணெயும் படைப்பேன்னு ஆண்டாள் வேண்டியிருந்தா.",
+   "mood": "emotional",
+   "screen": "Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) with folded hands looking towards a distant hill temple, rows of large pots in a dream vision, soft light"
+  },
+  {
+   "text": "அந்த வேண்டுதலை நிறைவேத்தாமலே அவ அரங்கனோட கலந்துட்டா. பல நூறு வருஷம் கழிச்சு, ராமானுஜர் அந்த நூறு தடாவையும் அழகருக்கு படைச்சாருன்னு மரபு சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Wide shot of an elderly saint in saffron robes offering a hundred large pots of sweet rice and butter before a hill temple deity, lamps everywhere"
+  },
+  {
+   "text": "அப்புறம் ஸ்ரீவில்லிபுத்தூர் வந்தப்போ, ஆண்டாளே அவரை அண்ணான்னு கூப்பிட்டதா பக்தர்கள் சொல்லுவாங்க. அதனால தான் அவருக்கு கோயில் அண்ணன்னு பேரு.",
+   "mood": "emotional",
+   "screen": "The elderly saint bowing before a shrine of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) which glows softly as if she is smiling at him, temple lamplight, medium shot"
+  },
+  {
+   "text": "பன்னிரண்டு ஆழ்வார்கள்ல ஒரே பெண் ஆழ்வார் ஆண்டாள் தான்.",
+   "mood": "calm",
+   "screen": "Wide shot of a temple hall with statues of twelve saints, Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) among them, lamplight",
+   "chapter": "மார்கழியின் மகள்"
+  },
+  {
+   "text": "பன்னிரண்டு ஆழ்வார்கள்ல அப்பாவும் மகளும் ரெண்டு பேருமே ஆழ்வாரா இருக்கிறது, பெரியாழ்வாரும் ஆண்டாளும் மட்டும் தான்.",
+   "mood": "calm",
+   "screen": "Periyazhwar (elderly Vaishnava sage, white beard, white namam marks on his forehead, saffron-white dhoti, tulsi bead necklace, gentle eyes) and Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) standing side by side as temple statues decorated with garlands, lamplight, medium shot"
+  },
+  {
+   "text": "தமிழ்நாடு அரசு சின்னத்துல இருக்கிற கோபுரம் கூட, ஸ்ரீவில்லிபுத்தூர் கோபுரம் தான்னு சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of the tall Srivilliputhur temple tower against a blue sky, birds flying"
+  },
+  {
+   "text": "திருமலை பிரம்மோற்சவத்துல கருட சேவை அன்னிக்கு, ஆண்டாள் சூடின மாலை ஸ்ரீவில்லிபுத்தூரில இருந்து போகுது.",
+   "mood": "reveal",
+   "screen": "Close-up of a large flower garland with a parrot made of leaves being carried in a basket by priests, temple lamps"
+  },
+  {
+   "text": "யோசிச்சு பாருங்க. ஒரு சின்ன பொண்ணோட அன்பு, பல நூறு வருஷமா கடவுளுக்கே மாலையா போய்க்கிட்டு இருக்கு.",
+   "mood": "emotional",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) smiling softly with the parrot on her hand, golden halo"
+  },
+  {
+   "text": "ஆடிப்பூரம் அன்னிக்கு, ஆண்டாள் பிறந்த நாள். ஸ்ரீவில்லிபுத்தூர்ல நடக்கிற தேரோட்டம், தமிழ்நாட்டோட பெரிய தேர்கள்ல ஒண்ணு.",
+   "mood": "action",
+   "screen": "Wide shot of a massive decorated temple chariot being pulled by thousands of devotees with ropes through a temple street, festive"
+  },
+  {
+   "text": "அவ வளர்ந்த அந்த தோட்டம், இன்னிக்கும் அந்த கோயிலுக்குள்ள நந்தவனமா இருக்குன்னு பக்தர்கள் நம்புறாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of a peaceful temple garden with tulsi plants and flowering trees inside stone walls, morning light"
+  },
+  {
+   "text": "ஆண்டாள் நமக்கு சொல்றது ஒண்ணே ஒண்ணு தான். கடவுள் கேக்குறது பூ இல்ல. அந்த பூவுக்குள்ள இருக்கிற அன்பு.",
+   "mood": "reveal",
+   "screen": "Close-up of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) holding a garland out towards the viewer, eyes full of devotion"
+  },
+  {
+   "text": "நீங்க திருப்பாவை எத்தனை பாசுரம் மனப்பாடமா சொல்லுவீங்க? உங்களுக்கு பிடிச்ச பாசுரத்தை கமெண்ட்ல எழுதுங்க.",
+   "mood": "calm",
+   "screen": "Medium shot of a grandmother teaching a little girl verses from a book by an oil lamp before dawn, kolam visible at the doorway"
+  },
+  {
+   "text": "அடுத்த வீடியோவில, வைகுண்ட ஏகாதசி கதை. சொர்க்கவாசல் ஏன் அந்த ஒரு நாள் மட்டும் திறக்குதுன்னு பாக்கப் போறோம்.",
+   "mood": "suspense",
+   "screen": "Wide shot of a huge closed temple gate decorated with lamps at night, devotees waiting in long queues"
+  },
+  {
+   "text": "ஆண்டாள் திருவடிகளே சரணம்!",
+   "mood": "reveal",
+   "screen": "Wide shot of Andal (young Tamil girl with a glowing dusky complexion, hair in a high side knot decorated with jasmine, green silk pavadai-davani, gold jewellery, a green parrot perched on her left hand) glowing beside Lord Ranganatha (Vishnu reclining on the coiled five-hooded serpent Adisesha, dark blue skin, golden crown, serene smile) above the Srirangam temple towers at dawn, devotees bowing below"
+  }
+ ]
+}

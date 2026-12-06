@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "series": "தசாவதாரம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "வாமனர் மூணு உலகத்தையும் எடுத்துக்கிட்டாருன்னு உங்களுக்கு தெரியும். ஆனா மகாபலி கிட்ட ஏன் மூணடி மண் மட்டும் கேட்டாரு?",
+   "mood": "suspense",
+   "screen": "Low angle shot of Vamana (small brahmin boy with a shaven head and tuft, sacred thread, deerskin over his shoulder, palm-leaf umbrella and water pot, bright mischievous eyes) standing before Mahabali (tall generous asura king, dark skin, broad smile, golden crown, heavy gold ornaments, white silk) on a royal sacrificial ground, holding up three fingers"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அது ஒரு தந்திரம், அவ்வளவு தான்னு. ஆனா பாகவதம் சொல்ற பதில் இன்னும் ஆழமானது.",
+   "mood": "calm",
+   "screen": "Close-up of an old palm-leaf manuscript open by a lamp, a small umbrella icon painted on it"
+  },
+  {
+   "text": "மகாபலி, பிரகலாதனோட பேரன். யாகங்களால மூணு உலகத்தையும் ஜெயிச்சவன். கேட்டதை எல்லாம் குடுக்கிற வள்ளல்.",
+   "mood": "calm",
+   "screen": "Wide shot of Mahabali (tall generous asura king, dark skin, broad smile, golden crown, heavy gold ornaments, white silk) giving gold and cows to a line of brahmins at a grand yagna by the Narmada river"
+  },
+  {
+   "text": "அந்த யாகத்துக்கு ஒரு சின்ன பிரம்மச்சாரி பையன் வந்தான். குடை, கமண்டலம், பிரகாசமான முகம்.",
+   "mood": "calm",
+   "screen": "Vamana (small brahmin boy with a shaven head and tuft, sacred thread, deerskin over his shoulder, palm-leaf umbrella and water pot, bright mischievous eyes) walking into the sacrificial ground holding his umbrella and water pot, everyone turning to look, medium shot"
+  },
+  {
+   "text": "மகாபலி சொன்னான், கேளு. கிராமங்கள், யானைகள், பொன், எதை வேணும்னாலும் தர்றேன்.",
+   "mood": "action",
+   "screen": "Close-up of Mahabali (tall generous asura king, dark skin, broad smile, golden crown, heavy gold ornaments, white silk) smiling generously with open arms"
+  },
+  {
+   "text": "வாமனர் சிரிச்சாரு. மூணு அடி மண் போதும்.",
+   "mood": "reveal",
+   "screen": "Close-up of Vamana (small brahmin boy with a shaven head and tuft, sacred thread, deerskin over his shoulder, palm-leaf umbrella and water pot, bright mischievous eyes) smiling mysteriously, holding up three fingers"
+  },
+  {
+   "text": "மகாபலி கேட்டான், இவ்வளவு கம்மியா? வாமனர் சொன்னாரு, மூணடியில திருப்தி இல்லாதவனுக்கு, உலகமே கிடைச்சாலும் திருப்தி வராது.",
+   "mood": "emotional",
+   "screen": "Vamana (small brahmin boy with a shaven head and tuft, sacred thread, deerskin over his shoulder, palm-leaf umbrella and water pot, bright mischievous eyes) speaking calmly to the surprised Mahabali (tall generous asura king, dark skin, broad smile, golden crown, heavy gold ornaments, white silk), courtiers listening, warm light"
+  },
+  {
+   "text": "ஆனா குரு சுக்கிராச்சாரியார் எச்சரிச்சாரு. இவன் விஷ்ணு. உன் எல்லாத்தையும் எடுத்துக்குவான்.",
+   "mood": "suspense",
+   "screen": "Close-up of Shukracharya (old one-eyed sage, white beard, saffron robes, rudraksha beads) grabbing Bali's arm in alarm, one eye wide"
+  },
+  {
+   "text": "மகாபலி சொன்னான், குடுத்த வாக்கை மாத்த மாட்டேன். தண்ணி ஊத்தி தானம் குடுத்தான்.",
+   "mood": "emotional",
+   "screen": "Mahabali (tall generous asura king, dark skin, broad smile, golden crown, heavy gold ornaments, white silk) pouring water from a golden vessel into the palm of Vamana (small brahmin boy with a shaven head and tuft, sacred thread, deerskin over his shoulder, palm-leaf umbrella and water pot, bright mischievous eyes), sealing the gift, medium shot"
+  },
+  {
+   "text": "அடுத்த நொடி, அந்த சின்ன பையன் வானத்தை தொடுற அளவுக்கு வளர்ந்தான். ஒரு அடியில பூமி. இன்னொரு அடியில வானம்.",
+   "mood": "reveal",
+   "screen": "Trivikrama (Vishnu grown cosmic-sized, blue skin, one foot raised across the sky, crown among the stars) towering over the earth, one foot covering the land and the other striding across the heavens, stars around, wide shot"
+  },
+  {
+   "text": "மூணாவது அடிக்கு இடம் எங்கே? மகாபலி தலை குனிஞ்சான். என் தலை மேல வைங்க.",
+   "mood": "emotional",
+   "screen": "Mahabali (tall generous asura king, dark skin, broad smile, golden crown, heavy gold ornaments, white silk) kneeling with bowed head as a giant glowing foot descends gently onto it, low angle"
+  },
+  {
+   "text": "மூணடிக்குள்ள மூணு உலகமும் இருந்துச்சு. அது தான் கேட்டதோட ரகசியம். ஆண்டாள் கூட ஓங்கி உலகளந்த உத்தமன்னு பாடுறா.",
+   "mood": "reveal",
+   "screen": "Wide cosmic shot of Trivikrama (Vishnu grown cosmic-sized, blue skin, one foot raised across the sky, crown among the stars) measuring the universe, galaxies at his feet"
+  },
+  {
+   "text": "பாகவதம் சொல்லுது, மகாபலியை சுதல லோகத்துக்கு அனுப்பி, அவன் வாசல்ல விஷ்ணுவே காவல் நின்னாரு. தானத்துக்கு கிடைச்ச பரிசு அது. முழு கதைகள் channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Vishnu (four-armed, blue skin, yellow silk, golden crown, conch and discus in his upper hands) standing guard with a mace at the golden palace gate of Mahabali (tall generous asura king, dark skin, broad smile, golden crown, heavy gold ornaments, white silk) in the netherworld, Bali bowing in gratitude, warm light"
+  }
+ ]
+}

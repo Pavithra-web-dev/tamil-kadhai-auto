@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "ராமாயணம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "பிறந்து கொஞ்ச நாள் தான் ஆன குழந்தை. சூரியனை ஒரு பழுத்த பழம்னு நினைச்சு வானத்துக்கு பாஞ்சுது. ஏன்?",
+   "mood": "suspense",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) leaping toward a huge red rising sun over misty mountains, arms outstretched"
+  },
+  {
+   "text": "அது வெறும் குழந்தைத்தனம்னு பலர் நினைப்பாங்க. ஆனா வால்மீகி சொல்ற கதையில நிறைய விஷயம் இருக்கு.",
+   "mood": "calm",
+   "screen": "An old sage writing on palm leaves by a lamp in a forest hermitage"
+  },
+  {
+   "text": "அம்மா அஞ்சனை பழம் பறிக்க காட்டுக்கு போயிருந்தா. குழந்தை தனியா, பசியோட அழுதுச்சு.",
+   "mood": "emotional",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) crying alone at a cave mouth at dawn while Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair) walks into the distant forest with a basket"
+  },
+  {
+   "text": "கிழக்கே, செம்பருத்தி பூ மாதிரி சிவப்பா உதிச்சுது சூரியன். பசியோட இருந்த குழந்தைக்கு அது ஒரு பழமா தெரிஞ்சுது.",
+   "mood": "reveal",
+   "screen": "Close-up of baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) suddenly smiling and pointing at the red sun like a hibiscus flower"
+  },
+  {
+   "text": "வாயுவோட மகன் இல்லையா? காத்தை விட வேகமா வானத்துல பறந்துச்சு.",
+   "mood": "action",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) soaring through clouds past mountain peaks, tail streaming"
+  },
+  {
+   "text": "மகனை சூரியன் சுட்டுடுமோன்னு பயந்த வாயு, பனி மாதிரி குளிர்ந்த காத்தா பின்னாடியே பறந்தாரு.",
+   "mood": "action",
+   "screen": "Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) racing behind the child as a cool blue wind with snowflakes"
+  },
+  {
+   "text": "சூரியனும் சுடல. இந்த குழந்தை ராமருக்காக பெரிய காரியம் செய்யப் போறான்னு அவருக்கு தெரியும்.",
+   "mood": "emotional",
+   "screen": "Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) dimming his rays and smiling gently at the approaching child"
+  },
+  {
+   "text": "ஆனா இந்திரன் வஜ்ராயுதத்தை வீசினான். அது குழந்தையோட தாடையில பட்டுச்சு.",
+   "mood": "suspense",
+   "screen": "Indra (king of the devas, fair skin, ornate golden crown, thunderbolt vajra in hand) on a white elephant hurling a flash of lightning across the sky toward a tiny glowing figure far away, no injury shown"
+  },
+  {
+   "text": "சமஸ்கிருதத்துல ஹனு அப்படின்னா தாடை. அன்னைக்கு தான் அனுமன்ங்கிற பேரு வந்துச்சு.",
+   "mood": "reveal",
+   "screen": "An old palm-leaf manuscript with the Sanskrit word Hanu glowing in gold, close-up"
+  },
+  {
+   "text": "கோபமான வாயு உலகத்துல காத்தையே நிறுத்தினாரு. கடைசியில எல்லா தேவர்களும் அந்த குழந்தைக்கு வரம் கொடுத்தாங்க.",
+   "mood": "calm",
+   "screen": "Gods gathered in a cave blessing baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) on Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face)'s lap, light filling the cave"
+  },
+  {
+   "text": "பின்னாடி அதே சூரியன் தான், அனுமனுக்கு குருவா ஆனாரு.",
+   "mood": "reveal",
+   "screen": "Young Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) flying backwards across the sky facing Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour), holding a palm-leaf book"
+  },
+  {
+   "text": "ஒரு குழந்தையோட பசி, ஒரு பேரு, ஒரு குரு. எல்லாமே ஒரே பாய்ச்சல்ல. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) sitting happily on a mountain peak at sunrise, the sun glowing warmly behind him"
+  }
+ ]
+}

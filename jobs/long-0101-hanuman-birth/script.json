@@ -1,0 +1,518 @@
+{
+ "format": "long",
+ "series": "ராமாயணம் • அனுமன்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "அனுமன்ங்கிற பேரு எப்படி வந்துச்சு தெரியுமா? அதுக்கு காரணம், குழந்தையா இருக்கும்போது அவர் தாடையில விழுந்த ஒரு அடி.",
+   "mood": "reveal",
+   "screen": "Thumbnail close-up of baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) mid-leap reaching out with wide amazed eyes toward a huge blazing sun, bright golden rim light on his face and fur, the lower left of the frame dark empty sky",
+   "chapter": "சூரியனை நோக்கி ஒரு பாய்ச்சல்"
+  },
+  {
+   "text": "பிறந்து கொஞ்ச நாள் தான் ஆன ஒரு குழந்தை. பசி. கிழக்கே பாத்தா, சிவப்பா ஒரு பழம் தொங்குற மாதிரி இருக்கு.",
+   "mood": "suspense",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) sitting at the mouth of a mountain cave at dawn, staring at the red rising sun on the horizon, hungry face"
+  },
+  {
+   "text": "அது பழம் இல்ல. அது உதிக்கிற சூரியன். ஆனா அந்த குழந்தைக்கு அது தெரியல.",
+   "mood": "suspense",
+   "screen": "A huge red-orange sun rising over misty mountain ranges, looking like a ripe fruit, wide cinematic shot"
+  },
+  {
+   "text": "ஒரே பாய்ச்சல். அந்த குழந்தை வானத்தை கிழிச்சுக்கிட்டு, சூரியனை நோக்கி பறந்துச்சு.",
+   "mood": "action",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) flying upward through clouds toward the sun, a trail of wind swirling behind him, birds scattering"
+  },
+  {
+   "text": "இதை பாத்த இந்திரன், தன் வஜ்ராயுதத்தை வீசினான். அந்த அடி குழந்தையோட தாடையில பட்டுச்சு.",
+   "mood": "action",
+   "screen": "Indra (king of the devas, fair skin, ornate golden crown, thunderbolt vajra in hand) on his white elephant in the clouds hurling a crackling thunderbolt, a flash of lightning across the sky toward a tiny glowing figure far away"
+  },
+  {
+   "text": "குழந்தை ஒரு மலை மேல விழுந்துச்சு. அடுத்து நடந்தது தான், மூணு உலகத்தையும் மூச்சு விட முடியாம பண்ணுச்சு.",
+   "mood": "suspense",
+   "screen": "A small glowing figure falling gently toward a mountain peak through clouds, the sky turning grey and still"
+  },
+  {
+   "text": "இந்த வீடியோவில, வால்மீகி ராமாயணப்படி அனுமனோட பிறப்பு முழு கதையை பாக்கப் போறோம்.",
+   "mood": "calm",
+   "screen": "An old sage writing on palm leaves in a forest hermitage, a painted image of Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) on the open page, oil lamp"
+  },
+  {
+   "text": "அஞ்சனையோட சாபம், வாயுவோட கோபம், தேவர்கள் கொடுத்த வரங்கள், அனுமன் தன் சக்தியையே மறந்த ரகசியம். எல்லாமே.",
+   "mood": "calm",
+   "screen": "Four glowing temple-mural panels: a woman on a mountain, a wind god in a cave, gods giving blessings, a vanara facing the ocean, warm lamp light"
+  },
+  {
+   "text": "மார்கழி மாசம், அனுமன் ஜெயந்தி நெருங்குற இந்த நேரத்துல, இந்த கதையை கேக்கிறதே ஒரு புண்ணியம்.",
+   "mood": "emotional",
+   "screen": "A Hanuman temple at dawn in the month of Margazhi, a big vadai garland on the idol, kolam at the entrance, devotees with folded hands"
+  },
+  {
+   "text": "கதை ஆரம்பிக்கிறது தேவலோகத்துல. புஞ்சிகஸ்தலைன்னு ஒரு அப்சரஸ் இருந்தா.",
+   "mood": "calm",
+   "screen": "A celestial palace among clouds, a graceful apsara in flowing silk walking through a garden of golden flowers",
+   "chapter": "சாபம் பெற்ற அஞ்சனை"
+  },
+  {
+   "text": "வால்மீகி சொல்றாரு, அவ ஒரு சாபத்தால பூமியில வானர குலத்துல பிறந்தா. அவ பேர் அஞ்சனை.",
+   "mood": "reveal",
+   "screen": "Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair) standing on a green mountain slope at dawn, looking at her reflection in a stream with a pensive face"
+  },
+  {
+   "text": "அவளுக்கு விருப்பம் போல உருவம் மாத்துற சக்தி இருந்துச்சு. அவ வானர தலைவன் கேசரியோட மனைவி ஆனா.",
+   "mood": "calm",
+   "screen": "Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair) and Kesari (strong vanara chieftain, golden mane-like hair, broad chest, gold armlets, mace) standing together on a rocky ledge overlooking a forest, warm morning light"
+  },
+  {
+   "text": "கேசரி ஒரு பெரிய வீரன். ஒரு ரிஷிக்காக, சம்பசாதனன்ங்கிற ஒரு அசுரனை ஜெயிச்சவன்னு சொல்லுவாங்க.",
+   "mood": "action",
+   "screen": "Kesari (strong vanara chieftain, golden mane-like hair, broad chest, gold armlets, mace) standing victorious on a hilltop with his mace raised, grateful sages behind him, dramatic sky"
+  },
+  {
+   "text": "ஒரு நாள், அஞ்சனை மனுஷ பெண் உருவத்துல, அழகான பட்டு உடையும் பூமாலையுமா, ஒரு மலை உச்சியில நடந்துக்கிட்டு இருந்தா.",
+   "mood": "calm",
+   "screen": "Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair) walking on a mountain peak among clouds, her silk garments and garland fluttering, wide shot"
+  },
+  {
+   "text": "அப்போ காத்து வேகமா வீசுச்சு. அவ ஆடை பறந்துச்சு. வாயு தேவன் அவளை பாத்தாரு.",
+   "mood": "suspense",
+   "screen": "Strong wind swirling around Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair) on the mountain peak, her shawl lifting, the faint form of Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) in the clouds"
+  },
+  {
+   "text": "அஞ்சனை பயந்து, யாரு நீ? என் கற்புக்கு களங்கம் பண்ண வந்தியான்னு கேட்டா.",
+   "mood": "action",
+   "screen": "Close-up of Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair) pulling her shawl tight, looking up sharply at the wind with alarm"
+  },
+  {
+   "text": "வாயு சொன்னாரு. பயப்படாதே. நான் உன்னை தொடல. என் மனசால மட்டும் உன்னை நினைச்சேன்.",
+   "mood": "calm",
+   "screen": "Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) appearing gently in the air before Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair), hands raised in reassurance, soft blue light"
+  },
+  {
+   "text": "உனக்கு பலமும் புத்தியும் நிறைஞ்ச ஒரு மகன் பிறப்பான். வேகத்துலயும் தாவுறதுலயும் என்னை போலவே இருப்பான்.",
+   "mood": "reveal",
+   "screen": "Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) blessing Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair), a small golden orb of light glowing between his palms, clouds parting"
+  },
+  {
+   "text": "சிவ புராணம் மாதிரி சில நூல்கள், அனுமனை சிவனோட அம்சமா சொல்லுது. அதனால தான் அவரை ருத்ர அவதாரம்னும் கும்பிடுறாங்க.",
+   "mood": "calm",
+   "screen": "Lord Shiva (blue-throated, matted hair with crescent moon, tiger skin, trident) meditating on Kailash, a golden light flowing from him toward the earth"
+  },
+  {
+   "text": "சில நாள்ல, ஒரு மலைக்குகையில அஞ்சனைக்கு ஒரு மகன் பிறந்தான். தங்க நிற ரோமம், மின்னுற கண்கள்.",
+   "mood": "emotional",
+   "screen": "Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair) holding newborn baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) inside a warm cave lit by a small fire, tears of joy, Kesari (strong vanara chieftain, golden mane-like hair, broad chest, gold armlets, mace) smiling beside her"
+  },
+  {
+   "text": "வாயுவோட மகன். அதனால தான் அவருக்கு வாயு புத்திரன், மாருதின்னு பேரு. கேசரியோட மகன்ங்கிறதால கேசரி நந்தனன்.",
+   "mood": "calm",
+   "screen": "Kesari (strong vanara chieftain, golden mane-like hair, broad chest, gold armlets, mace) lifting baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) up proudly at the cave mouth, wind swirling playfully around the baby"
+  },
+  {
+   "text": "ஆனா அப்போ அந்த குழந்தைக்கு இன்னும் அனுமன்ங்கிற பேரு இல்ல. அந்த பேரு, ஒரு பெரிய ஆபத்துல இருந்து தான் வரப் போகுது.",
+   "mood": "suspense",
+   "screen": "A dark storm cloud gathering over a peaceful mountain cave, a single ray of sun piercing through"
+  },
+  {
+   "text": "ஒரு நாள் காலை, அஞ்சனை பழம் பறிக்க காட்டுக்கு போயிருந்தா. குழந்தை தனியா இருந்துச்சு.",
+   "mood": "calm",
+   "screen": "Anjana (graceful young woman with a gentle face, green and gold silk garments, flower garland, flowers in her long hair) walking into a forest with a basket while baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) sits alone at the cave mouth",
+   "chapter": "பழம் என்று நினைத்த சூரியன்"
+  },
+  {
+   "text": "பசி வயித்தை கிள்ளுச்சு. குழந்தை அழ ஆரம்பிச்சுது.",
+   "mood": "emotional",
+   "screen": "Close-up of baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) crying with tiny fists rubbing his eyes, morning mist"
+  },
+  {
+   "text": "அப்போ கிழக்கே, செம்பருத்தி பூ மாதிரி சிவப்பா உதிக்கிற சூரியன். அது ஒரு பழுத்த பழம்னு நினைச்சுது அந்த குழந்தை.",
+   "mood": "reveal",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) suddenly smiling, pointing at the red sun rising like a hibiscus flower on the horizon"
+  },
+  {
+   "text": "குழந்தை தாவுச்சு. வாயுவோட மகன் இல்லையா? காத்தை விட வேகமா வானத்துல பறந்துச்சு.",
+   "mood": "action",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) soaring through the sky past mountain peaks and clouds, tail streaming, joyful face"
+  },
+  {
+   "text": "வாயு பயந்து போனாரு. சூரியனோட வெப்பம் என் குழந்தையை சுட்டுடுமோன்னு, பனி மாதிரி குளிர்ந்த காத்தா பின்னாடியே பறந்தாரு.",
+   "mood": "action",
+   "screen": "Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) racing behind the flying child as a cool blue wind with snowflakes, worried face"
+  },
+  {
+   "text": "சூரியனும் சுடல. இந்த குழந்தை பின்னாடி ஒரு பெரிய காரியம் செய்யப் போறான்னு அவருக்கு தெரியும்.",
+   "mood": "emotional",
+   "screen": "Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) in his blazing chariot dimming his rays and smiling gently at the approaching child"
+  },
+  {
+   "text": "அதே நாள், சூரியனை பிடிக்க ராகுவும் வந்துக்கிட்டு இருந்தான். அன்னைக்கு கிரகண நாள்னு உத்தர காண்டம் சொல்லுது.",
+   "mood": "suspense",
+   "screen": "Rahu (shadowy serpent-like demon head with dark smoky body and glowing eyes) creeping across the sky toward the sun, darkness spreading behind him"
+  },
+  {
+   "text": "சூரியனோட தேர் கிட்ட வந்த ராகு, அங்க ஏற்கனவே ஒரு குழந்தை உட்கார்ந்திருக்கிறதை பாத்தான்.",
+   "mood": "suspense",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) sitting playfully on the edge of the sun chariot, Rahu (shadowy serpent-like demon head with dark smoky body and glowing eyes) stopping in surprise nearby"
+  },
+  {
+   "text": "குழந்தை ராகுவையும் ஒரு பழம்னு நினைச்சு அவன் பக்கம் பாஞ்சுது. ராகு பயந்து ஓடினான்.",
+   "mood": "action",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) leaping toward Rahu (shadowy serpent-like demon head with dark smoky body and glowing eyes) with grabbing hands, the shadowy demon fleeing in panic"
+  },
+  {
+   "text": "நேரா இந்திரன் கிட்ட போய் கேட்டான். சூரியனை பிடிக்கிற உரிமையை எனக்கு கொடுத்தீங்க. இப்போ யாரோ இன்னொருத்தன் வந்திருக்கான்!",
+   "mood": "action",
+   "screen": "Rahu (shadowy serpent-like demon head with dark smoky body and glowing eyes) complaining before Indra (king of the devas, fair skin, ornate golden crown, thunderbolt vajra in hand) on his throne in the heavenly court, devas watching"
+  },
+  {
+   "text": "இந்திரன் ஐராவத யானை மேல ஏறி கிளம்பினான். குழந்தை இப்போ அந்த வெள்ளை யானையையும், ஒரு பெரிய பழம்னு நினைச்சு அது பக்கம் பாஞ்சுது.",
+   "mood": "action",
+   "screen": "Indra (king of the devas, fair skin, ornate golden crown, thunderbolt vajra in hand) riding the huge white elephant Airavata through the clouds, baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) gleefully leaping toward the elephant"
+  },
+  {
+   "text": "கோபமான இந்திரன், வஜ்ராயுதத்தை வீசினான்.",
+   "mood": "suspense",
+   "screen": "Close-up of Indra (king of the devas, fair skin, ornate golden crown, thunderbolt vajra in hand)'s angry face as he raises the crackling vajra, lightning around him"
+  },
+  {
+   "text": "அந்த அடி குழந்தையோட இடது தாடையில பட்டுச்சு. குழந்தை ஒரு மலை மேல விழுந்துச்சு.",
+   "mood": "reveal",
+   "screen": "A flash of lightning in the sky and a tiny glowing figure drifting down onto a mountain peak, grey clouds, no injury shown"
+  },
+  {
+   "text": "சமஸ்கிருதத்துல ஹனு அப்படின்னா தாடை. அன்னைக்கு அடிபட்ட அந்த தாடையால தான், அவருக்கு ஹனுமான்னு பேரு வந்துச்சு.",
+   "mood": "reveal",
+   "screen": "An old palm-leaf manuscript with the Sanskrit word Hanu glowing in gold, a brass lamp beside it, close-up"
+  },
+  {
+   "text": "தன் மகன் மயங்கி கிடக்கிறதை பாத்த வாயு தேவனோட மனசு உடைஞ்சுது.",
+   "mood": "emotional",
+   "screen": "Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) kneeling on the mountain peak over the sleeping baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura), grief on his face",
+   "chapter": "நின்று போன காற்று"
+  },
+  {
+   "text": "அவர் யாரையும் சபிக்கல. சண்டை போடல. குழந்தையை தூக்கிக்கிட்டு, ஒரு குகைக்குள்ள போய் உட்கார்ந்துட்டாரு.",
+   "mood": "emotional",
+   "screen": "Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) carrying baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) into a dark mountain cave, back view, the light fading"
+  },
+  {
+   "text": "அந்த நொடி, உலகம் முழுக்க காத்து நின்னு போச்சு.",
+   "mood": "reveal",
+   "screen": "A vast landscape frozen still: trees, flags and river reeds not moving, smoke from a village standing straight up, eerie silence"
+  },
+  {
+   "text": "மனுஷங்க, மிருகங்க, தேவர்கள், அசுரர்கள். எல்லாருக்கும் மூச்சு திணற ஆரம்பிச்சுது.",
+   "mood": "suspense",
+   "screen": "Villagers, cows and deer pausing in a still field, clutching their chests, sky pale and motionless"
+  },
+  {
+   "text": "மரத்துல ஒரு இலை கூட அசையல. யாகங்கள் நின்னு போச்சு. உயிர்களோட உடம்பு மரக்கட்டை மாதிரி இறுகிப் போச்சுன்னு வால்மீகி சொல்றாரு.",
+   "mood": "suspense",
+   "screen": "Sages sitting before a dead yagna fire with no smoke, leaves frozen mid-air, grey light"
+  },
+  {
+   "text": "தேவர்கள் எல்லாரும் பிரம்மா கிட்ட ஓடினாங்க. காப்பாத்துங்கன்னு கதறினாங்க.",
+   "mood": "action",
+   "screen": "Devas and sages rushing up to Brahma (four-faced creator god, golden skin, white beards, seated on a lotus, holding the Vedas and a water pot) on his lotus, pleading with folded hands"
+  },
+  {
+   "text": "பிரம்மா சொன்னாரு. இந்திரன் வாயுவோட மகனை அடிச்சான். அதனால தான் இது. வாயு தான் எல்லா உயிர்களோட மூச்சு. அவரை சமாதானப்படுத்தாம யாருமே பிழைக்க முடியாது.",
+   "mood": "reveal",
+   "screen": "Brahma (four-faced creator god, golden skin, white beards, seated on a lotus, holding the Vedas and a water pot) speaking gravely to the gathered devas, Indra (king of the devas, fair skin, ornate golden crown, thunderbolt vajra in hand) lowering his head in shame"
+  },
+  {
+   "text": "இந்திரனுக்கு தன் தப்பு புரிஞ்சுது. ஒரு குழந்தை மேல ஆயுதம் வீசினது பெரிய தப்புன்னு, அவனும் கூடவே கிளம்பினான்.",
+   "mood": "emotional",
+   "screen": "Indra (king of the devas, fair skin, ornate golden crown, thunderbolt vajra in hand) walking behind the other gods with his head lowered, the vajra held down, grey clouds"
+  },
+  {
+   "text": "எல்லாரும் அந்த குகைக்கு போனாங்க. அங்க வாயு, மயங்கின குழந்தையை மடியில வச்சுக்கிட்டு அழுதுக்கிட்டு இருந்தாரு.",
+   "mood": "emotional",
+   "screen": "Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) sitting in the dim cave holding baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) on his lap, the gods entering behind with lamps"
+  },
+  {
+   "text": "பிரம்மா தன் கையால அந்த குழந்தையை மெதுவா தடவினாரு. குழந்தை கண் திறந்துச்சு.",
+   "mood": "reveal",
+   "screen": "Brahma (four-faced creator god, golden skin, white beards, seated on a lotus, holding the Vedas and a water pot)'s hand glowing gold as it touches baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura), the child opening his eyes, light filling the cave"
+  },
+  {
+   "text": "குழந்தை சிரிச்சதும், வாயு சந்தோஷமா எழுந்தாரு. மறுபடியும் உலகம் முழுக்க காத்து வீச ஆரம்பிச்சுது.",
+   "mood": "emotional",
+   "screen": "Wind rushing across fields and forests again, flags fluttering, birds rising, villagers breathing with relief, bright morning"
+  },
+  {
+   "text": "இப்போ தான் கதையோட அழகான பகுதி. ஒவ்வொரு தேவரும், அந்த குழந்தைக்கு ஒரு வரம் கொடுத்தாங்க.",
+   "mood": "calm",
+   "screen": "Gods standing in a circle around baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) in the cave, each holding a glowing light, warm golden atmosphere",
+   "chapter": "தேவர்களின் வரங்கள்"
+  },
+  {
+   "text": "முதல்ல இந்திரன், தன் தாமரை மாலையை போட்டு சொன்னான். என் வஜ்ராயுதத்தால இனி இவனுக்கு ஆபத்து இல்ல. இனி இவன் பேரு அனுமன்.",
+   "mood": "emotional",
+   "screen": "Indra (king of the devas, fair skin, ornate golden crown, thunderbolt vajra in hand) placing a garland of golden lotuses around baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura)'s neck, smiling apologetically"
+  },
+  {
+   "text": "சூரியன் சொன்னாரு. என் ஒளியில நூறுல ஒரு பங்கு இவனுக்கு தரேன். வளர்ந்ததும், எல்லா சாஸ்திரமும் நானே கத்துக்கொடுப்பேன்.",
+   "mood": "reveal",
+   "screen": "Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) touching baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura)'s forehead, a ray of sunlight flowing into the child"
+  },
+  {
+   "text": "வருணன் சொன்னாரு. என் பாசக்கயிறும் தண்ணியும், இவனை எதுவும் பண்ணாது.",
+   "mood": "calm",
+   "screen": "Varuna (sea god, blue skin, pearl crown, holding a noose) blessing the child, a ripple of water light around him"
+  },
+  {
+   "text": "யமன் சொன்னாரு. என் தண்டம் இவனை தொடாது. இவன் நோயில்லாம வாழ்வான்.",
+   "mood": "calm",
+   "screen": "Yama (god of dharma, dark green skin, golden crown, holding a staff, calm face) raising his hand in blessing, soft light"
+  },
+  {
+   "text": "குபேரன், என் கதையால இவனுக்கு ஆபத்து வராதுன்னு சொன்னாரு. விஸ்வகர்மா, நான் செஞ்ச எந்த ஆயுதமும் இவனை காயப்படுத்தாதுன்னு சொன்னாரு.",
+   "mood": "calm",
+   "screen": "Kubera (plump god of wealth, gold jewellery) and Vishwakarma (divine architect, white beard, holding tools) blessing the child together"
+  },
+  {
+   "text": "கடைசியா பிரம்மா. எந்த பிரம்மாஸ்திரமும் இவனை கொல்லாது. இவனுக்கு நீண்ட ஆயுள் இருக்கும்.",
+   "mood": "reveal",
+   "screen": "Brahma (four-faced creator god, golden skin, white beards, seated on a lotus, holding the Vedas and a water pot) blessing baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) with all four hands, the child glowing brightly"
+  },
+  {
+   "text": "பிரம்மா இன்னொன்றும் சொன்னாரு. விருப்பம் போல உருவம் எடுப்பான், நினைச்ச இடத்துக்கு போவான். அதனால தான் லங்கைக்குள்ள அனுமன் ஒரு பூனை அளவுக்கு சின்னதா நுழைய முடிஞ்சுது.",
+   "mood": "calm",
+   "screen": "Brahma (four-faced creator god, golden skin, white beards, seated on a lotus, holding the Vedas and a water pot) smiling, while beside him a glowing vision shows a tiny cat-sized Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) slipping through a golden city at night"
+  },
+  {
+   "text": "இந்த வரம் தான் பின்னாடி லங்கையில, இந்திரஜித் பிரம்மாஸ்திரத்தால கட்டினப்போ, அனுமனுக்கு துணையா நின்னுச்சு.",
+   "mood": "suspense",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) standing calmly in Ravana's court bound by glowing magical ropes that are loosening, demons watching"
+  },
+  {
+   "text": "தேவர்கள் வாயுகிட்ட சொன்னாங்க. உன் மகனை யாராலயும் ஜெயிக்க முடியாது. ராமனுக்கு இவன் தான் பெரிய துணையா இருப்பான்.",
+   "mood": "reveal",
+   "screen": "Vayu (wind god, translucent swirling blue-white form, flowing hair and scarves, gentle face) holding up baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) proudly as the gods shower flowers, a faint image of Rama with a bow in the clouds"
+  },
+  {
+   "text": "இப்போ யோசிச்சு பாருங்க. இவ்வளவு சக்தியோட ஒரு குட்டி குழந்தை. அடுத்து என்ன நடக்கும்?",
+   "mood": "suspense",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) grinning mischievously on a tree branch, eyes sparkling"
+  },
+  {
+   "text": "அந்த குட்டி அனுமனுக்கு இப்போ பயமே இல்ல. எந்த ஆயுதமும் அவனை தொடாது.",
+   "mood": "action",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura), now a small boy, swinging fearlessly from tree to tree in a forest, laughing",
+   "chapter": "சக்தியை மறந்த ரகசியம்"
+  },
+  {
+   "text": "காட்டுல ரிஷிகள் ஆசிரமத்துக்கு போய் விளையாடுவான். யாக பாத்திரங்களை தள்ளிவிடுவான். மரவுரி ஆடைகளை கிழிச்சு போடுவான்.",
+   "mood": "action",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) playfully knocking over pots and scattering bark garments in a forest hermitage, startled sages"
+  },
+  {
+   "text": "ரிஷிகள் பொறுமையா இருந்தாங்க. இது வாயுவோட மகன், தேவர்கள் வரம் பெற்றவன்னு அவங்களுக்கு தெரியும்.",
+   "mood": "calm",
+   "screen": "Elderly sages sitting patiently with sighs as a small vanara boy runs around them, gentle forest light"
+  },
+  {
+   "text": "ஆனா அந்த பலத்துக்கு இன்னும் பணிவு வரல. பணிவு இல்லாத பலம் எப்பவுமே ஆபத்து தான்.",
+   "mood": "suspense",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) standing proudly on a broken branch with a cheeky grin, a tipped-over water pot below, clouds darkening"
+  },
+  {
+   "text": "ஆனா ஒரு நாள், பிருகு, அங்கிரஸ் குல ரிஷிகள் ஒரு மென்மையான சாபம் கொடுத்தாங்க.",
+   "mood": "suspense",
+   "screen": "Sages of the Bhrigu and Angiras lines raising their hands together, a soft silver light gathering"
+  },
+  {
+   "text": "எந்த பலத்தை வச்சு நீ எங்களை தொந்தரவு பண்றியோ, அந்த பலம் உனக்கு நினைவுல இருக்காது.",
+   "mood": "reveal",
+   "screen": "A soft mist of silver light settling over baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura), his face becoming calm and puzzled"
+  },
+  {
+   "text": "யாராவது உன் பெருமையை உனக்கு நினைவுபடுத்தும்போது தான், அந்த சக்தி மறுபடியும் வரும்.",
+   "mood": "reveal",
+   "screen": "Close-up of an old sage's face smiling kindly while speaking, lamp light"
+  },
+  {
+   "text": "அந்த நொடியிலிருந்து, அனுமன் அமைதியான, பணிவான பையனா மாறினான். தன் சக்தி தனக்கே தெரியாம வளர்ந்தான்.",
+   "mood": "emotional",
+   "screen": "Young Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) as a calm boy helping sages carry water and firewood, humble face, morning light"
+  },
+  {
+   "text": "சூரியன் வாக்கு கொடுத்த மாதிரி, அவர் கிட்டயே சாஸ்திரங்களை கத்துக்கிட்டான். சூரியன் கிழக்கிலிருந்து மேற்கே நகர நகர, அவர் முகத்தை பாத்தபடியே கூடவே போய் படிச்சான்னு உத்தர காண்டம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Young Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) flying backwards across the sky facing Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour), holding a palm-leaf book, learning, golden light"
+  },
+  {
+   "text": "தமிழ்நாட்டு கதைகள்ல சொல்றது, குரு தட்சணையா சூரியன் ஒண்ணு கேட்டாரு. என் மகன் சுக்ரீவனுக்கு துணையா இரு.",
+   "mood": "emotional",
+   "screen": "Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) placing a hand on young Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail)'s shoulder, a faint image of the vanara prince Sugriva beside them"
+  },
+  {
+   "text": "அப்படி தான் அனுமன், சுக்ரீவனோட மந்திரியா ஆனாரு. ரிஷ்யமுக மலையில தான் ஒரு நாள், அவர் ராமரை சந்திச்சாரு.",
+   "mood": "calm",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) disguised as a young brahmin meeting Rama (dark blue skin, bow on his shoulder, bark garments) and Lakshmana in a forest near a hill"
+  },
+  {
+   "text": "முதல் சந்திப்புலயே ராமர் லட்சுமணன் கிட்ட சொன்னாரு. இவன் பேச்சுல ஒரு தப்பு கூட இல்ல. வேதம் முழுசா படிச்சவன் மட்டும் தான் இப்படி பேச முடியும்.",
+   "mood": "emotional",
+   "screen": "Rama (dark blue skin, bow on his shoulder, bark garments) turning to Lakshmana (fair-skinned young prince, bow, bark garments) with an admiring smile, forest light"
+  },
+  {
+   "text": "ஆனா அந்த சாபம் அப்பவும் இருந்துச்சு. உலகத்தோட பெரிய பலசாலிக்கே, தன் பலம் தெரியல.",
+   "mood": "suspense",
+   "screen": "Close-up of Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) sitting quietly on a rock, looking at his own hands, unaware"
+  },
+  {
+   "text": "சீதையை தேடி தெற்கு நோக்கி போன வானர படை, கடைசியா கடல் கரைக்கு வந்து சேர்ந்துச்சு.",
+   "mood": "calm",
+   "screen": "A vast army of vanaras arriving at a southern seashore at sunset, endless ocean ahead",
+   "chapter": "ஜாம்பவான் நினைவூட்டிய நாள்"
+  },
+  {
+   "text": "முன்னாடி நூறு யோஜனை கடல். அந்த பக்கம் லங்கை. யாராலயும் அதை தாண்ட முடியாதுன்னு எல்லாரும் சோர்ந்து போனாங்க.",
+   "mood": "suspense",
+   "screen": "The endless dark ocean under a stormy sky, a faint golden city on the far horizon, vanaras sitting dejected on the shore"
+  },
+  {
+   "text": "ஒவ்வொருத்தரா சொன்னாங்க. நான் பத்து யோஜனை தாவுவேன். நான் இருபது. நான் ஐம்பது. அங்கதன் சொன்னான், நூறு போவேன், ஆனா திரும்பி வர முடியுமான்னு தெரியல.",
+   "mood": "action",
+   "screen": "Vanara warriors standing one after another on the beach declaring their strength, young prince Angada (vanara prince, gold crown) looking uncertain"
+  },
+  {
+   "text": "அனுமன் மட்டும் ஒரு ஓரமா, அமைதியா உட்கார்ந்திருந்தாரு.",
+   "mood": "emotional",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) sitting alone on a rock at the edge of the beach, looking at the sea, quiet"
+  },
+  {
+   "text": "அப்போ வயசான ஜாம்பவான் அவர் கிட்ட வந்தாரு. அனுமா, எல்லா சாஸ்திரமும் தெரிஞ்சவனே, நீ ஏன் பேசாம இருக்க?",
+   "mood": "calm",
+   "screen": "Jambavan (ancient wise bear king, grey-white fur, long beard, wooden staff, kind eyes) walking slowly with his staff toward Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) on the beach, evening light"
+  },
+  {
+   "text": "ஜாம்பவான் சொன்னாரு. நான் இளமையா இருந்தப்போ, திரிவிக்கிரமர் உலகத்தை அளந்தப்போ, அவரை இருபத்தொரு தடவை சுத்தி வந்தேன். இப்போ எனக்கு வயசாயிடுச்சு.",
+   "mood": "emotional",
+   "screen": "Jambavan (ancient wise bear king, grey-white fur, long beard, wooden staff, kind eyes) looking up at the sky with a nostalgic smile, a faint vision of a giant blue god striding across the heavens"
+  },
+  {
+   "text": "ஜாம்பவான் அனுமனுக்கு அவரோட பிறப்பு கதையையே சொல்ல ஆரம்பிச்சாரு. அஞ்சனை, வாயு, சூரியனை நோக்கி பாஞ்சது, தேவர்களோட வரங்கள்.",
+   "mood": "emotional",
+   "screen": "Jambavan (ancient wise bear king, grey-white fur, long beard, wooden staff, kind eyes) sitting beside Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) telling a story, glowing visions of a flying baby and the sun appearing in the sky above them"
+  },
+  {
+   "text": "நீ வாயுவோட மகன். வேகத்துல உன் அப்பாவுக்கு சமம். இந்த கடல் உனக்கு ஒரு சின்ன பள்ளம் தான்.",
+   "mood": "reveal",
+   "screen": "Close-up of Jambavan (ancient wise bear king, grey-white fur, long beard, wooden staff, kind eyes)'s wise eyes, pointing toward the ocean"
+  },
+  {
+   "text": "ஒவ்வொரு வார்த்தைக்கும், அனுமனோட உடம்பு வளர ஆரம்பிச்சுது. மறந்த சக்தி மெதுவா திரும்பி வந்துச்சு.",
+   "mood": "reveal",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) rising and growing taller on the beach, a golden glow surrounding him, the vanaras staring up in awe"
+  },
+  {
+   "text": "அனுமன் கர்ஜிச்சாரு. நான் லங்கைக்கு போய் சீதையை கண்டுபிடிப்பேன். தேவைப்பட்டா லங்கையையே பெயர்த்துக்கிட்டு வருவேன்.",
+   "mood": "action",
+   "screen": "Close-up of Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) roaring with determination, eyes blazing, wind whipping around him on the beach"
+  },
+  {
+   "text": "வானரங்கள் எல்லாரும் சந்தோஷத்துல கூச்சலிட்டாங்க. ஜாம்பவான் கண்ணுல ஆனந்த கண்ணீர்.",
+   "mood": "emotional",
+   "screen": "Vanaras cheering and jumping on the beach, Jambavan (ancient wise bear king, grey-white fur, long beard, wooden staff, kind eyes) wiping tears of joy, golden evening light"
+  },
+  {
+   "text": "அனுமன் மகேந்திர மலை மேல ஏறினாரு. அவர் கால் வச்ச இடத்துல மலையே அதிர்ந்துச்சு.",
+   "mood": "action",
+   "screen": "Giant Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) standing on a mountain peak by the sea, rocks crumbling under his feet, wind roaring"
+  },
+  {
+   "text": "ராம நாமத்தை சொல்லி, ஒரே பாய்ச்சல். கடலுக்கு மேல, லங்கை நோக்கி.",
+   "mood": "action",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) leaping across the ocean with arms outstretched, clouds parting, the sea far below, wide heroic shot"
+  },
+  {
+   "text": "வழியில கடலுக்கு அடியில இருந்து மைனாக மலை எழுந்து வந்துச்சு. கொஞ்சம் ஓய்வெடுங்கன்னு கேட்டுச்சு. அனுமன் அதை கையால தொட்டு நன்றி சொல்லிட்டு, நிக்காம பறந்தாரு.",
+   "mood": "calm",
+   "screen": "A golden-peaked mountain rising out of the ocean waves, Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) touching its summit gently with one hand as he flies past"
+  },
+  {
+   "text": "அப்புறம் நாகங்களோட தாய் சுரசை. தேவர்கள் அனுப்பின சோதனை. என் வாய்க்குள்ள நுழைஞ்சு தான் போகணும்னு வழியை மறிச்சா.",
+   "mood": "suspense",
+   "screen": "Surasa (a giant serpent-mother rising from the sea with a crowned human face) blocking Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail)'s path over the ocean, stormy clouds"
+  },
+  {
+   "text": "அவ வாயை பெருசாக்க பெருசாக்க, அனுமனும் பெருசானாரு. சட்டுன்னு கட்டை விரல் அளவு சின்னதாகி, உள்ள போய் வெளிய வந்துட்டாரு.",
+   "mood": "action",
+   "screen": "A tiny thumb-sized glowing Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) darting out past the giant serpent-mother, who smiles in surprise, sea spray"
+  },
+  {
+   "text": "சுரசை சிரிச்சு ஆசிர்வாதம் பண்ணினா. பலம் மட்டும் இல்ல, புத்தியும் தான் அனுமனோட ஆயுதம்.",
+   "mood": "reveal",
+   "screen": "Surasa raising her hand in blessing as Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) flies on toward a distant golden island, sunset"
+  },
+  {
+   "text": "நிழலை பிடிச்சு இழுக்கிற சிம்ஹிகைங்கிற அரக்கியையும் ஜெயிச்சு, கடைசியா லங்கை கரையில இறங்கினாரு.",
+   "mood": "action",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) landing on a hill above the golden city of Lanka at dusk, a dark shadow sinking into the sea behind him"
+  },
+  {
+   "text": "குழந்தையா இருக்கும்போது சூரியனை நோக்கி பாஞ்ச அதே குழந்தை. இப்போ ராமருக்காக கடலையே தாண்டுறாரு.",
+   "mood": "emotional",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) flying over the ocean at sunrise, the sun behind him like the one he once leapt for, golden light"
+  },
+  {
+   "text": "இந்த கதையில ஒரு அழகான உண்மை இருக்கு. அனுமனுக்கு சக்தி எப்பவுமே இருந்துச்சு. அதை நினைவுபடுத்த ஒருத்தர் தான் தேவைப்பட்டாரு.",
+   "mood": "reveal",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) landing gently on a hill in Lanka, looking back across the sea with a calm smile",
+   "chapter": "அனுமன் சொல்லும் பாடம்"
+  },
+  {
+   "text": "அந்த பாய்ச்சலுக்கு அப்புறம் நடந்ததெல்லாம் சுந்தர காண்டம். அதனால தான் வீட்டுல சுந்தர காண்டம் படிக்கிறது, இன்னைக்கும் ஒரு பெரிய வழிபாடு.",
+   "mood": "calm",
+   "screen": "A family sitting on the floor of a home shrine reading a book of the Ramayana by an oil lamp, a small Hanuman picture garlanded, evening"
+  },
+  {
+   "text": "சீதையை கண்டுபிடிச்சு திரும்பி வந்தப்போ, ராமர் அனுமனை கட்டி அணைச்சாரு. இதுக்கு மேல உனக்கு கொடுக்க என்கிட்ட எதுவுமே இல்லன்னு சொன்னாரு.",
+   "mood": "emotional",
+   "screen": "Rama (dark blue skin, bow on his shoulder, bark garments) embracing Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) warmly in a forest camp, vanaras watching with joy, golden light"
+  },
+  {
+   "text": "நம்ம எல்லாருக்குள்ளயும் அப்படி ஒரு மறந்த சக்தி இருக்கலாம். ஒரு ஜாம்பவான் வர்ற வரைக்கும், அது தூங்கிக்கிட்டு இருக்கு.",
+   "mood": "emotional",
+   "screen": "A small oil lamp being lit in a dark room, its flame growing brighter, close-up"
+  },
+  {
+   "text": "அதனால தான், அனுமனை கும்பிடுறவங்களுக்கு பயம் போகும்னு நம்புறாங்க. அவர் தைரியத்தோட அடையாளம்.",
+   "mood": "calm",
+   "screen": "Devotees praying before a large idol of Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) in a temple, lamps glowing, peaceful faces"
+  },
+  {
+   "text": "ராமாயண கதை இந்த உலகத்துல சொல்லப்படுற வரைக்கும், நான் இங்கயே இருப்பேன்னு அனுமன் ராமர் கிட்ட வரம் கேட்டாருன்னு உத்தர காண்டம் சொல்லுது. அதனால தான் அவர் சிரஞ்சீவி.",
+   "mood": "reveal",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) kneeling before Rama on a throne, Rama blessing him, a soft golden aura, palace hall"
+  },
+  {
+   "text": "தமிழ்நாட்டுல மார்கழி மாசம், மூல நட்சத்திரத்துல அனுமன் ஜெயந்தி கொண்டாடுறாங்க. நாமக்கல், சுசீந்திரம் கோவில்கள்ல வடைமாலையும் வெண்ணெய் காப்பும் நடக்கும்.",
+   "mood": "calm",
+   "screen": "A tall Anjaneyar idol in an open-air temple adorned with a long vadai garland and butter, devotees at dawn, wide shot"
+  },
+  {
+   "text": "உங்க ஊர்ல எந்த ஆஞ்சநேயர் கோவில் பிரபலம்? கமெண்ட்ல சொல்லுங்க.",
+   "mood": "calm",
+   "screen": "A small village Hanuman shrine under a banyan tree, a lamp and red flowers, evening light"
+  },
+  {
+   "text": "அடுத்த திங்கள், ஜனவரி 4. தசாவதாரம் Part 3. ராமர், பலராமர், கிருஷ்ணர், கல்கி.",
+   "mood": "suspense",
+   "screen": "Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus in his upper hands, serene lotus eyes) on a lotus with four glowing avatar figures behind him: an archer prince, a plough-bearer, a flute player, a rider on a white horse"
+  },
+  {
+   "text": "ஜெய் ஸ்ரீ ராம். ஜெய் ஹனுமான்.",
+   "mood": "emotional",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) kneeling with folded hands, an image of Rama and Sita glowing in his heart, golden light"
+  }
+ ]
+}

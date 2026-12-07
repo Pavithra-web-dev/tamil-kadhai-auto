@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "மகாபாரதம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "குந்தி ஏன் தன் முதல் குழந்தை கர்ணனை ஆத்துல விட்டா?",
+   "mood": "suspense",
+   "screen": "Close-up of young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) with tears, holding a small glowing basket at a misty river at dawn"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அவ ஒரு கல் நெஞ்சக்கார அம்மான்னு. ஆனா கதை வேற.",
+   "mood": "calm",
+   "screen": "An old palm-leaf manuscript beside a lamp, a painting of a basket on a river on the page"
+  },
+  {
+   "text": "குந்தி இளம் பொண்ணா இருந்தப்போ, துர்வாச முனிவருக்கு ஒரு வருஷம் பொறுமையா பணிவிடை செஞ்சா.",
+   "mood": "calm",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) serving food to Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) in a palace chamber by lamplight"
+  },
+  {
+   "text": "சந்தோஷப்பட்ட துர்வாசர் ஒரு மந்திரம் கொடுத்தாரு. எந்த தேவனை நினைச்சாலும், அவர் வந்து ஒரு மகனை தருவாரு.",
+   "mood": "reveal",
+   "screen": "Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) whispering a mantra to young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes), glowing letters swirling around them"
+  },
+  {
+   "text": "மந்திரம் உண்மையான்னு சோதிக்க, ஒரு விடியற்காலை சூரியனை நினைச்சா. சூரிய தேவனே நேர்ல வந்து நின்னாரு.",
+   "mood": "action",
+   "screen": "Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) appearing in a burst of golden light on a palace terrace before a startled young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes)"
+  },
+  {
+   "text": "வந்த தேவன் வெறுங்கையோட திரும்ப முடியாது. குந்திக்கு தங்க கவசத்தோட ஒரு மகன் பிறந்தான்.",
+   "mood": "suspense",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) holding baby Karna (newborn with a tiny shining golden armour on his chest and glowing golden earrings) in a quiet chamber, sunlight on the child"
+  },
+  {
+   "text": "ஆனா அவளுக்கு இன்னும் கல்யாணமே ஆகல. உலகம் என்ன சொல்லும்? வளர்த்த அப்பாவுக்கு என்ன அவமானம்?",
+   "mood": "suspense",
+   "screen": "Close-up of young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes)'s frightened face by lamplight, looking at the closed door"
+  },
+  {
+   "text": "பயமும் பாசமும் சண்டை போட்டுச்சு. மெழுகு பூசின ஒரு பெட்டியில குழந்தையை படுக்க வச்சு, அஸ்வ நதியில விட்டா.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) letting a wax-coated basket drift away on a misty river at dawn"
+  },
+  {
+   "text": "வருணனும் வாயுவும் உன் அப்பா சூரியனும் உன்னை காப்பாத்தட்டும்னு அழுதுக்கிட்டே வேண்டினா.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) kneeling at the riverbank with hands raised to the rising sun, weeping"
+  },
+  {
+   "text": "அந்த பெட்டி கங்கை வழியா போய், ஒரு தேரோட்டி அதிரதன் கையில சேர்ந்துச்சு.",
+   "mood": "calm",
+   "screen": "Adhiratha (kind middle-aged charioteer, simple white dhoti and turban, grey moustache) and Radha (warm village woman, cotton saree, red bindi, loving face) opening the basket on the Ganga bank, golden light on their astonished faces"
+  },
+  {
+   "text": "குழந்தையை கைவிட வச்சது பயம். ஆனா அந்த ரகசியத்தோட வலியை, குந்தி வாழ்நாள் முழுக்க சுமந்தா. முழு கதை channel-ல இருக்கு.",
+   "mood": "reveal",
+   "screen": "An older queen in a white saree standing alone by a river at dusk, looking at the water"
+  }
+ ]
+}

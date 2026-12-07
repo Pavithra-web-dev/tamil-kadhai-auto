@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "ராமாயணம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "இந்த உலகத்தோட பெரிய பலசாலி அனுமன். ஆனா வருஷக்கணக்கா அவருக்கே தன் சக்தி தெரியல. ஏன்?",
+   "mood": "suspense",
+   "screen": "Close-up of Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) sitting quietly on a rock by the sea, looking at his own hands, puzzled"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அவர் பணிவால அப்படி இருந்தாருன்னு. ஆனா உண்மையான காரணம் ஒரு சாபம்.",
+   "mood": "calm",
+   "screen": "An old palm-leaf manuscript beside a brass lamp, a painted vanara on the page, close-up"
+  },
+  {
+   "text": "குழந்தையா இருக்கும்போதே, தேவர்கள் எல்லாரும் அவருக்கு வரம் கொடுத்தாங்க. எந்த ஆயுதமும் அவரை தொடாது.",
+   "mood": "calm",
+   "screen": "Gods in a circle blessing baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) in a glowing cave, warm golden light"
+  },
+  {
+   "text": "பயமே இல்லாத அந்த குட்டி அனுமன், ரிஷிகள் ஆசிரமத்துக்குள்ள புகுந்து விளையாடுவான்.",
+   "mood": "action",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) swinging into a forest hermitage from a tree, startled sages looking up"
+  },
+  {
+   "text": "யாக பாத்திரங்களை தள்ளிவிடுவான். மரவுரி ஆடைகளை கிழிச்சு போடுவான்.",
+   "mood": "action",
+   "screen": "baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura) playfully knocking over pots and scattering bark garments, sages raising their hands"
+  },
+  {
+   "text": "பொறுமை இழந்த பிருகு, அங்கிரஸ் குல ரிஷிகள் ஒரு மென்மையான சாபம் கொடுத்தாங்க.",
+   "mood": "suspense",
+   "screen": "Elderly sages raising their hands together, a soft silver light gathering, forest dusk"
+  },
+  {
+   "text": "எந்த பலத்தை வச்சு நீ எங்களை தொந்தரவு பண்றியோ, அந்த பலம் உனக்கு நினைவுல இருக்காது.",
+   "mood": "reveal",
+   "screen": "A silver mist settling over baby Hanuman (small golden-orange vanara child with bright curious eyes, tiny tail, red waist cloth, soft glowing aura), his face becoming calm and puzzled"
+  },
+  {
+   "text": "யாராவது உன் பெருமையை நினைவுபடுத்தும்போது தான், அது திரும்ப வரும்.",
+   "mood": "suspense",
+   "screen": "Close-up of an old sage's kind face speaking softly by lamplight"
+  },
+  {
+   "text": "வருஷங்கள் கழிச்சு, நூறு யோஜனை கடல் முன்னாடி, வானர படை எல்லாம் தயங்கி நின்னுச்சு.",
+   "mood": "suspense",
+   "screen": "Vanaras sitting dejected on a southern beach at sunset, the endless ocean ahead"
+  },
+  {
+   "text": "அப்போ ஜாம்பவான் அனுமனுக்கு அவர் பிறப்பு கதையை சொன்னாரு. நீ வாயுவோட மகன்!",
+   "mood": "reveal",
+   "screen": "Jambavan (ancient wise bear king, grey-white fur, long beard, wooden staff, kind eyes) speaking to Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) on the beach, a vision of a flying baby and the sun glowing above them"
+  },
+  {
+   "text": "ஒவ்வொரு வார்த்தைக்கும் அனுமன் வளர்ந்தாரு. ஒரே பாய்ச்சல்ல லங்கை.",
+   "mood": "action",
+   "screen": "Giant Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) leaping across the ocean, clouds parting, wide heroic shot"
+  },
+  {
+   "text": "சக்தி எப்பவும் இருந்துச்சு. நினைவுபடுத்த ஒருத்தர் தான் தேவைப்பட்டாரு. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Hanuman (mighty vanara, golden-orange fur, gentle wise face, golden crown and earrings, red cloth, mace, long tail) landing on a hill above Lanka at dusk, looking back across the sea with a calm smile"
+  }
+ ]
+}

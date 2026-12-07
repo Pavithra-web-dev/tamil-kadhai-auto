@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "ராமாயணம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "ராமர் பாலத்துக்கு வானரங்கள் மலைகளையே தூக்கிட்டு வந்தாங்க. ஒரு அணில் கொண்டு வந்தது மணல் மட்டும். ராமர் ஏன் அதுக்காக நின்னாரு?",
+   "mood": "suspense",
+   "screen": "Close-up of a small Indian palm squirrel (grey-brown fur, bushy tail, bright black eyes) on a sea-shore rock with sand on its fur, giant vanaras carrying boulders in the background"
+  },
+  {
+   "text": "இந்த கதை வால்மீகி ராமாயணத்துல இல்ல. ஆனா தலைமுறை தலைமுறையா நம்ம பாட்டிங்க சொல்லிக்கிட்டு வர்ற கதை.",
+   "mood": "calm",
+   "screen": "A grandmother telling a story to children on a village veranda by an oil lamp at night"
+  },
+  {
+   "text": "சீதையை மீட்க, கடற்கரையில இருந்து லங்கைக்கு பாலம் கட்ட ஆரம்பிச்சாங்க. விஸ்வகர்மாவோட மகன் நளன் தலைமையில.",
+   "mood": "calm",
+   "screen": "Vanara engineer Nala directing an army of vanaras placing huge stones into the sea, a long bridge stretching toward the horizon"
+  },
+  {
+   "text": "பெரிய பெரிய பாறைகள், மரங்கள், மலைகள். ராம நாமம் எழுதின கல் கூட மிதந்துச்சுன்னு சொல்லுவாங்க.",
+   "mood": "action",
+   "screen": "Vanaras hurling boulders marked with the name Rama into the sea, the stones floating, splashing waves"
+  },
+  {
+   "text": "அந்த கூட்டத்துக்கு நடுவுல ஒரு சின்ன அணில். கடல்ல முங்கி, மணல்ல புரண்டு, பாலத்து மேல போய் உதறும்.",
+   "mood": "emotional",
+   "screen": "a small Indian palm squirrel (grey-brown fur, bushy tail, bright black eyes) rolling in wet sand on the beach, then shaking sand off on the bridge stones"
+  },
+  {
+   "text": "மறுபடியும் மறுபடியும். நாள் முழுக்க ஓயாம.",
+   "mood": "emotional",
+   "screen": "a small Indian palm squirrel (grey-brown fur, bushy tail, bright black eyes) running back and forth tirelessly between the waves and the bridge, sunset"
+  },
+  {
+   "text": "சில வானரங்கள் சிரிச்சாங்க. இந்த மணல் துகளால என்ன ஆகப் போகுது? வழியில நிக்காதேன்னு ஒதுக்கி விட்டாங்க.",
+   "mood": "action",
+   "screen": "A big vanara laughing and brushing a small Indian palm squirrel (grey-brown fur, bushy tail, bright black eyes) aside while carrying a boulder"
+  },
+  {
+   "text": "இதை பாத்த ராமர், அந்த அணிலை மெதுவா தன் கையில எடுத்தாரு.",
+   "mood": "suspense",
+   "screen": "Rama (dark blue skin, bow on his shoulder, bark garments, gentle smile) kneeling on the beach and gently lifting a small Indian palm squirrel (grey-brown fur, bushy tail, bright black eyes) in his palm"
+  },
+  {
+   "text": "பெரிய கல்லோ சின்ன மணலோ, அன்போட செய்யுற எந்த உதவியும் சின்னது இல்லன்னு சொன்னாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of Rama (dark blue skin, bow on his shoulder, bark garments, gentle smile) smiling tenderly at a small Indian palm squirrel (grey-brown fur, bushy tail, bright black eyes) in his hands, vanaras watching quietly"
+  },
+  {
+   "text": "அன்போட அதன் முதுகுல மூணு விரலால தடவினாரு. அந்த விரல் தடம் தான் இன்னைக்கும் அணில் முதுகுல இருக்கிற மூணு கோடுன்னு சொல்லுவாங்க.",
+   "mood": "reveal",
+   "screen": "Rama (dark blue skin, bow on his shoulder, bark garments, gentle smile)'s three fingers gently stroking the back of a small Indian palm squirrel (grey-brown fur, bushy tail, bright black eyes), three pale stripes glowing on its fur, golden light"
+  },
+  {
+   "text": "அதனால தான் சின்ன உதவியை கூட நாம அணில் பங்குன்னு சொல்றோம். முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "a small Indian palm squirrel (grey-brown fur, bushy tail, bright black eyes) sitting on the finished bridge at sunrise, the long bridge stretching toward Lanka"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "தசாவதாரம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "அப்பாவே அஞ்சு விதமா கொல்ல பாத்தாரு. ஆனா அஞ்சு வயசு பிரகலாதன் ஒரு தடவை கூட பயப்படல. ஏன்?",
+   "mood": "suspense",
+   "screen": "Close-up of Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead) with eyes closed in peaceful prayer while a huge dark shadow of his father looms behind him"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அவனுக்கு ஏதோ மந்திர சக்தி இருந்துச்சுன்னு. ஆனா காரணம் வேற.",
+   "mood": "calm",
+   "screen": "A small oil lamp glowing steadily in a dark stone room, close-up"
+  },
+  {
+   "text": "பிரகலாதன் பிறக்கிறதுக்கு முன்னாடியே, அம்மா கயாது நாரதர் ஆசிரமத்துல தங்கியிருந்தாங்க.",
+   "mood": "calm",
+   "screen": "Kayadhu (gentle asura queen, dark green silk saree, gold jewellery, kind worried eyes) sitting in a peaceful forest hermitage, Narada (sage with a veena on his shoulder, white beard, saffron robes, tilak, serene smile) welcoming her, morning light"
+  },
+  {
+   "text": "நாரதர் சொன்ன நாராயண கதைகளை, வயித்துல இருந்தபோதே அந்த குழந்தை கேட்டுச்சுன்னு பாகவதம் சொல்லுது.",
+   "mood": "emotional",
+   "screen": "Narada (sage with a veena on his shoulder, white beard, saffron robes, tilak, serene smile) playing his veena while Kayadhu (gentle asura queen, dark green silk saree, gold jewellery, kind worried eyes) listens with a hand on her belly, a faint golden glow around her"
+  },
+  {
+   "text": "அதனால தான் அசுர அரண்மனையில பிறந்தாலும், அவன் மனசு முழுக்க நாராயணன் மட்டும் தான் இருந்தான்.",
+   "mood": "calm",
+   "screen": "Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead) drawing a conch and discus in the sand of a grand asura palace garden, guards watching puzzled"
+  },
+  {
+   "text": "ஹிரண்யகசிபு பாம்புகளை விட்டான். மதம் பிடிச்ச யானைகளை அனுப்பினான். விஷம் கொடுத்தான்.",
+   "mood": "action",
+   "screen": "Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead) sitting calmly in meditation while cobras lie coiled harmlessly around him and an elephant halts before him"
+  },
+  {
+   "text": "மலை உச்சியில இருந்து தள்ளினான். நெருப்புக்கு நடுவுல உட்கார வச்சான்.",
+   "mood": "action",
+   "screen": "Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead) sitting serenely inside a ring of flames that do not touch him, a soft blue glow protecting him, night"
+  },
+  {
+   "text": "ஒவ்வொரு தடவையும் அந்த பையன் கண்ணை மூடி நாராயணான்னு சொன்னான். எதுவுமே அவனை தொடல.",
+   "mood": "suspense",
+   "screen": "Close-up of Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead)'s lips chanting, a faint blue image of Vishnu glowing behind him"
+  },
+  {
+   "text": "கடைசியா அப்பா கேட்டான். உனக்கு இந்த தைரியம் எங்கிருந்து வருது?",
+   "mood": "suspense",
+   "screen": "Hiranyakashipu (towering asura king, dark skin, golden crown and armour, burning eyes) leaning down over Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead) in a torch-lit hall, puzzled anger on his face"
+  },
+  {
+   "text": "பிரகலாதன் சொன்னான். உங்களுக்கும் எனக்கும் எல்லாருக்கும் பலம் கொடுக்கிறது அவர் தான். அவர் இல்லாத இடமே இல்ல.",
+   "mood": "reveal",
+   "screen": "Close-up of Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead) looking up at his father with a gentle smile, warm light on his face"
+  },
+  {
+   "text": "பாம்புலயும் யானையிலயும் நெருப்புலயும் கடவுளையே பாக்கிறவனுக்கு, பயப்பட என்ன இருக்கு?",
+   "mood": "reveal",
+   "screen": "Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead) sitting under a tree surrounded by a calm snake, a deer and birds, soft divine light"
+  },
+  {
+   "text": "அந்த நம்பிக்கைக்காக தான், கடவுள் ஒரு தூணை பிளந்துக்கிட்டு வந்தாரு. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "A stone pillar cracking with golden light pouring out, a small boy with folded hands before it"
+  }
+ ]
+}

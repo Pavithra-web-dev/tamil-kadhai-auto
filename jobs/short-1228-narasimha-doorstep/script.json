@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "தசாவதாரம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "நரசிம்மர் ஏன் ஹிரண்யகசிபுவை வாசற்படியில, சாயங்காலத்துல, தன் மடியில வச்சு முடிச்சாரு?",
+   "mood": "suspense",
+   "screen": "Close-up of Narasimha (Vishnu's man-lion avatar: golden lion face with a flowing fiery mane, four powerful arms, deep blue-gold body, yellow silk dhoti, jewelled crown, blazing eyes) seated on a carved palace threshold at twilight, fierce eyes glowing, orange and purple sky behind"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அது சும்மா கோபத்துல நடந்ததுன்னு. ஆனா ஒவ்வொரு விஷயத்துக்கும் ஒரு காரணம் இருக்கு.",
+   "mood": "calm",
+   "screen": "An old palm-leaf manuscript open beside a brass lamp, a lion-faced god painted on the page, close-up"
+  },
+  {
+   "text": "ஹிரண்யகசிபு பிரம்மாகிட்ட கேட்ட வரம் அப்படி. மனுஷனாலயும் சாகக் கூடாது, மிருகத்தாலயும் சாகக் கூடாது.",
+   "mood": "suspense",
+   "screen": "Hiranyakashipu (towering asura king, dark skin, golden crown and armour, burning eyes) kneeling before Brahma (four-faced creator god, golden skin, white beards, seated on a lotus, holding the Vedas and a water pot) in a rocky valley, a cunning smile, golden light between them"
+  },
+  {
+   "text": "வீட்டுக்குள்ளயும் வேண்டாம், வெளியவும் வேண்டாம். பகல்லயும் வேண்டாம், ராத்திரியிலயும் வேண்டாம்.",
+   "mood": "suspense",
+   "screen": "Split painting: a sunlit palace interior on one side, a moonlit courtyard on the other, a golden chain across both"
+  },
+  {
+   "text": "பூமியிலயும் வேண்டாம், ஆகாயத்துலயும் வேண்டாம். எந்த ஆயுதத்தாலயும் வேண்டாம்.",
+   "mood": "action",
+   "screen": "Swords and spears lying powerless under a glowing golden shield of light, earth below and sky above"
+  },
+  {
+   "text": "இப்படி சாவுக்கு இருக்கிற ஒவ்வொரு வழியையும் அடைச்சிட்டேன்னு, அவன் சிரிச்சான்.",
+   "mood": "suspense",
+   "screen": "Close-up of Hiranyakashipu (towering asura king, dark skin, golden crown and armour, burning eyes) laughing arrogantly on a golden throne, torches flickering"
+  },
+  {
+   "text": "தன்னை யாராலயும் தொட முடியாதுன்னு நம்பி, தன் சொந்த மகன் பிரகலாதனையே கொல்ல பாத்தான்.",
+   "mood": "action",
+   "screen": "Hiranyakashipu (towering asura king, dark skin, golden crown and armour, burning eyes) towering furiously over Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead), who stands calmly with folded hands in a torch-lit hall"
+  },
+  {
+   "text": "அப்போ தூணை பிளந்துக்கிட்டு வந்தாரு நரசிம்மர். பாதி மனுஷன், பாதி சிங்கம். மனுஷனும் இல்ல, மிருகமும் இல்ல.",
+   "mood": "reveal",
+   "screen": "Narasimha (Vishnu's man-lion avatar: golden lion face with a flowing fiery mane, four powerful arms, deep blue-gold body, yellow silk dhoti, jewelled crown, blazing eyes) bursting out of a shattered stone pillar in a storm of golden light"
+  },
+  {
+   "text": "அவனை வாசற்படிக்கு கொண்டு போனாரு. வாசற்படி, உள்ளயும் இல்ல, வெளியயும் இல்ல.",
+   "mood": "reveal",
+   "screen": "Narasimha (Vishnu's man-lion avatar: golden lion face with a flowing fiery mane, four powerful arms, deep blue-gold body, yellow silk dhoti, jewelled crown, blazing eyes) striding toward a grand palace doorway with the twilight sky beyond, back view"
+  },
+  {
+   "text": "நேரம் அந்தி. பகலும் இல்ல, ராத்திரியும் இல்ல. மடி, பூமியும் இல்ல, ஆகாயமும் இல்ல.",
+   "mood": "suspense",
+   "screen": "Silhouette of Narasimha (Vishnu's man-lion avatar: golden lion face with a flowing fiery mane, four powerful arms, deep blue-gold body, yellow silk dhoti, jewelled crown, blazing eyes) seated on the threshold against a half-sunset, half-night sky, the asura king across his lap, no detail"
+  },
+  {
+   "text": "ஆயுதம் இல்ல, தன் நகங்கள் மட்டும். பிரம்மாவோட வரத்துல ஒரு வார்த்தை கூட மீறப்படல.",
+   "mood": "reveal",
+   "screen": "Close-up of Narasimha (Vishnu's man-lion avatar: golden lion face with a flowing fiery mane, four powerful arms, deep blue-gold body, yellow silk dhoti, jewelled crown, blazing eyes)'s raised hand with glowing golden claws against the twilight sky, sparks, no injury shown"
+  },
+  {
+   "text": "ஒரு பக்தனுக்காக, கடவுள் அந்த வரத்துக்குள்ளயே ஒரு வழி கண்டுபிடிச்சாரு. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Narasimha (Vishnu's man-lion avatar: golden lion face with a flowing fiery mane, four powerful arms, deep blue-gold body, yellow silk dhoti, jewelled crown, blazing eyes) gently blessing Prahlada (five-year-old boy, calm smiling face, saffron dhoti, tulasi bead necklace, Vaishnava namam on his forehead) with his hand on the boy's head, soft golden light"
+  }
+ ]
+}

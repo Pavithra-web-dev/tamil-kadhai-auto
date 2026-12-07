@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "மகாபாரதம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "கிருஷ்ணர் சிம்மாசனத்தை கொடுத்தாரு. குந்தி நீ என் மகன்னு சொன்னா. அப்பவும் கர்ணன் ஏன் துரியோதனனை விட்டு போகல?",
+   "mood": "suspense",
+   "screen": "Close-up of Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) standing firm at sunset, a crown offered in the foreground, his face resolute"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அவனுக்கு பாண்டவர்கள் மேல பொறாமைன்னு. ஆனா உண்மையான காரணம் ஒரு நாள்ல ஆரம்பிச்சுது.",
+   "mood": "calm",
+   "screen": "A grand empty arena with royal pavilions and banners in the morning light, wide shot"
+  },
+  {
+   "text": "அஸ்தினாபுர அரங்கம். அர்ஜுனனுக்கு சமமா வித்தை காட்டினான் கர்ணன்.",
+   "mood": "action",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) drawing his bow in a packed arena, arrows flying, crowd rising in amazement"
+  },
+  {
+   "text": "கிருபாச்சாரியார் கேட்டாரு. நீ எந்த குலம்? யாரோட மகன்? அரங்கமே அமைதியாச்சு.",
+   "mood": "suspense",
+   "screen": "An elderly teacher in white raising his hand before Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings), who lowers his head, silent crowd"
+  },
+  {
+   "text": "தேரோட்டி மகன்னு எல்லாரும் கேலி பண்ணும்போது, துரியோதனன் மட்டும் எழுந்து நின்னான்.",
+   "mood": "emotional",
+   "screen": "Duryodhana (proud Kaurava prince, golden crown, maroon and gold silk, a mace on his shoulder) rising from his seat in the royal pavilion, pointing toward Karna, determined face"
+  },
+  {
+   "text": "அங்கயே அவனை அங்க தேசத்து ராஜா ஆக்கினான். பதிலுக்கு நான் கேக்குறது உன் நட்பு மட்டும் தான்னு சொன்னான்.",
+   "mood": "reveal",
+   "screen": "Duryodhana (proud Kaurava prince, golden crown, maroon and gold silk, a mace on his shoulder) placing a golden crown on Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings)'s head in the arena, the two clasping arms"
+  },
+  {
+   "text": "வருஷங்கள் கழிச்சு, போருக்கு முன்னாடி கிருஷ்ணர் சொன்னாரு. நீ குந்தியோட முதல் மகன். சிம்மாசனம் உனக்கு தான்.",
+   "mood": "suspense",
+   "screen": "Krishna (dark blue skin, peacock feather in his crown, yellow silk, gentle smile) speaking softly to Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) beside a chariot at dusk, Karna's face frozen in shock"
+  },
+  {
+   "text": "கர்ணன் சொன்னான். துரியோதனன் என்னை நம்பி தான் இந்த போரையே ஆரம்பிச்சான். இப்போ விட்டா அது துரோகம்.",
+   "mood": "reveal",
+   "screen": "Close-up of Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) shaking his head slowly, war banners far behind him"
+  },
+  {
+   "text": "அதோட, என்னை வளர்த்த அதிரதனையும் ராதையையும், நான் எப்படி மறக்க முடியும்?",
+   "mood": "emotional",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) remembering Adhiratha (kind middle-aged charioteer, simple white dhoti and turban, grey moustache) and Radha (warm village woman, cotton saree, red bindi, loving face) in their humble home, a warm glowing memory image"
+  },
+  {
+   "text": "தமிழ்ல இதுக்கு ஒரு வார்த்தை இருக்கு. செஞ்சோற்றுக் கடன். உண்ட சோற்றுக்கு கடைசி வரை நன்றி.",
+   "mood": "reveal",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) and Duryodhana (proud Kaurava prince, golden crown, maroon and gold silk, a mace on his shoulder) sharing a meal on banana leaves in a palace hall, lamp light, warm friendship"
+  },
+  {
+   "text": "அதனால தான், நட்புக்கு உதாரணம்னா இன்னைக்கும் கர்ணன் பேரு தான் வருது. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) standing beside Duryodhana (proud Kaurava prince, golden crown, maroon and gold silk, a mace on his shoulder) on a hill at sunset, both looking at the horizon, golden light"
+  }
+ ]
+}

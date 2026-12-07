@@ -1,0 +1,528 @@
+{
+ "format": "long",
+ "series": "மகாபாரதம் • கர்ணன்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "கர்ணன் தான் பாண்டவர்களிலேயே மூத்தவன். ஆனா போர் நெருங்குற வரைக்கும், அது அவனுக்கே தெரியாது.",
+   "mood": "reveal",
+   "screen": "Thumbnail close-up of young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) with tears on her cheeks, holding a small glowing wooden basket to her chest, bright golden sunrise rim light on her face, the lower left of the frame a dark empty river",
+   "chapter": "ஆற்றில் மிதந்த பெட்டி"
+  },
+  {
+   "text": "ஒரு விடியற்காலை. ஒரு இளம் இளவரசி, ஆத்தங்கரையில தனியா நிக்கிறா. கையில ஒரு பெட்டி.",
+   "mood": "suspense",
+   "screen": "Wide shot of young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) standing alone on a misty riverbank at dawn, holding a small wooden basket, reeds and still water"
+  },
+  {
+   "text": "அந்த பெட்டிக்குள்ள, அப்போ தான் பிறந்த ஒரு குழந்தை. அந்த குழந்தையோட நெஞ்சுல, தங்க கவசம்.",
+   "mood": "suspense",
+   "screen": "Close-up inside a wax-coated basket lined with soft cloth: baby Karna (newborn with a tiny shining golden armour on his chest and glowing golden earrings) sleeping, the armour glowing softly"
+  },
+  {
+   "text": "கண்ணீரோட அந்த பெட்டியை தண்ணில விட்டா. ஆறு அதை மெதுவா இழுத்துக்கிட்டு போச்சு.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) kneeling at the water's edge letting the basket go, the basket drifting away on the slow current, golden mist"
+  },
+  {
+   "text": "அந்த இளவரசி தான் குந்தி. அந்த குழந்தை தான் கர்ணன்.",
+   "mood": "reveal",
+   "screen": "The small basket floating far away into the rising sun on a wide river, wide cinematic shot"
+  },
+  {
+   "text": "ஒரு அம்மா ஏன் தன் முதல் குழந்தையை ஆத்துல விட்டா? அந்த ரகசியம் தான், மகாபாரதத்தோட மிகப்பெரிய ரகசியம்.",
+   "mood": "suspense",
+   "screen": "Close-up of young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes)'s face hidden behind her hands, shoulders shaking, dawn light behind her"
+  },
+  {
+   "text": "இந்த வீடியோவில, கர்ணனோட பிறப்பு ரகசியத்தை வியாசர் மகாபாரதப்படி முழுசா பாக்கப் போறோம்.",
+   "mood": "calm",
+   "screen": "An old sage writing on palm leaves by an oil lamp, a painted image of a golden-armoured warrior on the open page"
+  },
+  {
+   "text": "ஒரு முனிவர் கொடுத்த மந்திரம், ஒரு சோதனை, ஒரு பெட்டி, வாழ்நாள் முழுக்க காத்த ஒரு ரகசியம்.",
+   "mood": "calm",
+   "screen": "Four glowing temple-mural panels in a row: a fierce sage, the rising sun, a floating basket, a weeping queen, warm lamp light"
+  },
+  {
+   "text": "குந்தியோட உண்மையான பெயர் பிருதை. யாதவ குல ராஜா சூரசேனனோட மகள்.",
+   "mood": "calm",
+   "screen": "A little princess (about six years old, pink silk, jasmine in her hair) playing in a Yadava palace garden, a kind king watching",
+   "chapter": "பிருதை என்ற இளவரசி"
+  },
+  {
+   "text": "அவங்க அண்ணன் வசுதேவர். அதாவது, கிருஷ்ணரோட அப்பா. குந்தி கிருஷ்ணருக்கு அத்தை.",
+   "mood": "reveal",
+   "screen": "A family painting in a palace hall: a young prince Vasudeva holding his little sister's hand, a faint glowing image of baby Krishna above them"
+  },
+  {
+   "text": "சூரசேனனோட நண்பர் குந்திபோஜனுக்கு குழந்தை இல்ல. என் முதல் குழந்தையை உனக்கு தரேன்னு சூரசேனன் வாக்கு கொடுத்திருந்தாரு.",
+   "mood": "calm",
+   "screen": "Two kings clasping hands in friendship before a sacred fire, courtiers watching, warm light"
+  },
+  {
+   "text": "அந்த வாக்குப்படி, சின்ன பிருதை குந்திபோஜன் அரண்மனைக்கு வளர்ப்பு மகளா போனா. அங்க தான் அவளுக்கு குந்தின்னு பேர் வந்துச்சு.",
+   "mood": "emotional",
+   "screen": "A little princess in a palanquin looking back with wet eyes at her parents waving from a palace gate, dusty road, evening light"
+  },
+  {
+   "text": "சின்ன வயசுலயே, சொந்த அப்பா அம்மாவை விட்டு வந்த ஒரு பொண்ணு. இதை ஞாபகம் வச்சுக்கோங்க. பின்னாடி இது ரொம்ப முக்கியம்.",
+   "mood": "suspense",
+   "screen": "A small girl sitting alone by a palace window at night, looking at the moon, a single lamp beside her"
+  },
+  {
+   "text": "அவ வளர்ந்து பெரிய பொண்ணானா. குந்திபோஜன் அரண்மனையில, வர்ற விருந்தாளிகளை கவனிக்கிற பொறுப்பு குந்திக்கு கொடுத்தாங்க.",
+   "mood": "calm",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) arranging flowers and plates of fruit for guests in a palace hall, servants around her, morning light"
+  },
+  {
+   "text": "அப்போ ஒரு நாள், அரண்மனை வாசல்ல வந்து நின்னாரு, உலகமே பயப்படுற ஒரு முனிவர்.",
+   "mood": "suspense",
+   "screen": "A tall shadow of a sage with wild hair and a staff falling across the palace doorway, guards stepping back, dramatic backlight"
+  },
+  {
+   "text": "துர்வாசர்.",
+   "mood": "reveal",
+   "screen": "Close-up of Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) standing at the palace gate, eyes blazing, wind blowing his hair"
+  },
+  {
+   "text": "துர்வாசர் கோபத்துக்கு பேர் போனவர். சின்ன தப்பு நடந்தா கூட சாபம் கொடுத்துடுவாருன்னு எல்லாருக்கும் தெரியும்.",
+   "mood": "suspense",
+   "screen": "Courtiers and the king bowing nervously before Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) in the throne hall, tense silence",
+   "chapter": "துர்வாசரின் மந்திரம்"
+  },
+  {
+   "text": "நான் இங்க தங்கப் போறேன். என் விருப்பப்படி போவேன், வருவேன். யாரும் என்னை கோபப்படுத்தக் கூடாதுன்னு சொன்னாரு.",
+   "mood": "action",
+   "screen": "Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) pointing his staff while speaking sternly, the king nodding anxiously, low angle"
+  },
+  {
+   "text": "குந்திபோஜன் தன் மகளை கூப்பிட்டு சொன்னாரு. மகளே, நம்ம குலத்தோட மானம் இப்போ உன் கையில.",
+   "mood": "emotional",
+   "screen": "The king placing his hands on young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes)'s head in a quiet chamber, worried face, lamp light"
+  },
+  {
+   "text": "சில நேரம் நடு ராத்திரியில வருவாரு. சில நேரம் விடியற்காலையில. சாப்பாடு உடனே வேணும்னு கேப்பாரு.",
+   "mood": "action",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) carrying a tray of food through a dark corridor at midnight by lamplight, hurrying"
+  },
+  {
+   "text": "சில நேரம் சாப்பாட்டை தொடாமலே போயிடுவாரு. ஆனா குந்தி ஒரு தடவை கூட முகம் சுளிக்கல. ஒரு வருஷம் முழுக்க பொறுமையா பணிவிடை செஞ்சா.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) patiently serving Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes), who sits on a deer skin with closed eyes, an untouched plate before him"
+  },
+  {
+   "text": "ஒரு தெய்வத்துக்கு செய்யுற மாதிரி மனசார செஞ்சா. துர்வாசர் கோபப்பட, ஒரு சின்ன காரணம் கூட அவருக்கு கிடைக்கல.",
+   "mood": "calm",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) lighting lamps and laying fresh flowers at the sage's seat at dawn, Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) watching silently from the doorway"
+  },
+  {
+   "text": "போகும்போது துர்வாசர் மனசார சொன்னாரு. மகளே, உன் பொறுமைக்கு உனக்கு ஒரு மந்திரம் தரேன்.",
+   "mood": "calm",
+   "screen": "Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) smiling for the first time, raising his hand in blessing over young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes), soft golden light"
+  },
+  {
+   "text": "இந்த மந்திரத்தால நீ எந்த தேவனை நினைக்கிறியோ, அவர் உன் முன்னாடி வருவாரு. அவர் அருளால உனக்கு ஒரு மகன் பிறப்பான்.",
+   "mood": "reveal",
+   "screen": "Close-up of Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) whispering a mantra into young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes)'s ear, glowing Sanskrit letters swirling around them"
+  },
+  {
+   "text": "ஏன் இந்த மந்திரத்தை கொடுத்தாரு? பின்னாடி அவ கணவருக்கு வரப்போற துயரத்தை, அவர் தவ சக்தியால முன்னாடியே பாத்தாருன்னு மகாபாரதம் சொல்லுது.",
+   "mood": "suspense",
+   "screen": "Durvasa (fierce old sage, wild white matted hair, ash stripes on his forehead, rudraksha beads, intense eyes, saffron robes) walking away into a misty forest, looking back once with knowing eyes"
+  },
+  {
+   "text": "ஆனா அந்த நேரத்துல குந்தி ஒரு இளம் பொண்ணு. கல்யாணம் கூட ஆகல. அந்த மந்திரம் உண்மையா வேலை செய்யுமான்னு அவளுக்கு ஒரு ஆர்வம்.",
+   "mood": "calm",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) sitting on her bed at night, thinking, a curious half-smile, moonlight through the window"
+  },
+  {
+   "text": "அந்த சின்ன ஆர்வம் தான், அவ வாழ்க்கையையே மாத்தப் போகுது.",
+   "mood": "suspense",
+   "screen": "Close-up of a small oil lamp flame flickering wildly in a dark room"
+  },
+  {
+   "text": "ஒரு நாள் விடியற்காலை. அரண்மனை மாடியில நின்னு, கிழக்கே உதிக்கிற சூரியனை பாத்தா குந்தி.",
+   "mood": "calm",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) standing on a palace terrace at dawn, looking at the huge red rising sun, back view, wide shot",
+   "chapter": "விடியலில் வந்த சூரியன்"
+  },
+  {
+   "text": "அந்த சிவப்பு வட்டம் எவ்வளவு அழகா இருக்கு. இந்த மந்திரத்தை ஒரு தடவை சொல்லிப் பாக்கலாமேன்னு நினைச்சா.",
+   "mood": "emotional",
+   "screen": "Close-up of young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes)'s face glowing in the red dawn light, eyes wide with wonder"
+  },
+  {
+   "text": "கண்ணை மூடி, மந்திரத்தை சொல்லி, சூரிய தேவனை மனசுல நினைச்சா.",
+   "mood": "suspense",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) with eyes closed and palms joined toward the sun, her braid moving in the wind, golden light"
+  },
+  {
+   "text": "அடுத்த நொடி, அந்த அறை முழுக்க தங்க ஒளி. சூரிய தேவனே அவ முன்னாடி நின்னாரு.",
+   "mood": "reveal",
+   "screen": "Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) appearing on the terrace in a blinding burst of golden light, young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) shielding her eyes, wide shot"
+  },
+  {
+   "text": "வியாசர் சொல்றாரு, சூரியன் தன்னை ரெண்டா பிரிச்சாரு. ஒரு பகுதி வானத்துல ஒளி வீசிக்கிட்டே இருந்துச்சு. இன்னொரு பகுதி, குந்தி முன்னாடி வந்து நின்னுச்சு.",
+   "mood": "suspense",
+   "screen": "The sun still blazing in the sky while a second radiant figure of Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) stands on the palace terrace before young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes), two sources of golden light"
+  },
+  {
+   "text": "குந்தி நடுங்கிட்டா. சுவாமி, நான் சும்மா சோதிச்சு பாத்தேன். தயவு செஞ்சு திரும்பி போயிடுங்கன்னு கெஞ்சினா.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) kneeling and pleading with folded hands before Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour), frightened face, close-up"
+  },
+  {
+   "text": "சூரியன் சொன்னாரு. மந்திரத்தால கூப்பிட்டா, நான் வெறுங்கையோட திரும்ப முடியாது. அது துர்வாசரோட வாக்கை பொய்யாக்கிடும்.",
+   "mood": "suspense",
+   "screen": "Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) speaking gently but firmly, his halo glowing behind him, medium shot"
+  },
+  {
+   "text": "நான் ஒரு கன்னிப் பொண்ணு. என் அப்பா அம்மாவோட மானம் என்ன ஆகும்னு குந்தி அழுதா.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) weeping, her face in her hands, the golden light of Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) around her"
+  },
+  {
+   "text": "சூரியன் வாக்கு கொடுத்தாரு. உனக்கு எந்த களங்கமும் வராது. உனக்கு பிறக்கும் மகன், என் கவசத்தோடயும் குண்டலத்தோடயும் பிறப்பான்.",
+   "mood": "reveal",
+   "screen": "Surya (radiant sun god, golden skin, blazing halo of sunrays, golden crown and armour) raising his palm in blessing, a golden armour and a pair of earrings glowing in the air between them"
+  },
+  {
+   "text": "தெய்வ அருளால, குந்திக்கு ஒரு மகன் பிறந்தான். சூரியனை போலவே ஒளி வீசுற குழந்தை.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) holding baby Karna (newborn with a tiny shining golden armour on his chest and glowing golden earrings) in a quiet chamber, sunlight streaming through the window onto the child"
+  },
+  {
+   "text": "அவன் நெஞ்சுல உடம்போட ஒட்டின தங்க கவசம். காதுல மின்னுற தங்க குண்டலம். அமிர்தத்துல இருந்து வந்த குண்டலம்னு வியாசர் சொல்றாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of baby Karna (newborn with a tiny shining golden armour on his chest and glowing golden earrings)'s tiny hand on the glowing armour, the earrings shining like small suns"
+  },
+  {
+   "text": "ஆனா அந்த சந்தோஷம் ஒரு நிமிஷம் கூட நிக்கல. ஏன்னா குந்திக்கு இன்னும் கல்யாணமே ஆகல.",
+   "mood": "suspense",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) looking anxiously at the closed chamber door while holding the baby, footsteps' shadows under the door"
+  },
+  {
+   "text": "குந்தி யோசிச்சா. இந்த உலகம் என்னை என்ன சொல்லும்? என்னை வளர்த்த அப்பாவுக்கு என்ன அவமானம்?",
+   "mood": "suspense",
+   "screen": "Close-up of young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes)'s troubled face by lamplight, the sleeping baby in her arms",
+   "chapter": "அஸ்வ நதியில் ஒரு பெட்டி"
+  },
+  {
+   "text": "பயமும் பாசமும் அவளுக்குள்ள சண்டை போட்டுச்சு. கடைசியில பயம் ஜெயிச்சுது.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) sitting on the floor with the baby, half her face in warm lamp light and half in shadow"
+  },
+  {
+   "text": "ஒரு நம்பிக்கையான தாதியோட உதவியோட, ஒரு பெட்டியை தயார் பண்ணா. தண்ணி உள்ள போகாம மெழுகு பூசின பெட்டி.",
+   "mood": "calm",
+   "screen": "An old loyal nurse coating a wooden basket with wax by a lamp at night, the young princess watching with tears"
+  },
+  {
+   "text": "அதுல மெத்தை விரிச்சு, குழந்தையை மெதுவா படுக்க வச்சா. கடைசியா ஒரு தடவை முத்தம் கொடுத்தா.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) kissing the forehead of baby Karna (newborn with a tiny shining golden armour on his chest and glowing golden earrings) as she lays him in the soft-lined basket, close-up"
+  },
+  {
+   "text": "ராத்திரியோட ராத்திரியா, அஸ்வ நதி கரைக்கு போனா. அங்க நின்னு அழுதுக்கிட்டே சொன்னா.",
+   "mood": "suspense",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) and the old nurse walking through dark reeds to a moonlit river, carrying the basket"
+  },
+  {
+   "text": "என் மகனே, தண்ணில இருக்கிற வருணனும், காத்துல இருக்கிற வாயுவும், ஆகாயத்துல இருக்கிற உன் அப்பா சூரியனும் உன்னை காப்பாத்தட்டும்.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) lifting the basket toward the sky in prayer at the river's edge, first light of dawn on the horizon"
+  },
+  {
+   "text": "இந்த கவசத்தோட உன்னை எங்க பாத்தாலும், நான் உன்னை அடையாளம் கண்டுபிடிப்பேன்.",
+   "mood": "reveal",
+   "screen": "Close-up of young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes)'s tearful eyes looking down at the glowing armour of the baby"
+  },
+  {
+   "text": "பெட்டியை தண்ணில விட்டா. அது மிதந்து மிதந்து கண்ணுக்கு தெரியாம போச்சு.",
+   "mood": "suspense",
+   "screen": "The basket drifting away on a misty river at dawn, growing smaller, wide shot"
+  },
+  {
+   "text": "அஸ்வ நதியிலிருந்து சர்மண்வதி. சர்மண்வதியிலிருந்து யமுனை. யமுனையிலிருந்து கங்கை.",
+   "mood": "action",
+   "screen": "Montage-style painting of a tiny basket travelling through three rivers: rocky hills, a wide blue river, then the great Ganga with temples on its bank"
+  },
+  {
+   "text": "அந்த பெட்டி கங்கையில மிதந்து, அங்க தேசத்துல சம்பா நகரம் பக்கம் வந்து சேர்ந்துச்சு.",
+   "mood": "calm",
+   "screen": "The basket gently reaching the steps of a riverside town with small temples and boats, morning light"
+  },
+  {
+   "text": "குந்தி அரண்மனைக்கு திரும்பினா. யாருக்கும் எதுவும் சொல்லல. அந்த ரகசியத்தை தன் நெஞ்சுக்குள்ளயே புதைச்சா.",
+   "mood": "emotional",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) walking back alone through the palace gate at sunrise, face blank with grief"
+  },
+  {
+   "text": "கங்கை கரையில, அதிரதன்ங்கிற ஒரு தேரோட்டி, தன் மனைவி ராதையோட நின்னுக்கிட்டு இருந்தாரு.",
+   "mood": "calm",
+   "screen": "Adhiratha (kind middle-aged charioteer, simple white dhoti and turban, grey moustache) and Radha (warm village woman, cotton saree, red bindi, loving face) standing on the Ganga bank at morning, a chariot and horses behind them",
+   "chapter": "ராதேயன் ஆன வசுசேனன்"
+  },
+  {
+   "text": "ரெண்டு பேருக்கும் ரொம்ப வருஷமா குழந்தை இல்ல. அந்த ஏக்கம் அவங்க முகத்துல தெரியும்.",
+   "mood": "emotional",
+   "screen": "Close-up of Radha (warm village woman, cotton saree, red bindi, loving face) looking wistfully at village children playing by the river"
+  },
+  {
+   "text": "அப்போ தண்ணில ஒரு பெட்டி மிதந்து வர்றதை பாத்தாங்க. அதிரதன் ஓடி போய், அதை கரைக்கு இழுத்தாரு.",
+   "mood": "action",
+   "screen": "Adhiratha (kind middle-aged charioteer, simple white dhoti and turban, grey moustache) wading into the river and pulling the basket to the shore, splashing water"
+  },
+  {
+   "text": "பெட்டியை திறந்தா, உள்ள காலை சூரியன் மாதிரி ஒளி வீசுற ஒரு குழந்தை. தங்க கவசம், தங்க குண்டலம்.",
+   "mood": "reveal",
+   "screen": "Adhiratha (kind middle-aged charioteer, simple white dhoti and turban, grey moustache) and Radha (warm village woman, cotton saree, red bindi, loving face) opening the basket, golden light from baby Karna (newborn with a tiny shining golden armour on his chest and glowing golden earrings) shining on their astonished faces"
+  },
+  {
+   "text": "ராதை அந்த குழந்தையை நெஞ்சோட அணைச்சுக்கிட்டாங்க. தெய்வமே நமக்கு கொடுத்த பிள்ளைன்னு அழுதாங்க.",
+   "mood": "emotional",
+   "screen": "Radha (warm village woman, cotton saree, red bindi, loving face) hugging the baby tightly with tears of joy, Adhiratha (kind middle-aged charioteer, simple white dhoti and turban, grey moustache) smiling beside her, soft sunlight"
+  },
+  {
+   "text": "பிறக்கும்போதே செல்வத்தோட, அதாவது கவசத்தோட வந்ததால, வசுசேனன்னு பேர் வச்சாங்க.",
+   "mood": "calm",
+   "screen": "A simple naming ceremony in a small village home, a lamp, rice and flowers, the baby in a cradle, neighbours smiling"
+  },
+  {
+   "text": "ராதை வளர்த்ததால, எல்லாரும் ராதேயன்னு கூப்பிட்டாங்க. கர்ணனுக்கு கடைசி வரை பிடிச்ச பேரு அது தான்.",
+   "mood": "emotional",
+   "screen": "A young boy with golden earrings and armour helping Radha (warm village woman, cotton saree, red bindi, loving face) carry water, laughing, village lane"
+  },
+  {
+   "text": "அதிரதன், அஸ்தினாபுரத்து ராஜா திருதராஷ்டிரனோட நண்பர்னு மகாபாரதம் சொல்லுது. அதனால தான் பின்னாடி இந்த பையனுக்கு அஸ்தினாபுரத்து கதவு திறந்துச்சு.",
+   "mood": "calm",
+   "screen": "Adhiratha (kind middle-aged charioteer, simple white dhoti and turban, grey moustache) driving a royal chariot toward the gates of a great city with the boy beside him, morning light"
+  },
+  {
+   "text": "இன்னொரு பக்கம், குந்தி சுயம்வரத்துல அஸ்தினாபுரத்து ராஜா பாண்டுவை கணவரா தேர்ந்தெடுத்தா.",
+   "mood": "calm",
+   "screen": "young Kunti (teenage princess, fair, long black braid with jasmine, simple pink silk saree, gold bangles, gentle frightened eyes) placing a flower garland on King Pandu (pale-skinned noble king, golden crown, white silk) in a grand swayamvara hall"
+  },
+  {
+   "text": "பின்னாடி பாண்டுவுக்கு ஒரு ரிஷியோட சாபம் வந்துச்சு. அவரால குழந்தை பெற முடியாத நிலை. அப்போ தான் துர்வாசர் மந்திரம் மறுபடியும் வேலைக்கு வந்துச்சு.",
+   "mood": "suspense",
+   "screen": "King Pandu sitting sorrowfully in a forest hermitage, his crown set aside, mist among the trees"
+  },
+  {
+   "text": "தர்மதேவனால யுதிஷ்டிரன், வாயுவால பீமன், இந்திரனால அர்ஜுனன். மாத்ரி அஸ்வினி தேவர்களை கூப்பிட்டு நகுலன், சகாதேவன்.",
+   "mood": "calm",
+   "screen": "Five small princes playing together in a forest hermitage, two queens watching lovingly, golden afternoon light"
+  },
+  {
+   "text": "அஞ்சு பாண்டவர்கள். ஆனா அவங்க எல்லாருக்கும் மூத்தவன், சம்பாவுல ஒரு தேரோட்டி வீட்டுல வளர்ந்துக்கிட்டு இருந்தான்.",
+   "mood": "reveal",
+   "screen": "A teenage Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) grooming chariot horses alone at sunset outside a humble house, looking at the sky"
+  },
+  {
+   "text": "வசுசேனன் வளர்ந்தான். வில்வித்தையில அவனுக்கு அசாத்திய ஆர்வம். அஸ்தினாபுரம் போய், இளவரசர்களோட சேர்ந்து துரோணர் கிட்ட கத்துக்கிட்டான்னு மகாபாரதம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Young Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) practising archery at the edge of a training ground while princes train in the distance under a stern teacher",
+   "chapter": "அரங்கத்தில் ஒரு அம்மா"
+  },
+  {
+   "text": "அப்புறம் பிரம்மாஸ்திரம் கத்துக்க, பரசுராமர் கிட்ட போனான். அந்த கதையும், அங்க வந்த சாபமும், இன்னொரு நாள் தனி வீடியோ.",
+   "mood": "suspense",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) bowing before an old sage-warrior with an axe in a mountain hermitage, misty peaks"
+  },
+  {
+   "text": "ஒரு நாள், அஸ்தினாபுரத்துல இளவரசர்களோட வித்தையை காட்டுற ஒரு பெரிய அரங்கம். அர்ஜுனன் எல்லாரையும் மயக்கினான்.",
+   "mood": "action",
+   "screen": "Arjuna (young fair warrior prince, white and gold armour, bow Gandiva, focused eyes) shooting arrows in a grand arena packed with spectators, royal pavilions with banners, bright daylight"
+  },
+  {
+   "text": "அப்போ அரங்க வாசல்ல, இடி மாதிரி ஒரு கைதட்டல் சத்தம். கவசமும் குண்டலமும் மின்ன, ஒரு இளைஞன் உள்ள நுழைஞ்சான்.",
+   "mood": "action",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) striding into the arena through a great gate, sunlight blazing on his golden armour, crowd turning to look"
+  },
+  {
+   "text": "அர்ஜுனா, நீ செஞ்சது எல்லாத்தையும் நானும் செய்வேன்னு சொல்லி, அதே மாதிரி செஞ்சு காட்டினான். அரங்கமே அதிர்ந்துச்சு.",
+   "mood": "reveal",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) drawing his bow in the arena, arrows flying in a perfect arc, the crowd rising in amazement"
+  },
+  {
+   "text": "அப்போ அரச மகளிர் இருக்கிற மேடையில, ஒரு ராணி அவனை பாத்தா. அந்த கவசம். அந்த குண்டலம்.",
+   "mood": "suspense",
+   "screen": "Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) in the royal ladies' pavilion staring at the arena, her hand on her chest, close-up"
+  },
+  {
+   "text": "குந்திக்கு புரிஞ்சுது. இது என் மகன். அந்த நொடியே அவ மயங்கி விழுந்தா.",
+   "mood": "reveal",
+   "screen": "Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) fainting into the arms of a maid in the pavilion, other ladies turning in alarm"
+  },
+  {
+   "text": "விதுரர் சந்தனத் தண்ணி தெளிச்சு எழுப்பினாரு. ஆனா குந்தியால ஒரு வார்த்தை கூட பேச முடியல.",
+   "mood": "emotional",
+   "screen": "Vidura (wise elderly minister, white beard, simple white robes) sprinkling water on Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes)'s face, her eyes opening slowly"
+  },
+  {
+   "text": "கிருபாச்சாரியார் கேட்டாரு. அர்ஜுனனோட சண்டை போடணும்னா, நீ எந்த குலம், யாரோட மகன்னு சொல்லு.",
+   "mood": "suspense",
+   "screen": "Kripacharya (elderly teacher, grey beard, white robes) raising his hand before Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) in the arena, the crowd silent"
+  },
+  {
+   "text": "கர்ணன் தலை குனிஞ்சான். அந்த மௌனத்தை உடைச்சது, துரியோதனன்.",
+   "mood": "action",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) lowering his head in the arena, Duryodhana (proud Kaurava prince, golden crown, maroon and gold silk, a mace on his shoulder) stepping forward behind him, dramatic light"
+  },
+  {
+   "text": "இவன் ராஜா இல்லைன்னு தானே பிரச்சனை? இப்போவே இவனை அங்க தேசத்து ராஜா ஆக்குறேன்னு சொல்லி, அங்கயே பட்டாபிஷேகம் பண்ணினான்.",
+   "mood": "reveal",
+   "screen": "Duryodhana (proud Kaurava prince, golden crown, maroon and gold silk, a mace on his shoulder) placing a golden crown on Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings)'s head as priests pour water, the arena watching"
+  },
+  {
+   "text": "கர்ணன் கேட்டான். இதுக்கு நான் உனக்கு என்ன திருப்பி தரணும்? துரியோதனன் சொன்னான். உன் நட்பு மட்டும் போதும்.",
+   "mood": "emotional",
+   "screen": "Close-up of Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) and Duryodhana (proud Kaurava prince, golden crown, maroon and gold silk, a mace on his shoulder) looking at each other, Karna's eyes moist, the crowd blurred behind them"
+  },
+  {
+   "text": "அப்போ அதிரதன் கம்பை ஊனிக்கிட்டு, நடுங்கிக்கிட்டே உள்ள வந்தாரு. ராஜாவான கர்ணன், அவர் காலில விழுந்து வணங்கினான்.",
+   "mood": "emotional",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) wearing his new crown, bowing at the feet of an older Adhiratha (kind middle-aged charioteer, simple white dhoti and turban, grey moustache) who leans on a staff, tears in the old man's eyes"
+  },
+  {
+   "text": "பீமன் சிரிச்சான். தேரோட்டி மகனுக்கு அரசு எதுக்குன்னு கேலி பண்ணினான். குந்தி மேடையில அமைதியா உட்கார்ந்திருந்தா.",
+   "mood": "emotional",
+   "screen": "Bhima (huge muscular prince, mace) laughing mockingly, while Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) sits silent in the pavilion with lowered eyes"
+  },
+  {
+   "text": "அன்னைக்கு கர்ணனுக்கு மரியாதை கொடுத்தது, அவனை பெத்த அம்மா இல்ல. துரியோதனன். அந்த நட்பு தான் கடைசி வரை நின்னுச்சு.",
+   "mood": "reveal",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) and Duryodhana (proud Kaurava prince, golden crown, maroon and gold silk, a mace on his shoulder) clasping arms as the sun sets over the arena, warm golden light"
+  },
+  {
+   "text": "வருஷங்கள் போச்சு. குருக்ஷேத்திர போர் நெருங்கிச்சு. அப்போ தான், அந்த ரகசியம் வெளிய வந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Vast army camps with banners on a misty plain at dusk, war drums waiting",
+   "chapter": "கங்கை கரையில் சந்திப்பு"
+  },
+  {
+   "text": "முதல்ல கிருஷ்ணர் தன் தேர்ல கர்ணனை கூட்டிட்டு போய் சொன்னாரு. கர்ணா, நீ குந்தியோட முதல் மகன். பாண்டவர்களோட மூத்த அண்ணன்.",
+   "mood": "reveal",
+   "screen": "Krishna (dark blue skin, peacock feather in his crown, yellow silk, gentle smile) and Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) riding together in a chariot, Krishna speaking softly, Karna's face frozen in shock"
+  },
+  {
+   "text": "உன் அஞ்சு தம்பிகளும் உன் கால்ல விழுந்து வணங்குவாங்க. நீ தான் அரசன்னு கிருஷ்ணர் சொன்னாரு.",
+   "mood": "calm",
+   "screen": "Krishna (dark blue skin, peacock feather in his crown, yellow silk, gentle smile) gesturing toward a vision of five princes bowing before a throne, glowing in the evening sky"
+  },
+  {
+   "text": "எங்க பக்கம் வா. அஸ்தினாபுரத்து சிம்மாசனம் உனக்கு தான்னு சொன்னாரு. கர்ணன் மறுத்துட்டான்.",
+   "mood": "suspense",
+   "screen": "Close-up of Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) shaking his head slowly, Krishna (dark blue skin, peacock feather in his crown, yellow silk, gentle smile) looking at him with compassion"
+  },
+  {
+   "text": "கர்ணன் சொன்னான். கிருஷ்ணா, இதை யுதிஷ்டிரன் கிட்ட சொல்லாதீங்க. நான் தான் அண்ணன்னு தெரிஞ்சா, அவன் ராஜ்யத்தை எனக்கு கொடுப்பான். நான் அதை துரியோதனனுக்கு கொடுப்பேன்.",
+   "mood": "reveal",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) speaking earnestly to Krishna (dark blue skin, peacock feather in his crown, yellow silk, gentle smile) beside the chariot, evening sun behind them, medium shot"
+  },
+  {
+   "text": "அப்புறம் ஒரு நாள், கங்கை கரையில கர்ணன் சூரியனை வணங்கிக்கிட்டு இருந்தான். பின்னாடி ஒரு நிழல்.",
+   "mood": "suspense",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) standing waist-deep in the Ganga at noon with hands raised to the sun, a woman's shadow falling on the bank behind him"
+  },
+  {
+   "text": "கர்ணன் ஜபம் முடிக்கிற வரைக்கும், உச்சி வெயில்ல, அவன் மேல் துண்டோட நிழல்ல நின்னு அமைதியா காத்திருந்தா குந்தி.",
+   "mood": "emotional",
+   "screen": "Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) standing quietly in the small shade of a cloth draped on the riverbank, the noon sun harsh, Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) praying in the water beyond"
+  },
+  {
+   "text": "திரும்பி பாத்தா, குந்தி. வாழ்க்கையில முதல் தடவையா, ஒரு அம்மாவும் மகனும் தனியா நிக்கிறாங்க.",
+   "mood": "emotional",
+   "screen": "Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) and Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) facing each other on the riverbank, a few steps apart, golden light, wide shot"
+  },
+  {
+   "text": "கர்ணன் சொன்னான். நான் ராதையோட, அதிரதனோட மகன் கர்ணன். உங்களை வணங்குறேன். நான் என்ன செய்யணும்?",
+   "mood": "calm",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) bowing politely to Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes), his face calm and guarded"
+  },
+  {
+   "text": "குந்தி சொன்னா. நீ என் மகன். சூரியனோட மகன். உன் தம்பிகளோட சேர்ந்துக்கோ.",
+   "mood": "emotional",
+   "screen": "Close-up of Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) reaching out a trembling hand, tears running down her face"
+  },
+  {
+   "text": "அப்போ சூரியனோட குரலே வானத்திலிருந்து கேட்டுச்சு. குந்தி சொல்றது உண்மை, மகனே.",
+   "mood": "reveal",
+   "screen": "The sun blazing in the sky above the Ganga, golden rays streaming down on two small figures on the bank"
+  },
+  {
+   "text": "கர்ணனோட கண்ணுல கண்ணீர். ஆனா குரல்ல ஒரு வலி.",
+   "mood": "emotional",
+   "screen": "Close-up of Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings)'s eyes filled with tears, jaw tight"
+  },
+  {
+   "text": "அம்மா, பிறந்த அன்னைக்கே என்னை ஆத்துல விட்டீங்க. க்ஷத்ரியனா வாழ வேண்டியவன், சூதனா வளர்ந்தேன். இப்போ தான் என் நினைவு வந்துச்சா?",
+   "mood": "emotional",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) turning half away from Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes), his hand on his golden armour, river behind them"
+  },
+  {
+   "text": "இந்த நேரத்துல நான் துரியோதனனை விட்டா, உலகம் என்னை கோழைன்னு சொல்லும். அவன் என்னை நம்பி தான் போருக்கு வந்திருக்கான்.",
+   "mood": "suspense",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) looking toward distant war banners on the horizon, determined face"
+  },
+  {
+   "text": "ஆனா உங்க வரவு வீணாகாது. அர்ஜுனனை தவிர, உங்க வேற நாலு மகன்களையும் நான் கொல்ல மாட்டேன்.",
+   "mood": "reveal",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) placing his hand on his heart as he speaks to Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes), gentle light"
+  },
+  {
+   "text": "நான் இறந்தாலும் அர்ஜுனன் இறந்தாலும், உங்களுக்கு எப்பவுமே அஞ்சு மகன்கள் இருப்பாங்க.",
+   "mood": "reveal",
+   "screen": "Close-up of Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings)'s face, calm and sad, sunlight on his earrings"
+  },
+  {
+   "text": "குந்தி அவனை கட்டி அணைச்சா. ஒரு வார்த்தை கூட பேசாம திரும்பி போனா.",
+   "mood": "emotional",
+   "screen": "Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) embracing Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) on the riverbank, then walking away alone, wide shot"
+  },
+  {
+   "text": "கர்ணன் தன் வாக்கை காப்பாத்தினான். போர்ல யுதிஷ்டிரன், பீமன், நகுலன், சகாதேவன் நாலு பேரும் அவன் கையில மாட்டினாங்க. நாலு பேரையும் உயிரோட விட்டான்.",
+   "mood": "reveal",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) on his chariot lowering his bow toward a defeated prince on the battlefield, dust and banners, sunset"
+  },
+  {
+   "text": "போர் முடிஞ்ச பிறகு தான், குந்தி எல்லார் முன்னாடியும் சொன்னா. கர்ணன் உங்க அண்ணன்.",
+   "mood": "emotional",
+   "screen": "Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) speaking to the five Pandava brothers by the Ganga at dusk, the brothers stunned, lamps floating on the river"
+  },
+  {
+   "text": "யுதிஷ்டிரன் உடைஞ்சு போனான். என் அண்ணனுக்கே எதிரா போர் செஞ்சுட்டேனேன்னு அழுதான்.",
+   "mood": "emotional",
+   "screen": "Yudhishthira (righteous king, simple crown, white silk) kneeling and weeping by the river, his brothers around him"
+  },
+  {
+   "text": "அவனே தன் அண்ணனுக்கு தர்ப்பணம் செஞ்சான். கர்ணனோட குடும்பத்தையும் அரண்மனையில பாதுகாத்தான்.",
+   "mood": "emotional",
+   "screen": "Yudhishthira offering water with sesame and darbha grass at the Ganga steps at dawn, priests chanting, lamps on the water"
+  },
+  {
+   "text": "ஒரு பெட்டியில ஆரம்பிச்ச ரகசியம், ஒரு போர்க்களத்துல தான் முடிஞ்சுது.",
+   "mood": "reveal",
+   "screen": "An empty small wooden basket resting on the Ganga steps at dusk, a single lamp beside it"
+  },
+  {
+   "text": "குந்தி செஞ்சது தப்பா? இல்ல, அந்த காலத்துல ஒரு இளம் பொண்ணுக்கு வேற வழி இருந்துச்சா?",
+   "mood": "suspense",
+   "screen": "Close-up of Kunti (older queen, plain white saree, grey streaks in her hair, sorrowful eyes) looking at the river, wind in her hair"
+  },
+  {
+   "text": "கர்ணன் கோபப்பட்டது நியாயமா? நீங்க என்ன நினைக்கிறீங்க? கமெண்ட்ல சொல்லுங்க.",
+   "mood": "calm",
+   "screen": "Karna (tall dark-skinned warrior, long black hair, golden armour fused to his chest, glowing golden earrings) standing alone on the riverbank at sunset, facing the sun"
+  },
+  {
+   "text": "அடுத்த வெள்ளிக்கிழமை, ஜனவரி 1. சூரியனையே பழம்னு நினைச்சு பாஞ்ச ஒரு குழந்தையோட கதை. அனுமன் பிறப்பு முழு கதை.",
+   "mood": "suspense",
+   "screen": "A small golden-orange vanara child leaping toward a huge red rising sun over a mountain, wide shot"
+  }
+ ]
+}

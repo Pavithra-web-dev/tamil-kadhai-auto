@@ -1,0 +1,583 @@
+{
+ "format": "long",
+ "series": "மகாபாரதம் • காந்தாரி",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "காந்தாரியை வெறும் பாவப்பட்ட அம்மான்னு நினைக்காதீங்க. அவ குடுத்த ஒரே சாபம், முப்பத்தாறு வருஷத்துல கிருஷ்ணரோட குலத்தையே அழிச்சுது.",
+   "mood": "reveal",
+   "screen": "Thumbnail close-up portrait of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), a single tear escaping below the blindfold, jaw set in grief and fury, bright golden rim light on her face and hair from the right, deep dark empty shadow in the lower left of the frame",
+   "chapter": "கிருஷ்ணருக்கே சாபம்"
+  },
+  {
+   "text": "குருக்ஷேத்திர போர் முடிஞ்ச அன்னிக்கு, நூறு பிள்ளைகளையும் இழந்த அந்த அம்மா, கிருஷ்ணரை நேரா பாத்து நின்னா.",
+   "mood": "suspense",
+   "screen": "Wide dusk shot from behind Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) standing on an empty silent battlefield of broken chariot wheels and fallen banners, smoke drifting, facing Krishna (dark blue skin, peacock feather in his crown, yellow silk, garland of wildflowers, gentle knowing smile) in the distance, orange sky"
+  },
+  {
+   "text": "உன் யாதவ குலமே ஒருத்தருக்கொருத்தர் சண்டை போட்டு அழியும்!",
+   "mood": "reveal",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) raising one trembling hand as she speaks, wind pulling at her saree, dark storm clouds behind her"
+  },
+  {
+   "text": "எல்லாரும் நடுங்கினாங்க. ஆனா கிருஷ்ணர் என்ன பண்ணாரு தெரியுமா? அமைதியா சிரிச்சாரு.",
+   "mood": "suspense",
+   "screen": "Close-up of Krishna (dark blue skin, peacock feather in his crown, yellow silk, garland of wildflowers, gentle knowing smile) smiling calmly, soft golden halo behind his head, dusk light on his face"
+  },
+  {
+   "text": "கண்ணைக் கட்டிக்கிட்டு வாழ்ந்த ஒரு பெண்ணோட வார்த்தைக்கு, ஏன் இவ்வளவு சக்தி?",
+   "mood": "calm",
+   "screen": "Medium shot of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) sitting alone in a dim palace hall lit by a single oil lamp, hands folded, deep quiet"
+  },
+  {
+   "text": "இந்த வீடியோவில, காந்தாரியோட முழு கதையையும் பாக்கப் போறோம். கண் கட்டு, நூறு பிள்ளைகள், அந்த சாபம்.",
+   "mood": "calm",
+   "screen": "Wide shot of the grand Hastinapura palace at sunset, sandstone towers and flags, Ganga river glowing behind"
+  },
+  {
+   "text": "இன்னிக்கு ஆப்கானிஸ்தான் பக்கம் இருக்கிற காந்தார நாடு. அங்க சுபலன்னு ஒரு ராஜா இருந்தாரு.",
+   "mood": "calm",
+   "screen": "Wide establishing shot of the mountain kingdom of Gandhara: a stone fort city among rugged brown hills, snow peaks behind, morning light",
+   "chapter": "காந்தார இளவரசி"
+  },
+  {
+   "text": "அவரோட மகள் தான் காந்தாரி. அழகு, அறிவு, அதுக்கு மேல சிவ பக்தி.",
+   "mood": "calm",
+   "screen": "Medium shot of young Gandhari (Gandhara princess, fair skin, large dark eyes, long black hair with jasmine, maroon silk dress with gold border, gold earrings) walking through a palace garden of pomegranate trees with her maids, morning sun"
+  },
+  {
+   "text": "சின்ன வயசுலயே சிவனை மனசார வழிபட்டா. அந்த பக்திக்கு ஹரன் அவளுக்கு நூறு பிள்ளைகள் பிறக்கும்னு வரம் குடுத்தாருன்னு மகாபாரதம் சொல்லுது.",
+   "mood": "emotional",
+   "screen": "young Gandhari (Gandhara princess, fair skin, large dark eyes, long black hair with jasmine, maroon silk dress with gold border, gold earrings) kneeling before a Shiva lingam in a small stone shrine, offering bilva leaves, a soft blue divine glow rising from the lingam, oil lamps around"
+  },
+  {
+   "text": "இந்த செய்தி அஸ்தினாபுரம் வரைக்கும் போச்சு. பீஷ்மர் காதுக்கும் போச்சு.",
+   "mood": "calm",
+   "screen": "Medium shot of Bhishma (tall elderly warrior, long white beard and hair, white robes, silver armour) listening to a messenger in the Hastinapura court, thoughtful, sunlight through tall pillars"
+  },
+  {
+   "text": "பீஷ்மர் யோசிச்சாரு. நூறு பிள்ளைகள் பிறக்கும்னு வரம் வாங்கின பெண். குரு வம்சத்துக்கு இவ தான் சரியான ராணி.",
+   "mood": "calm",
+   "screen": "Close-up of Bhishma (tall elderly warrior, long white beard and hair, white robes, silver armour) stroking his white beard, eyes narrowed in thought, a window of golden light behind him"
+  },
+  {
+   "text": "குரு வம்சத்துக்கு வாரிசு வேணும். பார்வையில்லாத திருதராஷ்டிரனுக்காக, பீஷ்மர் காந்தாரியைப் பெண் கேட்டு தூது அனுப்பினாரு.",
+   "mood": "suspense",
+   "screen": "Royal envoys on horseback carrying gifts and a sealed letter, riding through a mountain pass toward Gandhara, wide shot, golden afternoon"
+  },
+  {
+   "text": "சுபலன் தயங்கினாரு. மாப்பிள்ளைக்கு கண்ணு தெரியாது. ஆனா குரு வம்சத்தோட பெருமையை நினைச்சு சம்மதிச்சாரு.",
+   "mood": "suspense",
+   "screen": "Close-up of King Subala (elderly Gandhara king, grey beard, fur-trimmed robes, jewelled turban) holding the letter, torn between worry and pride, lamp-lit chamber"
+  },
+  {
+   "text": "அந்த செய்தி காந்தாரிக்கு வந்துச்சு. உன் கணவருக்கு பார்வை இல்லை.",
+   "mood": "emotional",
+   "screen": "Close-up of young Gandhari (Gandhara princess, fair skin, large dark eyes, long black hair with jasmine, maroon silk dress with gold border, gold earrings) hearing the news from her mother, eyes wide, standing still by a window"
+  },
+  {
+   "text": "அவ அழலை. கோபப்படலை. ஒரு துணியை எடுத்தா. அதை பல மடிப்பா மடிச்சா.",
+   "mood": "suspense",
+   "screen": "Close-up of the hands of young Gandhari (Gandhara princess, fair skin, large dark eyes, long black hair with jasmine, maroon silk dress with gold border, gold earrings) folding a long maroon silk cloth again and again, oil lamp glow"
+  },
+  {
+   "text": "தன் கண்கள் மேல இறுக்கமா கட்டிக்கிட்டா. இனிமே என் கணவர் பாக்காத உலகத்தை நானும் பாக்க மாட்டேன்.",
+   "mood": "reveal",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) having just tied the folded silk over her eyes, chin raised with resolve, bright light from a window behind her"
+  },
+  {
+   "text": "கணவரை விட தான் மேலா இருக்கக் கூடாதுன்னு தான் அப்படி செஞ்சான்னு வியாசர் சொல்றாரு. அன்னிக்கு கட்டின கட்டு, அவ உயிர் போற வரைக்கும் அவிழலை.",
+   "mood": "emotional",
+   "screen": "Low angle shot of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) standing in a bridal procession hall, maids weeping behind her, petals falling"
+  },
+  {
+   "text": "அவ அண்ணன் சகுனி, தங்கச்சியை அஸ்தினாபுரத்துக்கு கூட்டிட்டு வந்தான். அவன் கதை தனி வீடியோவா நம்ம channel-ல இருக்கு.",
+   "mood": "calm",
+   "screen": "Wide shot of Shakuni (thin Gandhara prince, sharp face, curled moustache, dark green robes) leading a decorated chariot carrying Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) along a road toward the Hastinapura gates, banners flying"
+  },
+  {
+   "text": "அஸ்தினாபுரம் மக்கள் வியந்து போனாங்க. கண்ணைக் கட்டிக்கிட்டு வந்த ராணியா?",
+   "mood": "calm",
+   "screen": "Crowds of townspeople on balconies and streets of Hastinapura throwing flowers and staring in wonder, medium shot, festive daylight"
+  },
+  {
+   "text": "அங்க வந்ததும், பெரியவங்க எல்லாருக்கும் மரியாதையா பணிவிடை செஞ்சு, தன் நல்ல குணத்தால குரு குடும்பத்தோட மனசை ஜெயிச்சான்னு மகாபாரதம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) bowing respectfully before Queen Satyavati (elderly dignified queen, white silk saree, silver hair) and Bhishma (tall elderly warrior, long white beard and hair, white robes, silver armour) in a palace hall, elders smiling"
+  },
+  {
+   "text": "ஆனா இந்த பெண்ணோட வாழ்க்கையில, கண்ணை விட பெரிய சோதனை காத்துக்கிட்டு இருந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) beside Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments) at the wedding fire, smoke curling between them, uneasy amber light"
+  },
+  {
+   "text": "ஒரு நாள், களைப்பா, பசியோட வியாசர் அரண்மனைக்கு வந்தாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads) walking slowly into the palace courtyard, dusty and tired, midday heat",
+   "chapter": "இரண்டு வருட கர்ப்பம்"
+  },
+  {
+   "text": "காந்தாரி தானே நின்னு அவருக்கு பணிவிடை செஞ்சா. மனசு குளிர்ந்த வியாசர், வரம் கேளுன்னாரு.",
+   "mood": "emotional",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) serving food on a banana leaf to the seated Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads), who smiles warmly, soft light"
+  },
+  {
+   "text": "கணவரைப் போலவே பலசாலிகளான நூறு மகன்கள் வேணும்னு கேட்டா. ததாஸ்து.",
+   "mood": "calm",
+   "screen": "Close-up of Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads) raising his palm in blessing over the bowed head of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), golden glow from his hand"
+  },
+  {
+   "text": "கொஞ்ச நாள்ல காந்தாரி கர்ப்பமானா. அரண்மனையே கொண்டாடுச்சு.",
+   "mood": "calm",
+   "screen": "Palace women decorating halls with mango leaves and lamps, musicians playing, celebration, wide shot"
+  },
+  {
+   "text": "ஒன்பது மாசம் போச்சு. பத்து மாசம் போச்சு. குழந்தை பிறக்கலை.",
+   "mood": "suspense",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) sitting by a window as seasons change outside, rain on the courtyard, worried midwives behind her"
+  },
+  {
+   "text": "ஒரு வருஷம் ஆச்சு. ரெண்டு வருஷம் ஆச்சு. இன்னும் பிறக்கலை.",
+   "mood": "suspense",
+   "screen": "Close-up of an oil lamp burning low beside a palace calendar of carved palm leaves, night, heavy silence"
+  },
+  {
+   "text": "அந்த காத்திருப்பு காலத்துல, ஒரு வைசியப் பணிப்பெண் மூலமா திருதராஷ்டிரனுக்கு யுயுத்சுன்னு ஒரு மகனும் பிறந்தான்.",
+   "mood": "calm",
+   "screen": "A humble palace maid in a simple cotton saree holding a baby boy in a quiet servants' courtyard, soft evening light"
+  },
+  {
+   "text": "அந்த யுயுத்சு தான், பின்னாடி போர்ல பாண்டவர்கள் பக்கம் போன ஒரே கௌரவ மகன். இதையும் ஞாபகம் வச்சுக்கோங்க.",
+   "mood": "calm",
+   "screen": "Close-up of a young warrior in plain armour crossing a line of spears from one army to the other at dawn, determined face"
+  },
+  {
+   "text": "அப்போ தான் ஒரு செய்தி வந்துச்சு. காட்டுல குந்திக்கு ஒரு மகன் பிறந்துட்டான். யுதிஷ்டிரன்.",
+   "mood": "action",
+   "screen": "Kunti (graceful queen, white saree with a blue border, serene sad face) holding a newborn baby wrapped in white in a forest hermitage, sages blessing, dawn rays through trees"
+  },
+  {
+   "text": "தர்ம தேவனோட அருளால பிறந்த அந்த குழந்தை தான், குரு வம்சத்தோட மூத்த வாரிசு ஆனான்.",
+   "mood": "calm",
+   "screen": "Close-up of a glowing newborn's tiny hand gripping a sage's finger, golden dawn light in a forest hut"
+  },
+  {
+   "text": "காந்தாரியோட மனசு உடைஞ்சு போச்சு. குரு வம்சத்தோட மூத்த வாரிசு இனி என் மகன் இல்லை.",
+   "mood": "emotional",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) clutching the edge of her saree, face twisted with heartbreak, cold blue moonlight"
+  },
+  {
+   "text": "வேதனையும் கோபமும் சேர்ந்து, கணவருக்கு கூட தெரியாம, தன் வயித்தை பலமா அடிச்சுக்கிட்டா.",
+   "mood": "action",
+   "screen": "Silhouette of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) alone in a dark chamber, curtains blowing, a lamp toppling in the background, dramatic shadows"
+  },
+  {
+   "text": "குழந்தை பிறக்கலை. இரும்பு உருண்டை மாதிரி கெட்டியான ஒரு பிண்டம் தான் வெளியே வந்துச்சு.",
+   "mood": "reveal",
+   "screen": "Frightened maids stepping back from a cloth-covered round bundle on a golden tray, eerie dim light, medium shot"
+  },
+  {
+   "text": "அதை தூக்கி எறியப் போனா. அந்த நொடியில வியாசர் அங்க வந்து நின்னாரு.",
+   "mood": "emotional",
+   "screen": "Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads) appearing in the doorway with a raised hand, light behind him, Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) turning toward him in tears"
+  },
+  {
+   "text": "சுபலன் மகளே, என்ன பண்ற? நான் சொன்ன வார்த்தை பொய்யாகாது.",
+   "mood": "calm",
+   "screen": "Close-up of Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads) speaking gently but firmly, lamp light on his beard"
+  },
+  {
+   "text": "நூறு குடங்கள்ல நெய் நிரப்பச் சொன்னாரு. அதை ரகசியமான இடத்துல வைக்கச் சொன்னாரு.",
+   "mood": "calm",
+   "screen": "Wide shot of a hidden stone chamber filled with rows of clay pots, servants pouring golden ghee, lamplight"
+  },
+  {
+   "text": "அந்த பிண்டத்து மேல குளிர்ந்த தண்ணி தெளிச்சாரு. அது நூத்தி ஒரு துண்டா பிரிஞ்சுது. ஒவ்வொண்ணும் கட்டை விரல் அளவு.",
+   "mood": "reveal",
+   "screen": "Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads) sprinkling water from a kamandalu over the covered bundle, a burst of soft golden light splitting into many tiny glowing seeds, mystical"
+  },
+  {
+   "text": "அப்போ காந்தாரி மனசுக்குள்ள ஒரு ஆசை. நூறு மகன்களுக்கு ஒரு தங்கச்சியும் இருந்தா எவ்வளவு நல்லா இருக்கும்.",
+   "mood": "emotional",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) smiling softly for the first time in years, hands folded at her heart"
+  },
+  {
+   "text": "அந்த நூத்தி ஒண்ணாவது துண்டு தான் துச்சலை. நூறு கௌரவர்களோட ஒரே தங்கை.",
+   "mood": "calm",
+   "screen": "A single small clay pot glowing with a gentle pink light among the rows of pots, close-up"
+  },
+  {
+   "text": "இன்னும் ரெண்டு வருஷம் அந்த குடங்கள் மூடியே இருந்துச்சு. அப்புறம் முதல் குடம் திறந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of a clay pot lid lifting by itself, light spilling out into the dark chamber"
+  },
+  {
+   "text": "முதல்ல வெளியே வந்தவன், துரியோதனன். அதே நாள்ல தான் காட்டுல பீமனும் பிறந்தான்.",
+   "mood": "reveal",
+   "screen": "A newborn baby boy wrapped in gold silk held up by a midwife in a lamp-lit chamber, dramatic low angle",
+   "chapter": "அபசகுனத்தோட பிறந்த மகன்"
+  },
+  {
+   "text": "ஆனா அவன் அழுகை குழந்தை அழுகை மாதிரி இல்லை. கழுதை கத்துற மாதிரி இருந்துச்சுன்னு வியாசர் சொல்றாரு.",
+   "mood": "suspense",
+   "screen": "Close-up of startled palace women covering their ears, a lamp flame flickering wildly, tense night"
+  },
+  {
+   "text": "அதைக் கேட்டு நரிகள் ஊளையிட்டுச்சு. காகங்களும் கழுகுகளும் கத்திச்சு. பல இடங்கள்ல தீ பிடிச்சுது.",
+   "mood": "suspense",
+   "screen": "Wide night shot over Hastinapura rooftops, jackals silhouetted on a hill against a red moon, crows circling, distant fires glowing"
+  },
+  {
+   "text": "திருதராஷ்டிரன் பயந்து போய் விதுரரையும் பெரியவர்களையும் கூப்பிட்டாரு. இது என்ன அறிகுறி?",
+   "mood": "calm",
+   "screen": "Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments) on his throne leaning forward anxiously, Vidura (lean middle-aged minister, short beard, simple white robes, wise worried eyes) and Bhishma (tall elderly warrior, long white beard and hair, white robes, silver armour) and old brahmins gathered before him, torchlit court"
+  },
+  {
+   "text": "விதுரர் தயங்காம சொன்னாரு. இந்த குழந்தை குலத்தையே அழிக்கும். குலத்துக்காக ஒருத்தனை விட்டுடலாம்.",
+   "mood": "reveal",
+   "screen": "Close-up of Vidura (lean middle-aged minister, short beard, simple white robes, wise worried eyes) speaking gravely, torchlight on one side of his face"
+  },
+  {
+   "text": "ஆனா பிள்ளைப் பாசம். திருதராஷ்டிரன் அதைக் கேக்கலை. காந்தாரியும் தன் முதல் குழந்தையை அணைச்சுக்கிட்டா.",
+   "mood": "emotional",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) holding the baby close to her chest beside Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments) who strokes the child's head, warm lamplight"
+  },
+  {
+   "text": "ஒரு மாசத்துக்குள்ள நூறு மகன்களும் ஒரு மகளும் பிறந்தாங்க. துச்சாதனன், விகர்ணன், எல்லாரும்.",
+   "mood": "calm",
+   "screen": "Wide shot of a palace nursery full of cradles and nurses, children's toys, morning light"
+  },
+  {
+   "text": "அன்னிக்கு விதுரர் சொன்ன வார்த்தை, பல வருஷம் கழிச்சு, காந்தாரியோட வாயாலயே திரும்பி வரப் போகுது.",
+   "mood": "suspense",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) turning her blindfolded face toward the sound of a child crying, uneasy shadow across her"
+  },
+  {
+   "text": "வருஷங்கள் ஓடுச்சு. துரியோதனனுக்கு பாண்டவர்கள் மேல பொறாமை வளர்ந்துக்கிட்டே போச்சு.",
+   "mood": "calm",
+   "screen": "Duryodhana (muscular young prince, thick moustache, golden armour, proud eyes) watching the Pandava brothers training in a courtyard from a balcony, jealous scowl, afternoon",
+   "chapter": "சூதாட்ட சபையில் காந்தாரி"
+  },
+  {
+   "text": "கடைசியில சகுனியோட பகடைகளால, யுதிஷ்டிரன் நாட்டை, தம்பிகளை, தன்னையே, திரௌபதியையும் இழந்தான்.",
+   "mood": "action",
+   "screen": "Close-up of ivory dice rolling across a game board in a grand hall, Shakuni (thin Gandhara prince, sharp face, curled moustache, dark green robes) smirking, Yudhishthira (calm bearded king, simple crown, white and gold robes) pale in the background"
+  },
+  {
+   "text": "சபையில திரௌபதி அவமானப்படுத்தப்பட்டா. பெரியவர்கள் எல்லாரும் தலை குனிஞ்சு உக்காந்திருந்தாங்க.",
+   "mood": "emotional",
+   "screen": "Draupadi (dark-skinned queen, long loose black hair, red silk saree, fierce eyes) standing alone in the centre of the assembly hall with folded hands raised to the heavens, elders with bowed heads around her, divine light falling on her"
+  },
+  {
+   "text": "அந்த நேரத்துல அரண்மனைக்குள்ள நரிகள் ஊளையிட்டுச்சு. கழுதைகள் கத்திச்சு. மறுபடியும் அதே அபசகுனம்.",
+   "mood": "suspense",
+   "screen": "Shadow of a howling jackal on a palace wall near a sacred fire altar, night, flickering flames"
+  },
+  {
+   "text": "காந்தாரியும் விதுரரும் அதைக் கேட்டு பயந்து, உடனே திருதராஷ்டிரன் கிட்ட போய் சொன்னாங்க.",
+   "mood": "action",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) and Vidura (lean middle-aged minister, short beard, simple white robes, wise worried eyes) hurrying down a torchlit palace corridor toward the king's chamber"
+  },
+  {
+   "text": "அதுக்கு அப்புறம் தான் திருதராஷ்டிரன் திரௌபதிக்கு வரம் குடுத்து, பாண்டவர்களை விடுவிச்சாரு.",
+   "mood": "calm",
+   "screen": "Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments) raising his hand to grant a boon to Draupadi (dark-skinned queen, long loose black hair, red silk saree, fierce eyes), the Pandavas freed behind her, court watching"
+  },
+  {
+   "text": "ஆனா துரியோதனன் விடலை. இன்னொரு சூதாட்டத்துக்கு அப்பாவை சம்மதிக்க வச்சான்.",
+   "mood": "suspense",
+   "screen": "Duryodhana (muscular young prince, thick moustache, golden armour, proud eyes) whispering into the ear of Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments), Shakuni (thin Gandhara prince, sharp face, curled moustache, dark green robes) lurking behind with dice in hand, dim chamber"
+  },
+  {
+   "text": "அப்போ காந்தாரி கணவர் முன்னாடி வந்து நின்னா. ஒரு அம்மா சொல்லக் கூடாத வார்த்தையை சொன்னா.",
+   "mood": "reveal",
+   "screen": "Low angle shot of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) standing tall before the seated Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments), lamplight behind her"
+  },
+  {
+   "text": "இவன் பிறந்தப்பவே விதுரர் சொன்னாரு. இவனை விட்டுடுங்க. இவனால நம்ம குலமே அழியும்.",
+   "mood": "emotional",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) pleading with her hands clasped, a tear below the blindfold"
+  },
+  {
+   "text": "சொந்த மகனுக்கு எதிரா தர்மத்தோட பக்கம் நின்னா காந்தாரி. ஆனா பாசத்துல குருடான கணவர் கேக்கலை.",
+   "mood": "emotional",
+   "screen": "Close-up of Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments) turning his face away, jaw tight, shadows"
+  },
+  {
+   "text": "இரண்டாவது ஆட்டத்துலயும் தோல்வி. பன்னிரண்டு வருஷ வனவாசம், ஒரு வருஷ அஞ்ஞாதவாசம்.",
+   "mood": "calm",
+   "screen": "The five Pandava brothers and Draupadi walking away into a dense forest in simple bark clothes, wide shot from behind, grey dawn"
+  },
+  {
+   "text": "பின்னாடி சமாதானப் பேச்சு தோத்தப்போ கூட, அவ சபைக்கு வந்து, மகனே சமாதானம் பண்ணிக்கோன்னு சொன்னா. அவன் கேக்கலை.",
+   "mood": "calm",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) addressing the royal assembly while Duryodhana (muscular young prince, thick moustache, golden armour, proud eyes) stands with folded arms, defiant, kings watching"
+  },
+  {
+   "text": "மனசையும் புலன்களையும் அடக்க முடியாதவன், நாட்டை ஆள முடியாது. ஆசைப்பட்டா மட்டும் ராஜ்யம் கிடைக்காதுன்னு அவ சொன்னா.",
+   "mood": "emotional",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) speaking with quiet authority in the assembly, golden light from high windows"
+  },
+  {
+   "text": "ஆனா துரியோதனன், அம்மா பேச்சை பாதியிலேயே விட்டுட்டு, கோபமா சபையை விட்டு வெளியே போனான்.",
+   "mood": "suspense",
+   "screen": "Duryodhana (muscular young prince, thick moustache, golden armour, proud eyes) storming out of the assembly hall through tall doors, cape flying, courtiers turning to watch"
+  },
+  {
+   "text": "குருக்ஷேத்திர போர் ஆரம்பிச்சுது. பதினெட்டு நாள்.",
+   "mood": "suspense",
+   "screen": "Wide shot of two vast armies facing each other on the Kurukshetra plain at dawn, banners and conch shells, dust rising",
+   "chapter": "தர்மம் எங்கேயோ வெற்றி அங்கே"
+  },
+  {
+   "text": "ஒவ்வொரு நாளும் துரியோதனன் அம்மா கிட்ட வந்து வணங்கினான். அம்மா, எனக்கு வெற்றி கிடைக்கணும்னு ஆசீர்வாதம் பண்ணுங்க.",
+   "mood": "calm",
+   "screen": "Duryodhana (muscular young prince, thick moustache, golden armour, proud eyes) in armour kneeling before Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) in her chamber at dawn, touching her feet"
+  },
+  {
+   "text": "காந்தாரி ஒரே ஒரு வார்த்தை தான் சொன்னா. யதோ தர்ம: ததோ ஜய:. தர்மம் எங்கே இருக்கோ, வெற்றி அங்கே.",
+   "mood": "reveal",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) placing her hand on her son's head but speaking firmly, golden dawn light on her face"
+  },
+  {
+   "text": "நீங்க யோசிச்சு பாருங்க. தன் சொந்த மகனுக்கு கூட, நீ ஜெயிப்பன்னு ஒரு அம்மா பொய் சொல்லலை.",
+   "mood": "emotional",
+   "screen": "Duryodhana (muscular young prince, thick moustache, golden armour, proud eyes) walking out of the chamber toward the battlefield, Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) standing alone in the doorway behind him, wide shot"
+  },
+  {
+   "text": "இங்க ஒரு கதையையும் சொல்லணும். இது வியாசர் மகாபாரதத்துல இல்லை. பின்னாடி வந்த மரபுக் கதை.",
+   "mood": "calm",
+   "screen": "Close-up of a village storyteller's oil lamp and palm-leaf book, night, children listening in the shadows"
+  },
+  {
+   "text": "காந்தாரி கண்கட்டை அவிழ்த்து ஒரு பார்வை பார்த்தா, துரியோதனன் உடம்பு இரும்பு போல ஆயிடும்னு அந்த கதை சொல்லுது.",
+   "mood": "suspense",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) by lamplight slowly reaching up to the knot of her blindfold, Duryodhana (muscular young prince, thick moustache, golden armour, proud eyes) standing before her in the shadows, mysterious glow"
+  },
+  {
+   "text": "கிருஷ்ணர் பேச்சால அவன் தொடையை மறைச்சுக்கிட்டு வந்தான்னும் சொல்லுவாங்க. ஆனா மூல நூல்ல இது இல்லை.",
+   "mood": "calm",
+   "screen": "Krishna (dark blue skin, peacock feather in his crown, yellow silk, garland of wildflowers, gentle knowing smile) smiling on a riverbank path at dusk, a lotus in his hand, golden light"
+  },
+  {
+   "text": "பதினெட்டாம் நாள் முடிவுல, நூறு மகன்கள்ல ஒருத்தன் கூட உயிரோட இல்லை.",
+   "mood": "emotional",
+   "screen": "A field of extinguished torches and fallen banners at dusk, crows flying over a silent plain, smoke, no figures"
+  },
+  {
+   "text": "சஞ்சயன் ஒவ்வொரு நாளும் போர்க்களத்துல நடந்ததை சொல்லுவான். திருதராஷ்டிரன் கேப்பாரு. பக்கத்துல காந்தாரியும் கேட்டுக்கிட்டே இருப்பா.",
+   "mood": "calm",
+   "screen": "Sanjaya (middle-aged charioteer-minister, neat beard, white turban, glowing eyes of divine sight) narrating to Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments) and Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) in a dim palace chamber lit by one lamp"
+  },
+  {
+   "text": "முதல்ல பீஷ்மர் விழுந்தாரு. அப்புறம் துரோணர். அப்புறம் கர்ணன். ஒவ்வொரு நாளும் அவ மகன்கள் ஒவ்வொருத்தரா போனாங்க.",
+   "mood": "emotional",
+   "screen": "A row of tall battle banners on the Kurukshetra plain falling one by one against a red evening sky, wide shot, no figures"
+  },
+  {
+   "text": "நூறு பிள்ளைகள் கேட்டு வரம் வாங்கின அம்மா. இப்போ ஒருத்தன் கூட இல்லை.",
+   "mood": "emotional",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) sitting on the palace floor, head bowed, the oil lamps around her going out one by one"
+  },
+  {
+   "text": "போர் முடிஞ்சது. பாண்டவர்கள் பெரியப்பாவையும் பெரியம்மாவையும் பாக்க வந்தாங்க.",
+   "mood": "suspense",
+   "screen": "The five Pandavas led by Yudhishthira (calm bearded king, simple crown, white and gold robes) walking slowly toward a tent on the riverbank where Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments) and Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) wait, grey morning",
+   "chapter": "கருகிய நகம்"
+  },
+  {
+   "text": "காந்தாரி மனசுக்குள்ள, யுதிஷ்டிரனை சபிக்கணும்னு கோபம் கொதிச்சுக்கிட்டு இருந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), fists clenched in her lap, a faint fiery glow around her, dark background"
+  },
+  {
+   "text": "அதை உணர்ந்த வியாசர் அங்க வந்தாரு. மகளே, தர்மம் எங்கேயோ வெற்றி அங்கேன்னு நீயே தினமும் சொன்ன. இப்போ ஏன் இந்த கோபம்?",
+   "mood": "calm",
+   "screen": "Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads) standing beside Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), his hand raised gently, calming her, soft light"
+  },
+  {
+   "text": "காந்தாரி சொன்னா. பாண்டவர்களை நான் குத்தம் சொல்லலை. இந்த அழிவுக்கு காரணம் என் மகனும், சகுனியும், கர்ணனும், துச்சாதனனும் தான்.",
+   "mood": "emotional",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) speaking in a low steady voice, grief on her face, Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads) listening beside her"
+  },
+  {
+   "text": "யுதிஷ்டிரன் கை கூப்பி அவ கால்ல விழுந்தான். உங்க மகன்களை அழிச்சவன் நான். என்னை சபிங்க.",
+   "mood": "emotional",
+   "screen": "Yudhishthira (calm bearded king, simple crown, white and gold robes) kneeling with folded hands before Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), head bowed low, tears in his eyes"
+  },
+  {
+   "text": "காந்தாரி பேசலை. ஆனா கண்கட்டுக்கு கீழே இருந்த சின்ன இடைவெளி வழியா, அவ பார்வை அவன் கால் விரல் நுனியில பட்டுச்சு.",
+   "mood": "suspense",
+   "screen": "Extreme close-up of the lower edge of the silk blindfold of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), a thin bright beam of light slipping from beneath it downward"
+  },
+  {
+   "text": "அந்த ஒரு பார்வையில, அழகா இருந்த யுதிஷ்டிரனோட கால் நகம் கருத்துப் போச்சுன்னு ஸ்திரீ பருவம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "Close-up of a king's bare foot on a stone floor, one toenail turning dark grey as a faint beam of light touches it, dramatic contrast"
+  },
+  {
+   "text": "அதைப் பாத்த அர்ஜுனன், பயந்து போய் கிருஷ்ணருக்கு பின்னாடி போய் நின்னுக்கிட்டான்.",
+   "mood": "action",
+   "screen": "Arjuna (tall dark-skinned archer, long hair, blue and gold armour, Gandiva bow on his back) stepping behind Krishna (dark blue skin, peacock feather in his crown, yellow silk, garland of wildflowers, gentle knowing smile) in alarm, Krishna calm and smiling, medium shot"
+  },
+  {
+   "text": "ஆனா காந்தாரியோட கோபம் தணிஞ்சுது. ஒரு அம்மாவா பாண்டவர்களை சமாதானப்படுத்தி, குந்தி கிட்ட அனுப்பினா.",
+   "mood": "emotional",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) gently touching the head of Yudhishthira (calm bearded king, simple crown, white and gold robes), her face softening, Kunti (graceful queen, white saree with a blue border, serene sad face) waiting in the background"
+  },
+  {
+   "text": "அழுதுக்கிட்டு இருந்த திரௌபதியையும் அணைச்சுக்கிட்டா. மகளே அழாதே. நானும் உன்னை மாதிரியே எல்லாரையும் இழந்தவ தான்.",
+   "mood": "emotional",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) embracing a weeping Draupadi (dark-skinned queen, long loose black hair, red silk saree, fierce eyes), both in white mourning clothes, Kunti (graceful queen, white saree with a blue border, serene sad face) beside them, soft grey light"
+  },
+  {
+   "text": "அப்புறம் வியாசர் குடுத்த தெய்வீகப் பார்வையால, கண்கட்டோடவே காந்தாரி அந்த போர்க்களம் முழுசையும் பாத்தா.",
+   "mood": "calm",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) standing on a hilltop at dusk, a soft divine light around her blindfold, the vast empty battlefield below"
+  },
+  {
+   "text": "போர்க்களத்துல துரியோதனன் கிடக்கிறதைப் பாத்ததும், காந்தாரி மயங்கி விழுந்தா. அவ்வளவு கடுமையான மனசுக்கும் தாங்கலை.",
+   "mood": "emotional",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) sinking to her knees on a misty hillside at dusk, maids rushing to hold her, distant broken banners, symbolic"
+  },
+  {
+   "text": "அபிமன்யுவுக்காக அழுற உத்தரை, ஜயத்ரதனுக்காக அழுற தன் மகள் துச்சலை. எல்லாரையும் அவ பாத்தா.",
+   "mood": "emotional",
+   "screen": "Young widows in white sarees sitting by oil lamps in a misty field, one young woman holding a small bow in her lap, sorrowful, wide shot"
+  },
+  {
+   "text": "பீமனைக் கூப்பிட்டு கேட்டா. என் மகனை ஏன் இடுப்புக்குக் கீழே அடிச்ச? அது யுத்த தர்மமா?",
+   "mood": "suspense",
+   "screen": "Bhima (huge muscular warrior, broad chest, thick moustache, mace on his shoulder) standing with bowed head before a stern veiled queen, grey morning light"
+  },
+  {
+   "text": "பீமன் தலை குனிஞ்சு சொன்னான். பயத்துல செஞ்சேன் அம்மா. திரௌபதியை சபையில அவமானப்படுத்தினதுக்கு நான் எடுத்த சபதம் அது.",
+   "mood": "calm",
+   "screen": "Close-up of Bhima (huge muscular warrior, broad chest, thick moustache, mace on his shoulder) with folded hands and lowered eyes, remorseful, soft light"
+  },
+  {
+   "text": "கணவரைத் தேடி அழுற மருமகள்கள். அணைஞ்சு போன விளக்குகள். பேச்சே இல்லாத அமைதி.",
+   "mood": "emotional",
+   "screen": "Kuru royal women in white sarees walking through a misty field at dusk carrying small oil lamps, weeping, wide shot"
+  },
+  {
+   "text": "அந்த வலிக்கு நடுவுல, அவ முன்னாடி நின்னது, அமைதியா புன்னகையோட கிருஷ்ணர்.",
+   "mood": "suspense",
+   "screen": "Krishna (dark blue skin, peacock feather in his crown, yellow silk, garland of wildflowers, gentle knowing smile) standing serenely before Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) in the misty dusk, halo behind him, his face calm"
+  },
+  {
+   "text": "காந்தாரி கேட்டா. கிருஷ்ணா, நீ நினைச்சிருந்தா இந்த போரை நிறுத்தியிருக்கலாம். உன் கிட்ட சக்தி இருந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) pointing toward Krishna, voice breaking, storm clouds gathering",
+   "chapter": "கிருஷ்ணருக்கு சாபம்"
+  },
+  {
+   "text": "ஆனா நீ விட்டுட்ட. கணவருக்கு பணிவிடை செஞ்சு நான் சேர்த்த தவ வலிமையால சொல்றேன்.",
+   "mood": "emotional",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) raising both hands to the sky, a faint golden aura around her, wind whipping her saree, low angle"
+  },
+  {
+   "text": "இன்னிலிருந்து முப்பத்தாறாவது வருஷத்துல, உன் யாதவ குலமே ஒருத்தருக்கொருத்தர் சண்டை போட்டு அழியும்.",
+   "mood": "reveal",
+   "screen": "Distant lightning over the sea and the golden city of Dwaraka on the horizon, ominous dark clouds, wide shot"
+  },
+  {
+   "text": "நீயும் தனியா காட்டுல உயிர் விடுவ. இன்னிக்கு பரத குலப் பெண்கள் அழுற மாதிரி, அன்னிக்கு யாதவப் பெண்களும் அழுவாங்க.",
+   "mood": "reveal",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), face fierce and tearful, golden rim light against a black sky"
+  },
+  {
+   "text": "எல்லாரும் உறைஞ்சு போனாங்க. கடவுளுக்கே சாபமா?",
+   "mood": "suspense",
+   "screen": "Yudhishthira (calm bearded king, simple crown, white and gold robes), Arjuna (tall dark-skinned archer, long hair, blue and gold armour, Gandiva bow on his back) and the other Pandavas frozen in shock, wide-eyed, wind blowing dust around them"
+  },
+  {
+   "text": "கிருஷ்ணர் சிரிச்சாரு. அம்மா, இது எனக்கு முன்னாடியே தெரியும். யாதவர்களை என்னைத் தவிர யாராலும் அழிக்க முடியாது.",
+   "mood": "reveal",
+   "screen": "Close-up of Krishna (dark blue skin, peacock feather in his crown, yellow silk, garland of wildflowers, gentle knowing smile) smiling peacefully, hands folded toward Gandhari, soft divine glow"
+  },
+  {
+   "text": "நீங்க சொன்னது எனக்கு உதவி தான் அம்மான்னு சொல்லி, அந்த சாபத்தை அமைதியா ஏத்துக்கிட்டாரு.",
+   "mood": "emotional",
+   "screen": "Krishna (dark blue skin, peacock feather in his crown, yellow silk, garland of wildflowers, gentle knowing smile) bowing his head slightly before Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), palms joined, a peaceful golden glow around them, wide shot at dusk"
+  },
+  {
+   "text": "அந்த சாபம் பொய்க்கலை. முப்பத்தாறாவது வருஷத்துல, பிரபாசத்துல யாதவர்கள் தங்களுக்குள்ளேயே மோதி அழிஞ்சாங்க. அது மௌசல பருவத்தோட கதை.",
+   "mood": "emotional",
+   "screen": "Wide shot of the seashore at Prabhasa at sunset, tall reeds bending in a strong wind, abandoned chariots, a lonely empty beach"
+  },
+  {
+   "text": "இந்த பக்கம், போருக்கு அப்புறம் பதினைஞ்சு வருஷம் காந்தாரி யுதிஷ்டிரனோட அரண்மனையில வாழ்ந்தா.",
+   "mood": "calm",
+   "screen": "Yudhishthira (calm bearded king, simple crown, white and gold robes) respectfully serving food to aged Gandhari (silver hair, plain white cotton saree, folded silk blindfold over her eyes, serene lined face) and aged Dhritarashtra (white beard, plain white cotton robes, pale unfocused eyes) in a quiet palace hall"
+  },
+  {
+   "text": "அப்புறம் திருதராஷ்டிரனோட காட்டுக்கு கிளம்பினா. கூட குந்தியும். பாண்டவர்களோட அம்மா, கௌரவர்களோட அம்மா கூடவே போனா.",
+   "mood": "emotional",
+   "screen": "aged Gandhari (silver hair, plain white cotton saree, folded silk blindfold over her eyes, serene lined face), aged Dhritarashtra (white beard, plain white cotton robes, pale unfocused eyes) and aged Kunti (grey hair, plain white cotton saree, serene face) leaving the Hastinapura gate on foot, the Pandavas weeping behind them, wide shot, morning"
+  },
+  {
+   "text": "பீமன் கேட்டான், அம்மா நீங்க ஏன் போறீங்க? குந்தி சொன்னா, பெரியவங்களுக்கு சேவை செய்யறது தான் இப்போ என் தர்மம்.",
+   "mood": "calm",
+   "screen": "aged Kunti (grey hair, plain white cotton saree, serene face) gently refusing as Bhima (huge muscular warrior, broad chest, thick moustache) pleads with folded hands at the city gate, morning light"
+  },
+  {
+   "text": "குந்தி தோள்ல காந்தாரி கை வச்சு நடந்தா. காந்தாரி தோள்ல திருதராஷ்டிரன் கை வச்சு நடந்தாரு.",
+   "mood": "emotional",
+   "screen": "Side view of aged Kunti (grey hair, plain white cotton saree, serene face) leading the way along a forest path, aged Gandhari (silver hair, plain white cotton saree, folded silk blindfold over her eyes, serene lined face) with her hand on Kunti's shoulder, aged Dhritarashtra (white beard, plain white cotton robes, pale unfocused eyes) with his hand on Gandhari's shoulder, soft green light"
+  },
+  {
+   "text": "அரண்மனை வசதி எல்லாம் விட்டு, மரப்பட்டை ஆடை கட்டி, பழங்களும் தண்ணியும் மட்டும் சாப்பிட்டு, கடுமையான விரதம் இருந்தாங்க.",
+   "mood": "calm",
+   "screen": "aged Gandhari (silver hair, plain white cotton saree, folded silk blindfold over her eyes, serene lined face) and aged Kunti (grey hair, plain white cotton saree, serene face) sitting on a deerskin mat outside a leaf hut in a forest hermitage, simple bowls of fruit, morning mist"
+  },
+  {
+   "text": "ஒரு நாள் காந்தாரி வியாசர் கிட்ட கெஞ்சினா. போன பிள்ளைகளை ஒரே ஒரு தடவை, இந்த கிழவனுக்கும், இந்த பெண்களுக்கும் காட்டுங்க.",
+   "mood": "emotional",
+   "screen": "aged Gandhari (silver hair, plain white cotton saree, folded silk blindfold over her eyes, serene lined face) with folded hands pleading before Vyasa (dark-skinned sage, long matted grey hair and beard, ochre robes, rudraksha beads) outside a forest hut at twilight, other widowed women behind her"
+  },
+  {
+   "text": "கங்கைக் கரையில தவம். ஒரு ராத்திரி, வியாசர் அருளால, இறந்த பிள்ளைகள் எல்லாரும் கங்கையில இருந்து எழுந்து வந்ததா மகாபாரதம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Night on the Ganga, shining spirit figures of warriors rising peacefully from the moonlit water, glowing softly, wide shot"
+  },
+  {
+   "text": "ஒரு நாள், காட்டுல பெரிய தீ பரவுச்சு. மூணு பேரும் ஓடலை.",
+   "mood": "suspense",
+   "screen": "Wide shot of a distant orange glow rising behind a forest at dusk, smoke drifting across the sky, birds flying away"
+  },
+  {
+   "text": "கிழக்கு நோக்கி யோகத்துல உக்காந்தாங்க. அமைதியா அந்த தீயோட கலந்தாங்க. சஞ்சயன் மட்டும் இமயமலைக்குப் போனான்.",
+   "mood": "reveal",
+   "screen": "Silhouettes of three elders seated peacefully in meditation facing the east, a warm golden glow surrounding them, serene and symbolic"
+  },
+  {
+   "text": "இந்த செய்தியை நாரதர் வந்து யுதிஷ்டிரன் கிட்ட சொன்னாரு. பாண்டவர்கள் கதறி அழுதாங்க. கங்கைக் கரையில இறுதிக் கடன்களை செஞ்சாங்க.",
+   "mood": "emotional",
+   "screen": "Yudhishthira (calm bearded king, simple crown, white and gold robes) and his brothers in white performing rites on the Ganga steps at dawn, offering water, lamps floating on the river"
+  },
+  {
+   "text": "கல்யாணத்துக்கு முன்னால கட்டின அந்த கண் கட்டு, கடைசி வரைக்கும் அவிழவே இல்லை.",
+   "mood": "emotional",
+   "screen": "Close-up of a folded maroon silk cloth resting on a smooth river stone in soft morning light, peaceful"
+  },
+  {
+   "text": "இதுதான் காந்தாரி. கண்ணைக் கட்டினா, ஆனா தர்மத்தை கட்டலை. சொந்த மகனுக்கு கூட பொய் சொல்லலை.",
+   "mood": "reveal",
+   "screen": "Portrait of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) with a gentle divine halo behind her, peaceful expression, golden light"
+  },
+  {
+   "text": "நீங்க சொல்லுங்க. காந்தாரி கிருஷ்ணருக்கு குடுத்த சாபம் நியாயமா? கமெண்ட்ல சொல்லுங்க.",
+   "mood": "calm",
+   "screen": "Krishna (dark blue skin, peacock feather in his crown, yellow silk, garland of wildflowers, gentle knowing smile) and Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) facing each other in silhouette against a golden sunset, wide shot"
+  },
+  {
+   "text": "அடுத்த வீடியோவில, முருகனோட அறுபடை வீடு முழு கதை. ஆறு வீடுகளும் எப்படி தோன்றின? பாருங்க.",
+   "mood": "calm",
+   "screen": "Murugan (young radiant god, dark skin, golden crown, vel spear in hand, peacock beside him) standing on a hill temple at sunrise, wide shot"
+  }
+ ]
+}

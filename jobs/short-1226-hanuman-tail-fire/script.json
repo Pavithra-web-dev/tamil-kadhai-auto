@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "ராமாயணம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "அனுமன் லங்கையையே எரிச்சாருன்னு எல்லாருக்கும் தெரியும். ஆனா அவர் வாலுல வச்ச தீ, ஏன் அவரை சுடலை?",
+   "mood": "suspense",
+   "screen": "Close-up of Hanuman (mighty vanara with a gentle monkey face, golden-orange fur, golden crown and ornaments, red loincloth, long curling tail, mace) looking calmly over his shoulder at his own tail glowing with flames, golden city of Lanka behind at night, he is unharmed and serene"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அனுமன் பலசாலி, அதனால தான்னு. ஆனா வால்மீகி ராமாயணம் சொல்ற காரணம் வேற.",
+   "mood": "calm",
+   "screen": "Close-up of an old palm-leaf manuscript by an oil lamp, a small painting of a flying monkey on it"
+  },
+  {
+   "text": "அசோக வனத்துல சீதையை பாத்துட்டு, அனுமன் வனத்தையே துவம்சம் பண்ணினாரு. ராவணனோட காவலர்கள் அவரை கட்டி சபைக்கு கொண்டு போனாங்க.",
+   "mood": "action",
+   "screen": "Wide shot of Hanuman (mighty vanara with a gentle monkey face, golden-orange fur, golden crown and ornaments, red loincloth, long curling tail, mace) being led into a grand golden throne hall, bound with ropes, standing tall and unafraid"
+  },
+  {
+   "text": "ராவணன் சொன்னான். குரங்குக்கு வால் தான் பெருமை. அந்த வாலுக்கு தீ வைங்க.",
+   "mood": "suspense",
+   "screen": "Low angle shot of Ravana (ten-headed demon king, dark skin, golden crowns on every head, heavy gold jewellery, maroon silk) on his golden throne pointing with an angry command, courtiers around him"
+  },
+  {
+   "text": "வால் முழுக்க துணி சுத்தி, எண்ணெய் ஊத்தி, தீ வச்சாங்க. லங்கை தெருக்கள்ல அவரை ஊர்வலமா இழுத்துட்டு போனாங்க.",
+   "mood": "action",
+   "screen": "Medium shot of guards leading Hanuman (mighty vanara with a gentle monkey face, golden-orange fur, golden crown and ornaments, red loincloth, long curling tail, mace) through a crowded golden street of Lanka, his tail wrapped in cloth and lit with flames, the crowd watching"
+  },
+  {
+   "text": "அந்த செய்தி ராட்சசிகள் மூலமா அசோக வனத்துல இருந்த சீதைக்கு போச்சு.",
+   "mood": "suspense",
+   "screen": "Close-up of Sita (gentle princess in a simple pale yellow saree, long braid, sorrowful but radiant face) under an Ashoka tree, eyes widening as she hears the news, flowers falling around her"
+  },
+  {
+   "text": "சீதை கண்ணை மூடி அக்னி பகவான் கிட்ட வேண்டினாங்க. நான் பதிவிரதையா இருந்தா, அனுமனுக்கு குளிர்ச்சியா இருன்னு.",
+   "mood": "emotional",
+   "screen": "Sita (gentle princess in a simple pale yellow saree, long braid, sorrowful but radiant face) with folded hands and eyes closed in prayer beside a small fire, soft golden light on her face, medium shot"
+  },
+  {
+   "text": "அந்த நொடி தீ எரிஞ்சுக்கிட்டே இருந்துச்சு. ஆனா அனுமனுக்கு அது பனி மாதிரி குளிர்ச்சியா இருந்துச்சு.",
+   "mood": "reveal",
+   "screen": "Close-up of Hanuman (mighty vanara with a gentle monkey face, golden-orange fur, golden crown and ornaments, red loincloth, long curling tail, mace) smiling in surprise as the flames on his tail glow soft and blue-white like cool light"
+  },
+  {
+   "text": "அனுமனே யோசிச்சாரு. இது சீதையோட அருள், ராமரோட சக்தி. அப்பா வாயுவோட நண்பன் அக்னியோட உதவி.",
+   "mood": "calm",
+   "screen": "Agni (fire god, red-gold skin, two faces, flames for hair, riding a ram, calm expression) appearing faintly in the flames, gently nodding toward Hanuman (mighty vanara with a gentle monkey face, golden-orange fur, golden crown and ornaments, red loincloth, long curling tail, mace), wind swirling around them, medium shot"
+  },
+  {
+   "text": "உடனே கட்டை உடைச்சு கூரை மேல தாவினாரு. அதே தீயால லங்கை மாளிகைகள் ஒண்ணொண்ணா எரிஞ்சுது.",
+   "mood": "action",
+   "screen": "Wide night shot of Hanuman (mighty vanara with a gentle monkey face, golden-orange fur, golden crown and ornaments, red loincloth, long curling tail, mace) leaping across golden rooftops of Lanka, orange flames rising from distant palace towers behind him, no people in danger"
+  },
+  {
+   "text": "ஆனா ஒரே ஒரு இடம் மட்டும் தீயே தொடலை. சீதை இருந்த அசோக வனம்.",
+   "mood": "reveal",
+   "screen": "Wide shot of a peaceful green Ashoka grove glowing softly while an orange glow lights the sky beyond its walls, Sita (gentle princess in a simple pale yellow saree, long braid, sorrowful but radiant face) sitting safely under a tree"
+  },
+  {
+   "text": "தீயை சுட வச்சதும் அன்பு. சுடாம வச்சதும் அன்பு. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Hanuman (mighty vanara with a gentle monkey face, golden-orange fur, golden crown and ornaments, red loincloth, long curling tail, mace) bowing with folded hands before Sita (gentle princess in a simple pale yellow saree, long braid, sorrowful but radiant face) in the Ashoka grove at dawn, smoke clearing in the sky, warm light"
+  }
+ ]
+}

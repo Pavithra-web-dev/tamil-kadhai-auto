@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "மகாபாரதம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "காந்தாரியைப் பத்தி தீர்ப்பு சொல்றதுக்கு முன்னாடி, கல்யாணத்துக்கு முன்னாலயே அவ ஏன் இருட்டைத் தேர்ந்தெடுத்தான்னு தெரிஞ்சுக்கோங்க.",
+   "mood": "suspense",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), chin raised, bright golden rim light, dark background"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, குருடனுக்கு கல்யாணம் பண்ணி வச்சாங்களேங்கிற கோபம்னு. ஆனா வியாசர் சொல்றது வேற.",
+   "mood": "calm",
+   "screen": "Close-up of an old palm-leaf manuscript of the Mahabharata open beside an oil lamp, warm glow"
+  },
+  {
+   "text": "காந்தார ராஜா சுபலனோட மகள் காந்தாரி. சிவ பக்தை. நூறு பிள்ளைகள் பிறக்கும்னு ஹரன் கிட்ட வரம் வாங்கினவ.",
+   "mood": "calm",
+   "screen": "young Gandhari (Gandhara princess, fair skin, large dark eyes, long black hair with jasmine, maroon silk dress with gold border, gold earrings) praying before a Shiva lingam in a small stone shrine, soft blue divine glow, oil lamps"
+  },
+  {
+   "text": "அந்த வரத்தைக் கேட்டு, பீஷ்மர் பார்வையில்லாத திருதராஷ்டிரனுக்காக அவளைப் பெண் கேட்டாரு.",
+   "mood": "calm",
+   "screen": "Bhishma (tall elderly warrior, long white beard and hair, white robes, silver armour) sending royal envoys with gifts toward the mountains, wide shot"
+  },
+  {
+   "text": "செய்தி அவ காதுக்கு வந்துச்சு. உன் கணவருக்கு கண்ணு தெரியாது.",
+   "mood": "emotional",
+   "screen": "Close-up of young Gandhari (Gandhara princess, fair skin, large dark eyes, long black hair with jasmine, maroon silk dress with gold border, gold earrings) hearing the news, eyes wide, standing still by a window"
+  },
+  {
+   "text": "அவ அழலை. ஒரு துணியை எடுத்தா. பல மடிப்பா மடிச்சா.",
+   "mood": "suspense",
+   "screen": "Close-up of the hands of young Gandhari (Gandhara princess, fair skin, large dark eyes, long black hair with jasmine, maroon silk dress with gold border, gold earrings) folding a long maroon silk cloth again and again, lamp glow"
+  },
+  {
+   "text": "கண்கள் மேல இறுக்கமா கட்டிக்கிட்டா. கணவரை விட நான் மேலா இருக்கக் கூடாது.",
+   "mood": "reveal",
+   "screen": "Close-up of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) having just tied the silk over her eyes, resolute, bright window light behind her"
+  },
+  {
+   "text": "அவர் பாக்காத உலகத்தை, நானும் பாக்க மாட்டேன். அது தான் வியாசர் சொல்ற காரணம். பக்தி, கோபம் இல்லை.",
+   "mood": "emotional",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) standing beside Dhritarashtra (tall broad-shouldered blind king, pale unfocused eyes, greying beard, golden crown, white silk and gold ornaments) at the wedding fire, holding his hand, warm amber light"
+  },
+  {
+   "text": "அன்னிக்கு கட்டின கட்டு, அவ உயிர் போற வரைக்கும் அவிழவே இல்லை. தன் நூறு மகன்களோட முகத்தைக் கூட அவ பாக்கலை.",
+   "mood": "calm",
+   "screen": "Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) holding a baby in a palace nursery full of cradles, her blindfolded face turned toward the child, soft light"
+  },
+  {
+   "text": "ஆனா போர் முடிஞ்ச பிறகு, ஒரே ஒரு தடவை, அந்த கட்டுக்கு கீழே இருந்து அவ பார்வை வெளியே வந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Extreme close-up of the lower edge of the blindfold of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), a thin beam of light slipping out downward"
+  },
+  {
+   "text": "கால்ல விழுந்த யுதிஷ்டிரனோட கால் விரல் நுனியில அது பட்டுச்சு. அந்த நகம் கருத்துப் போச்சு.",
+   "mood": "reveal",
+   "screen": "Yudhishthira (calm bearded king, simple crown, white and gold robes) kneeling with folded hands before Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face), a faint beam of light touching his toe, dramatic contrast"
+  },
+  {
+   "text": "அவ்வளவு வருஷம் அடக்கி வச்ச தவ வலிமை அது. அந்த பார்வையோட முழு கதை, அவ கிருஷ்ணருக்கு குடுத்த சாபம், எல்லாம் முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Portrait of Gandhari (regal queen, fair skin, long black hair in a braid with jasmine, deep maroon silk saree with gold border, a folded silk blindfold tied over her eyes, gold earrings, calm dignified face) with a soft halo behind her, peaceful but powerful, golden light"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "முருகன் கதைகள்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "முருகன் ஏறி வர்ற அந்த மயில், ஒரு காலத்துல கடல் நடுவுல நின்ன ஒரு பெரிய மாமரம். அதுவும் அவரோட எதிரி!",
+   "mood": "suspense",
+   "screen": "Close-up of a magnificent peacock with a shimmering blue-green tail spreading its tail behind Murugan (young radiant god, warm brown skin, gentle face, tall golden crown, sacred ash and a red tilak on his forehead, gold ornaments, red silk dhoti, holding a tall golden Vel spear), who looks into the distance with calm power, golden rim light, stormy sea behind"
+  },
+  {
+   "text": "எல்லாரும் நினைக்கிறது, மயில் அழகா இருக்கு, அதனால முருகன் தேர்ந்தெடுத்தாருன்னு. ஆனா கந்த புராணம் சொல்ற கதை வேற.",
+   "mood": "calm",
+   "screen": "Close-up of an old palm-leaf manuscript by an oil lamp, a single peacock feather resting on it"
+  },
+  {
+   "text": "அசுர ராஜா சூரபத்மன் தேவர்களை அடிமையா வச்சிருந்தான். அவனை வெல்ல முருகன் திருச்செந்தூர் கடற்கரையில படையோட வந்தாரு.",
+   "mood": "action",
+   "screen": "Low angle shot of Surapadman (towering asura king, dark armour, golden crown, fierce eyes, thick moustache) on a dark throne, storm clouds behind, and far away an army camp glowing on a seashore"
+  },
+  {
+   "text": "போர்ல சூரனோட தம்பிகள், மகன்கள் எல்லாரும் விழுந்தாங்க. கடைசியில சூரன் மட்டும் தனியா நின்னான்.",
+   "mood": "suspense",
+   "screen": "Wide shot of Surapadman (towering asura king, dark armour, golden crown, fierce eyes, thick moustache) standing alone on a dark beach under a fiery orange sky, empty banners fluttering behind him"
+  },
+  {
+   "text": "தப்பிக்க அவன் ஒரு மாயம் பண்ணினான். கடல் நடுவுல ஒரு பெரிய மாமரமா மாறி நின்னான்.",
+   "mood": "suspense",
+   "screen": "Wide shot of a gigantic dark mango tree rising out of a stormy sea, lightning cracking around it"
+  },
+  {
+   "text": "முருகன் தன் வேலை வீசினாரு. அந்த மாமரம் நடுவுல ரெண்டா பிளந்துச்சு.",
+   "mood": "action",
+   "screen": "Low angle shot of Murugan (young radiant god, warm brown skin, gentle face, tall golden crown, sacred ash and a red tilak on his forehead, gold ornaments, red silk dhoti, holding a tall golden Vel spear) hurling his glowing golden Vel, a streak of golden light flying across the sea toward the tree"
+  },
+  {
+   "text": "ஆனா முருகன் அவனை முழுசா அழிக்கலை. கடைசி நொடியில சூரன் முருகனோட உண்மை உருவத்தை பாத்து சரணடைஞ்சான்.",
+   "mood": "emotional",
+   "screen": "Low angle shot of a vast cosmic form of Murugan (young radiant god, warm brown skin, gentle face, tall golden crown, sacred ash and a red tilak on his forehead, gold ornaments, red silk dhoti, holding a tall golden Vel spear) filling the sky, a tiny figure of Surapadman (towering asura king, dark armour, golden crown, fierce eyes, thick moustache) looking up in awe from the waves with folded hands"
+  },
+  {
+   "text": "ஒரு பாதி மயிலா மாறுச்சு. முருகன் அதை தன் வாகனமா ஏத்துக்கிட்டாரு.",
+   "mood": "reveal",
+   "screen": "a magnificent peacock with a shimmering blue-green tail rising out of the glowing split trunk, bowing its head before Murugan (young radiant god, warm brown skin, gentle face, tall golden crown, sacred ash and a red tilak on his forehead, gold ornaments, red silk dhoti, holding a tall golden Vel spear), sunrise over the sea, medium shot"
+  },
+  {
+   "text": "இன்னொரு பாதி சேவலா மாறுச்சு. அதை தன் கொடியில வச்சாரு. அதனால தான் அவருக்கு சேவல் கொடியோன்னு பேரு.",
+   "mood": "reveal",
+   "screen": "A proud rooster perched on a tall golden banner pole beside Murugan (young radiant god, warm brown skin, gentle face, tall golden crown, sacred ash and a red tilak on his forehead, gold ornaments, red silk dhoti, holding a tall golden Vel spear), the banner flying in the sea wind, wide shot"
+  },
+  {
+   "text": "யோசிச்சு பாருங்க. தன்னை அழிக்க வந்த எதிரியையே தன் பக்கத்துலயே வச்சுக்கிட்டாரு.",
+   "mood": "emotional",
+   "screen": "Close-up of Murugan (young radiant god, warm brown skin, gentle face, tall golden crown, sacred ash and a red tilak on his forehead, gold ornaments, red silk dhoti, holding a tall golden Vel spear) gently stroking the neck of a magnificent peacock with a shimmering blue-green tail, soft warm light, kind smile"
+  },
+  {
+   "text": "அது தான் சூரசம்ஹாரம். அழிப்பு இல்ல, அகங்காரத்தை மாத்துறது. அதனால தான் கந்த சஷ்டி அன்னைக்கு திருச்செந்தூர்ல லட்சக்கணக்கானவங்க கூடுறாங்க.",
+   "mood": "calm",
+   "screen": "Wide shot of a huge crowd of devotees on the Thiruchendur beach at sunset, the temple tower and oil lamps glowing"
+  },
+  {
+   "text": "எதிரிக்கும் கருணை காட்டுறவன் தான் உண்மையான வீரன். அறுபடை வீடு முழு கதை channel-ல இருக்கு. வெற்றிவேல் முருகனுக்கு அரோகரா!",
+   "mood": "reveal",
+   "screen": "Murugan (young radiant god, warm brown skin, gentle face, tall golden crown, sacred ash and a red tilak on his forehead, gold ornaments, red silk dhoti, holding a tall golden Vel spear) riding a magnificent peacock with a shimmering blue-green tail across a golden sky, Vel raised in blessing, radiant light, wide shot"
+  }
+ ]
+}

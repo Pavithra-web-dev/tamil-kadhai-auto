@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "series": "தசாவதாரம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "பரசுராமரை ஒரு வீரனா உங்களுக்கு தெரியும். ஆனா தன் சொந்த அம்மாவுக்கு எதிரான கட்டளையை அவர் ஏன் கேட்டாரு?",
+   "mood": "suspense",
+   "screen": "Close-up of Parashurama (young sage-warrior, tall and muscular, matted hair tied up, white beard stubble, saffron dhoti, sacred thread, axe resting on his shoulder) with a troubled face, eyes glistening, fire-lit dusk sky behind him"
+  },
+  {
+   "text": "பலர் நினைக்கிறது, அவர் கோபக்காரர், கொடூரமானவர்னு. ஆனா கதையோட முடிவு வேற.",
+   "mood": "calm",
+   "screen": "An old palm-leaf manuscript open beside a brass lamp, a small axe painted on the page, close-up"
+  },
+  {
+   "text": "ஜமதக்னி முனிவரோட மனைவி ரேணுகா. தினமும் நதியிலிருந்து பூஜைக்கு தண்ணி கொண்டு வருவாங்க.",
+   "mood": "calm",
+   "screen": "Renuka (gentle sage's wife, simple maroon cotton saree, hair in a bun, kind face, clay water pot) walking to a calm river at dawn carrying a clay pot, misty forest, wide shot"
+  },
+  {
+   "text": "ஒரு நாள் நதியில, சித்ரரதன்ங்கிற கந்தர்வ ராஜா தன் மனைவிகளோட விளையாடுறதை பார்த்தாங்க. ஒரு நொடி மனசு அலைஞ்சுது.",
+   "mood": "suspense",
+   "screen": "Renuka (gentle sage's wife, simple maroon cotton saree, hair in a bun, kind face, clay water pot) at the riverbank pausing with her water pot, looking toward a distant shimmering celestial chariot in the mist"
+  },
+  {
+   "text": "தாமதமா ஆசிரமம் திரும்பினாங்க. தவ சக்தியால ஜமதக்னிக்கு எல்லாம் தெரிஞ்சுது.",
+   "mood": "suspense",
+   "screen": "Jamadagni (stern elderly sage, long white beard, matted hair, saffron robes, rudraksha beads, piercing eyes) seated by a sacred fire, eyes opening sharply as Renuka (gentle sage's wife, simple maroon cotton saree, hair in a bun, kind face, clay water pot) returns late at the hermitage gate"
+  },
+  {
+   "text": "கோபத்துல அவர் தன் பிள்ளைகள் கிட்ட கட்டளையிட்டாரு. உங்க அம்மாவை கொல்லுங்க.",
+   "mood": "action",
+   "screen": "Low angle shot of Jamadagni (stern elderly sage, long white beard, matted hair, saffron robes, rudraksha beads, piercing eyes) pointing with a commanding hand, his four elder sons stepping back in shock"
+  },
+  {
+   "text": "மூத்த நாலு பிள்ளைகளும் மறுத்தாங்க. அந்த கோபத்துல அவங்களை உணர்வில்லாத கல் மாதிரி ஆக சபிச்சாரு.",
+   "mood": "emotional",
+   "screen": "Four young men in white dhotis frozen still like statues in a hermitage courtyard, grey light"
+  },
+  {
+   "text": "கடைசியா கடைசி பிள்ளை பரசுராமர். அவருக்கு தெரியும், தவ சக்தி உள்ள அப்பாவால எதையும் திருப்பி தர முடியும்.",
+   "mood": "suspense",
+   "screen": "Parashurama (young sage-warrior, tall and muscular, matted hair tied up, white beard stubble, saffron dhoti, sacred thread, axe resting on his shoulder) standing before Jamadagni (stern elderly sage, long white beard, matted hair, saffron robes, rudraksha beads, piercing eyes), jaw tight, axe in hand, deep thought"
+  },
+  {
+   "text": "அவர் கட்டளையை நிறைவேத்தினாரு. அந்த தருணம் ஆசிரமமே அமைதியாயிடுச்சு.",
+   "mood": "reveal",
+   "screen": "Wide shot of the silent hermitage at dusk, a long shadow of an axe falling across the empty courtyard, birds flying away, no person shown"
+  },
+  {
+   "text": "ஜமதக்னி மனம் இளகி சொன்னாரு. மகனே, என்ன வரம் வேணும் கேளு.",
+   "mood": "emotional",
+   "screen": "Close-up of Jamadagni (stern elderly sage, long white beard, matted hair, saffron robes, rudraksha beads, piercing eyes)'s face softening, tears in his eyes, oil lamp light"
+  },
+  {
+   "text": "பரசுராமர் கேட்டது ஒண்ணே ஒண்ணு தான். என் அம்மா உயிரோட திரும்பணும். நடந்தது எதுவுமே அவங்களுக்கு நினைவுல இருக்கக் கூடாது. அண்ணன்களும் திரும்பணும்.",
+   "mood": "reveal",
+   "screen": "Parashurama (young sage-warrior, tall and muscular, matted hair tied up, white beard stubble, saffron dhoti, sacred thread, axe resting on his shoulder) kneeling with folded hands before Jamadagni (stern elderly sage, long white beard, matted hair, saffron robes, rudraksha beads, piercing eyes), pleading, warm golden light"
+  },
+  {
+   "text": "தூக்கத்துலிருந்து எழுந்த மாதிரி ரேணுகா எழுந்தாங்க. நாலு அண்ணன்களும் திரும்ப வந்தாங்க.",
+   "mood": "emotional",
+   "screen": "Renuka (gentle sage's wife, simple maroon cotton saree, hair in a bun, kind face, clay water pot) sitting up as if waking from sleep, smiling gently at Parashurama (young sage-warrior, tall and muscular, matted hair tied up, white beard stubble, saffron dhoti, sacred thread, axe resting on his shoulder), the four brothers around them, dawn light"
+  },
+  {
+   "text": "கீழ்ப்படிதல், ஆனா கருணையோட. அது தான் பரசுராமர். முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Parashurama (young sage-warrior, tall and muscular, matted hair tied up, white beard stubble, saffron dhoti, sacred thread, axe resting on his shoulder) embracing Renuka (gentle sage's wife, simple maroon cotton saree, hair in a bun, kind face, clay water pot) at the hermitage at sunrise, Jamadagni (stern elderly sage, long white beard, matted hair, saffron robes, rudraksha beads, piercing eyes) blessing them, golden light"
+  }
+ ]
+}

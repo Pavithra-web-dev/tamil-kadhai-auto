@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "தசாவதாரம்",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "விஷ்ணுவோட முதல் அவதாரம் மீன்னு உங்களுக்கு தெரியும். ஆனா ஏன் ஒரு வீரனா இல்லாம, ஒரு மீனா வந்தாரு?",
+   "mood": "suspense",
+   "screen": "Low angle shot of Matsya (Vishnu's fish avatar: a colossal shining golden fish with shimmering scales and a single great horn on its head) leaping out of a stormy ocean at night, golden light against black clouds"
+  },
+  {
+   "text": "பரீக்ஷித்து மகாராஜாவே இதே கேள்வியை சுகப் பிரம்ம ரிஷி கிட்ட கேட்டாரு. பாகவதம் சொல்ற பதில் இது தான்.",
+   "mood": "calm",
+   "screen": "King Parikshit (young king, simple white silk, folded hands) sitting before Shuka (young radiant sage, long hair, simple saffron cloth) under a tree by the Ganga, medium shot"
+  },
+  {
+   "text": "திராவிட தேசத்து ராஜா சத்யவிரதன், நதியில தர்ப்பணம் பண்ணும் போது, அவர் உள்ளங்கை தண்ணியில ஒரு சின்ன மீன் வந்துச்சு.",
+   "mood": "calm",
+   "screen": "Close-up of the cupped hands of King Satyavrata (middle-aged king living as a sage, grey-streaked beard, white dhoti and angavastram, rudraksha beads, gentle face) in a river at sunrise, a tiny shining silver-gold fish glowing in the water"
+  },
+  {
+   "text": "என்னை காப்பாத்துங்கன்னு அது கெஞ்சிச்சு. ராஜா கமண்டலத்துல போட்டாரு. ஒரே இரவுல அது கமண்டலத்தையே நிறைச்சுது.",
+   "mood": "action",
+   "screen": "A brass water pot in a hermitage overflowing with a glowing silver-gold fish, morning light, close-up"
+  },
+  {
+   "text": "பானை, குளம், ஏரி, கடைசியா கடல். எங்க விட்டாலும் அது வளர்ந்துக்கிட்டே இருந்துச்சு.",
+   "mood": "action",
+   "screen": "Wide shot of King Satyavrata (middle-aged king living as a sage, grey-streaked beard, white dhoti and angavastram, rudraksha beads, gentle face) on a seashore as a giant golden fish swims into the waves"
+  },
+  {
+   "text": "அப்போ தான் பகவான் உண்மையை சொன்னாரு. இன்னும் ஏழு நாள்ல, மூணு உலகமும் பிரளய தண்ணிக்குள்ள மூழ்கப் போகுது.",
+   "mood": "suspense",
+   "screen": "Matsya (Vishnu's fish avatar: a colossal shining golden fish with shimmering scales and a single great horn on its head) glowing in the sea, speaking to the kneeling king, dark storm clouds on the horizon"
+  },
+  {
+   "text": "முதல் காரணம் இது தான். உலகமே தண்ணியா இருக்கும் போது, காப்பாத்த வர்றவரும் தண்ணியில வாழ்றவரா இருக்கணும்.",
+   "mood": "reveal",
+   "screen": "Wide aerial shot of an endless flood ocean under a stormy sky, only a lone boat visible"
+  },
+  {
+   "text": "ரிஷிகளும் விதைகளும் இருந்த படகை, வாசுகியை கயிறா வச்சு தன் கொம்புல கட்டி, பிரளயம் முழுக்க இழுத்துட்டு போனாரு.",
+   "mood": "action",
+   "screen": "A wooden boat tied by an emerald serpent rope to the horn of Matsya (Vishnu's fish avatar: a colossal shining golden fish with shimmering scales and a single great horn on its head), pulled through giant waves, sages inside, wide shot"
+  },
+  {
+   "text": "ரெண்டாவது காரணம். பிரம்மா தூங்கும் போது, ஹயக்ரீவன்ங்கிற அசுரன் வேதங்களை திருடி கடலுக்கு அடியில ஒளிச்சு வச்சான்.",
+   "mood": "suspense",
+   "screen": "Hayagriva the asura (hulking dark demon with a horse-like head, glowing red eyes, black armour) diving into a dark sea with glowing palm-leaf Vedas"
+  },
+  {
+   "text": "ஆழ்கடல்ல போய், அந்த வேதங்களை மீட்டு குடுத்தது இந்த மீன் தான்.",
+   "mood": "reveal",
+   "screen": "Matsya (Vishnu's fish avatar: a colossal shining golden fish with shimmering scales and a single great horn on its head) rising from the deep with the glowing Vedas on its horn, golden rays from above"
+  },
+  {
+   "text": "சுகர் ஒண்ணு சொல்றாரு. காத்து எந்த உருவத்துல நுழைஞ்சாலும் அது காத்து தான். பகவான் மீனா வந்தாலும் அவர் பகவான் தான்.",
+   "mood": "emotional",
+   "screen": "Close-up of the serene face of Shuka (young radiant sage, long hair, simple saffron cloth) speaking gently, soft golden light"
+  },
+  {
+   "text": "ஒரு சின்ன மீனுக்கு காட்டின கருணை தான், உலகத்தையே காப்பாத்திச்சு. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "King Satyavrata (middle-aged king living as a sage, grey-streaked beard, white dhoti and angavastram, rudraksha beads, gentle face) with folded hands at the prow of the boat, the glowing Matsya (Vishnu's fish avatar: a colossal shining golden fish with shimmering scales and a single great horn on its head) beside it, calm sea at sunrise"
+  }
+ ]
+}

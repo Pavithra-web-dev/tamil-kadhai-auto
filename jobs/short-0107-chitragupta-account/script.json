@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "series": "கருட புராணம்",
+ "beats": [
+  {
+   "text": "நீங்க தனியா இருக்கும் போது பண்றதை யாரும் பாக்கலன்னு நினைக்கிறீங்களா? பதினாலு சாட்சிகள் பாக்குறாங்க. அவங்க சொல்றது சித்ரகுப்தன் கிட்ட.",
+   "mood": "suspense",
+   "screen": "Close-up of Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) looking up from his glowing palm-leaf ledger with knowing eyes, lamp light"
+  },
+  {
+   "text": "சித்ரகுப்தன், யமனோட சபையில எல்லாரோட பாவ புண்ணிய கணக்கையும் எழுதுறவர்.",
+   "mood": "calm",
+   "screen": "Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) writing at a carved desk beside the throne of Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) in a vast dim hall"
+  },
+  {
+   "text": "பிரம்மா நீண்ட காலம் தியானம் பண்ணப்போ, அவர் உடம்புல இருந்தே, கையில எழுதுகோலோட வெளிய வந்தவர்னு ஒரு கதை.",
+   "mood": "calm",
+   "screen": "Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) emerging in a burst of light from the meditating Brahma (four-faced creator god, golden skin, white beard, holding the Vedas and a water pot), holding a stylus and inkpot"
+  },
+  {
+   "text": "ஆனா கோடிக்கணக்கான மனுஷங்க. ஒவ்வொரு நொடியும். இதை ஒருத்தர் எப்படி எழுத முடியும்?",
+   "mood": "suspense",
+   "screen": "A vast ancient city seen from above at night, thousands of tiny glowing threads rising from the houses into the sky"
+  },
+  {
+   "text": "கருட புராணம் சொல்லுது. சிரவணர்கள்னு பிரம்மாவோட பிள்ளைகள். ரொம்ப தூரத்துல பேசுறதையும் கேப்பாங்க. மறைவா பண்றதையும் பாப்பாங்க.",
+   "mood": "reveal",
+   "screen": "Mysterious divine messengers in grey-white robes standing invisibly on rooftops at night, listening, moonlight"
+  },
+  {
+   "text": "அவங்க மனைவிகள் சிரவணிகள். பெண்கள் பண்றதை கவனிப்பாங்க. எல்லாத்தையும் சித்ரகுப்தன் கிட்ட சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Grey-robed divine messengers whispering to Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) as he writes swiftly"
+  },
+  {
+   "text": "சித்ரகுப்தன் அந்த கணக்கை படிச்சு முடிச்சதும் தான் யமன் தீர்ப்பு சொல்லுவாரு. அதுல ஒரு வரி கூட விடுபடாது.",
+   "mood": "suspense",
+   "screen": "Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) reading aloud from the glowing ledger while Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) listens on his throne, golden scales glowing between them"
+  },
+  {
+   "text": "மகாபாரதத்துல சகுந்தலை சொல்றா. சூரியன், சந்திரன், காத்து, நெருப்பு, வானம், பூமி, தண்ணீர், உங்க இதயம், யமன், பகல், ராத்திரி, ரெண்டு சந்தி, தர்மம். பதினாலு சாட்சிகள்.",
+   "mood": "reveal",
+   "screen": "Symbolic painting of the sun, moon, wind, fire, sky, earth and water arranged in a circle around a glowing heart, day and night skies"
+  },
+  {
+   "text": "அதனால தான் சித்ரா பௌர்ணமி அன்னைக்கு அவருக்கு பூஜை பண்றாங்க. காஞ்சிபுரத்துல அவருக்கே தனி கோவில் இருக்கு.",
+   "mood": "emotional",
+   "screen": "A small ancient South Indian stone temple under a bright full moon, devotees with lamps"
+  },
+  {
+   "text": "யாரும் பாக்கலன்னாலும், உங்க இதயம் பாக்குது. அது தான் முதல் சாட்சி. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Close-up of a man's face lit by a single lamp, eyes closed in reflection, quiet night"
+  }
+ ]
+}

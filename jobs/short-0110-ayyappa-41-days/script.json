@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "series": "ஐயப்பன்",
+ "beats": [
+  {
+   "text": "பதினெட்டு படி ஏறுறதுக்கு முன்னாடி, நாப்பத்தொரு நாள் ஐயப்பன் மாதிரியே வாழணும். ஏன் நாப்பத்தொரு நாள்?",
+   "mood": "suspense",
+   "screen": "Close-up of a devotee tying a rudraksha mala around his neck before a lamp, black dhoti, quiet dawn"
+  },
+  {
+   "text": "நிறைய பேர் நினைக்கிறது, இது சும்மா ஒரு சடங்கு, கணக்கு ஏதும் இல்லன்னு.",
+   "mood": "calm",
+   "screen": "Ayyappa devotees (men in black and blue dhotis, rudraksha malas, sandal paste and vibhuti on their foreheads, irumudi bundles on their heads) walking barefoot on a village road in the early morning, chanting"
+  },
+  {
+   "text": "நாப்பத்தொரு நாளுக்கு ஒரு மண்டலம்னு பேரு. அதனால தான் சபரிமலை சீசனுக்கே மண்டல காலம்னு பேரு.",
+   "mood": "reveal",
+   "screen": "A calendar-like circle of 41 small lamps glowing on a temple floor, devotees sitting around it"
+  },
+  {
+   "text": "மண்டலம்னா ஒரு முழு சுற்று. ஒரு பழக்கம் உடம்புலயும் மனசுலயும் ஆழமா ஊறணும்னா, ஒரு மண்டலம் தொடர்ந்து பண்ணணும்னு பெரியவங்க சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Priests performing daily abhishekam in a South Indian temple sanctum at dawn, lamps and flowers"
+  },
+  {
+   "text": "அந்த நாட்கள்ல, கருப்பு இல்லன்னா நீல உடை. வெறும் கால். பிரம்மச்சரியம். சைவ சாப்பாடு. தினமும் ரெண்டு வேளை குளியல், சரண கோஷம்.",
+   "mood": "action",
+   "screen": "Ayyappa devotees (men in black and blue dhotis, rudraksha malas, sandal paste and vibhuti on their foreheads, irumudi bundles on their heads) bathing in a temple tank at dawn, then sitting in prayer in black dhotis with lamps"
+  },
+  {
+   "text": "ஏன்? ஐயப்பனே ஒரு பிரம்மச்சாரி. தவக் கோலத்துல யோக நிலையில அமர்ந்திருக்காரு. அவரை பாக்க போறவனும் அதே மாதிரி வாழணும்.",
+   "mood": "reveal",
+   "screen": "Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) seated in deep meditation on a forest hilltop, golden light"
+  },
+  {
+   "text": "மாலை போட்ட நாள்ல இருந்து எல்லாரும் உங்களை சாமின்னு கூப்பிடுவாங்க. நீங்களும் எல்லாரையும் சாமின்னு தான் கூப்பிடணும். பணக்காரனோ ஏழையோ.",
+   "mood": "emotional",
+   "screen": "A rich man and a poor labourer, both in black dhotis with malas, greeting each other with folded hands, smiling"
+  },
+  {
+   "text": "இருமுடியில நெய் நிறைச்ச தேங்காய். நாப்பத்தொரு நாள் சுமந்த பக்தியோட அடையாளம். அதை தலையில வெச்ச பிறகு தான் மலை ஏற முடியும்.",
+   "mood": "calm",
+   "screen": "A guru swamy placing an irumudi bundle on the head of a young devotee in black before a lamp, family watching"
+  },
+  {
+   "text": "கோவில் வாசல்ல எழுதியிருக்கு. தத்வமசி. அது நீ தான். நாப்பத்தொரு நாள் முடிவுல, பக்தனுக்கும் கடவுளுக்கும் இடைவெளி இல்ல.",
+   "mood": "reveal",
+   "screen": "The word Tatvamasi in golden letters above a temple entrance, devotees climbing eighteen golden steps toward it"
+  },
+  {
+   "text": "சுவாமியே சரணம் ஐயப்பா. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Thousands of Ayyappa devotees (men in black and blue dhotis, rudraksha malas, sandal paste and vibhuti on their foreheads, irumudi bundles on their heads) raising their hands toward a glowing hill temple at night"
+  }
+ ]
+}

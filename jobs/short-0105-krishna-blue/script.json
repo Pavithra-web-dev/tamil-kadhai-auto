@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "series": "புராணம்",
+ "beats": [
+  {
+   "text": "கிருஷ்ணர் ஏன் நீல நிறம்? அதுக்கு பதில், விஷ்ணு பிடுங்கின ரெண்டு முடி.",
+   "mood": "suspense",
+   "screen": "Close-up of Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute, gentle smile) smiling, his deep blue skin glowing in soft golden light"
+  },
+  {
+   "text": "நிறைய பேர் நினைக்கிறது, சும்மா அழகுக்காக ஓவியர்கள் நீலம் பூசினாங்கன்னு.",
+   "mood": "calm",
+   "screen": "An old temple painter painting a blue Krishna on a wall with a brush, oil lamp light"
+  },
+  {
+   "text": "கம்சனோட அநியாயம் தாங்காம, பூமாதேவி பசுவா மாறி தேவர்களோட பாற்கடலுக்கு போனா.",
+   "mood": "calm",
+   "screen": "Bhudevi in the form of a weeping cow walking with devas toward the glowing milky ocean, misty sky"
+  },
+  {
+   "text": "விஷ்ணு புராணம் சொல்லுது. விஷ்ணு தன் தலையில இருந்து ரெண்டு முடியை பிடுங்கினாரு. ஒண்ணு வெள்ளை. ஒண்ணு கருப்பு.",
+   "mood": "reveal",
+   "screen": "Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus, serene lotus eyes) holding up two glowing strands of hair, one white and one dark, divine light"
+  },
+  {
+   "text": "வெள்ளை முடி, பலராமர். கருப்பு முடி, கிருஷ்ணர்.",
+   "mood": "reveal",
+   "screen": "Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough on his shoulder) and Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute, gentle smile) as children standing side by side, one fair and one dark blue, smiling"
+  },
+  {
+   "text": "அவருக்கு பேர் வெச்ச கர்க முனிவர் சொன்னாரு. இந்த குழந்தை முந்தைய யுகங்கள்ல வெள்ளை, சிவப்பு, மஞ்சள் நிறத்துல வந்தாரு.",
+   "mood": "calm",
+   "screen": "Sage Garga (elderly sage, white beard, saffron robes) holding a dark baby in a cowherd hut, Yashoda and Nanda listening"
+  },
+  {
+   "text": "இப்போ கருமையா வந்திருக்காரு. அதனால பேர் கிருஷ்ணன். கிருஷ்ணன்னா கருமை நிறம் கொண்டவன்னு அர்த்தம். பாகவதத்துல இருக்கு.",
+   "mood": "reveal",
+   "screen": "Close-up of baby Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute, gentle smile) glowing in the lamp light, sage Garga blessing him"
+  },
+  {
+   "text": "அந்த கருமையை தான் ஓவியங்கள்ல வானம் மாதிரி, கடல் மாதிரி நீலமா வரையுறாங்க. எல்லையே இல்லாதவன்னு பெரியவங்க சொல்லுவாங்க.",
+   "mood": "emotional",
+   "screen": "Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute, gentle smile) playing the flute on a riverbank, the endless blue sky and ocean merging behind him"
+  },
+  {
+   "text": "ஆண்டாள் திருப்பாவையோட முதல் பாட்டுலயே பாடுறா. கார்மேனி செங்கண். மழை மேக உடம்பு, சிவந்த கண்.",
+   "mood": "reveal",
+   "screen": "Andal (young Tamil saint-poetess, green silk saree, side knot of hair with flowers, parrot on her hand) singing with devotion before a dark blue Perumal image, Margazhi dawn"
+  },
+  {
+   "text": "தமிழ்ல கூட கண்ணனை கார்முகில் வண்ணன்னு தான் பாடுறோம். மழை மேகத்தோட நிறம். முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Dark rain clouds over a green field with a peacock dancing, a faint image of Krishna's smile in the clouds"
+  }
+ ]
+}

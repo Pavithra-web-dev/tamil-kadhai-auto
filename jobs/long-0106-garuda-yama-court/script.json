@@ -1,0 +1,453 @@
+{
+ "format": "long",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "series": "கருட புராணம் • Part 3",
+ "beats": [
+  {
+   "text": "யமனோட சபையில யாராலயும் ஒரு பொய் கூட சொல்ல முடியாது. ஏன்னா நீங்க வாய் திறக்கறதுக்கு முன்னாடியே, பதினாலு சாட்சிகள் எல்லாத்தையும் சொல்லி முடிச்சிருப்பாங்க.",
+   "mood": "suspense",
+   "screen": "Thumbnail close-up of Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace), piercing stern eyes looking straight at the viewer, bright golden-red rim light on his crown and face, misty dark court behind him, the lower left of the frame dark and empty",
+   "chapter": "யமனின் சபைக்கு முன்"
+  },
+  {
+   "text": "ஒரு ஆன்மா. கை கால் நடுங்க, ஒரு பெரிய கருப்பு சிம்மாசனத்துக்கு முன்னாடி நிக்குது.",
+   "mood": "suspense",
+   "screen": "Wide shot of a translucent glowing soul in the shape of a frightened man wrapped in white cloth standing alone before a towering black throne in a vast dim hall, mist on the floor, torches far away"
+  },
+  {
+   "text": "சிம்மாசனத்துக்கு பக்கத்துல ஒருத்தர் ஒரு பெரிய ஓலைச் சுவடியை திறக்கிறாரு. அவர் தான் சித்ரகுப்தன்.",
+   "mood": "reveal",
+   "screen": "Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) opening a huge glowing palm-leaf ledger at a carved desk beside the throne, golden light on the pages"
+  },
+  {
+   "text": "அந்த சுவடியில, அந்த மனுஷன் பிறந்ததுல இருந்து கடைசி மூச்சு வரைக்கும் பண்ணின எல்லாமே இருக்கு. மறந்து போனது கூட.",
+   "mood": "suspense",
+   "screen": "Close-up of the glowing palm-leaf pages covered in tiny shining Tamil-like script, the golden stylus of Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) moving"
+  },
+  {
+   "text": "ஆனா ஒரு நாள், இதே யமன் ஒரு தப்பான தீர்ப்பு குடுத்தாரு. அதுக்கு தண்டனையா அவரே பூமியில மனுஷனா பிறக்க வேண்டியதா போச்சு.",
+   "mood": "action",
+   "screen": "Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) rising from his throne with a shocked expression as an old sage points at him, lightning flash in the hall"
+  },
+  {
+   "text": "கருட புராணம் Part 1-ல ஆன்மாவோட பயணம் பாத்தோம். Part 2-ல இருபத்தெட்டு நரகங்கள். இன்னைக்கு, அந்த பயணத்தோட நடுவுல இருக்கிற இடம். யமனோட சபை.",
+   "mood": "calm",
+   "screen": "A long misty road leading to a distant dark fortress city with tall towers, a faint red glow in the sky"
+  },
+  {
+   "text": "சித்ரகுப்தன் யாரு? அவருக்கு யார் சொல்றாங்க? யமனே தண்டனை அனுபவிச்ச கதை என்ன? யமனையே தோற்கடிச்ச ஒரு சிறுவனும், ஒரு பெண்ணும் யாரு? எல்லாம் பாக்கலாம்.",
+   "mood": "suspense",
+   "screen": "Silhouettes of a small boy and a young woman standing before the giant shadow of Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace), dramatic backlight"
+  },
+  {
+   "text": "கருட புராணம் சொல்றபடி, யமனோட நகரத்துக்கு பேரு சம்யமனி. யமபுரின்னும் சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Wide establishing shot of a vast ancient fortress city of dark stone and bronze with high walls, under a dim red-violet sky, mist around its base",
+   "chapter": "யமபுரியின் நான்கு வாசல்கள்"
+  },
+  {
+   "text": "அந்த நகரத்துக்கு வர்றதுக்கு முன்னாடி, ஒவ்வொரு ஆன்மாவும் வைதரணின்னு ஒரு பயங்கரமான நதியை கடக்கணும். அது ஏன்னு இன்னைக்கு வர்ற Short-ல தனியா பாருங்க.",
+   "mood": "suspense",
+   "screen": "A wide dark misty river under a red-violet sky, a far shore with a fortress city, a small boat in the fog, symbolic"
+  },
+  {
+   "text": "அந்த நகரத்துக்கு நாலு வாசல். கிழக்கு, மேற்கு, வடக்கு, தெற்கு.",
+   "mood": "calm",
+   "screen": "Aerial view of a square fortress city with four great gates facing the four directions, misty atmosphere"
+  },
+  {
+   "text": "நல்லது பண்ணவங்க கிழக்கு, மேற்கு, வடக்கு வாசல் வழியா உள்ள போவாங்க. பாவம் பண்ணவங்களுக்கு மட்டும், தெற்கு வாசல்.",
+   "mood": "reveal",
+   "screen": "A grand eastern gate glowing with soft golden light and flowers, contrasted with a dark southern gate wrapped in smoke"
+  },
+  {
+   "text": "அதனால தான் நம்ம ஊர்ல தெற்கு திசையை யம திசைன்னு சொல்லுவாங்க. தெற்கு பக்கம் தலை வெச்சு படுக்காதேன்னு பாட்டி சொல்றது ஞாபகம் இருக்கா?",
+   "mood": "emotional",
+   "screen": "A grandmother in a village house at night gently turning a sleeping child's pillow, oil lamp glow"
+  },
+  {
+   "text": "நல்லவங்க போற வழியில நிழல் தர்ற மரங்கள், குளிர்ந்த தண்ணீர், பூக்கள் இருக்கும்னு கருட புராணம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "A peaceful path lined with shady trees, flowers and clear streams, soft golden light, a white-robed soul walking calmly"
+  },
+  {
+   "text": "பாவம் பண்ணவங்க போற வழி, சுடுற மணல், முள்ளு, இருட்டு. தாகத்துக்கு ஒரு துளி தண்ணி கூட கிடைக்காது.",
+   "mood": "suspense",
+   "screen": "A dark barren path across hot sand and thorny bushes under a dim red sky, a lonely soul walking slowly, symbolic"
+  },
+  {
+   "text": "அதே யமனை, நல்லவங்க ஒரு மாதிரி பாப்பாங்க. பாவிகள் இன்னொரு மாதிரி பாப்பாங்க.",
+   "mood": "reveal",
+   "screen": "Split image: on the left Yama as Dharmaraja (four-armed, gentle smiling face, dark blue-green skin, golden crown, red silk garments, soft golden halo) smiling softly, on the right the same god as a huge stormy shadow with fiery eyes"
+  },
+  {
+   "text": "நல்லவங்களுக்கு, நாலு கையோட, புன்னகையோட, விஷ்ணு மாதிரி அமைதியான தர்மராஜா. பாவிகளுக்கு, இடி மாதிரி குரல், நெருப்பு மாதிரி கண்.",
+   "mood": "emotional",
+   "screen": "Yama as Dharmaraja (four-armed, gentle smiling face, dark blue-green skin, golden crown, red silk garments, soft golden halo) welcoming a peaceful white-robed soul with a raised blessing hand, flowers falling, warm light"
+  },
+  {
+   "text": "ஆனா ரெண்டு பேருக்கும் ஒரே ஒரு விஷயம் பொது. அந்த சுவடி.",
+   "mood": "suspense",
+   "screen": "The glowing palm-leaf ledger of Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) lying open on a dark desk, a single lamp beside it"
+  },
+  {
+   "text": "சித்ரகுப்தன் அந்த கணக்கை படிச்சு முடிச்சதும் தான், யமன் தீர்ப்பு சொல்லுவாரு. நல்லதுக்கு சொர்க்கம். தப்புக்கு நரகம். ரெண்டும் கலந்திருந்தா, ரெண்டையும் அனுபவிக்கணும்னு கருட புராணம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) reading aloud from the ledger while Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) listens with a raised hand ready to pronounce judgement, balanced golden scales glowing between them"
+  },
+  {
+   "text": "சித்ரகுப்தன் யாரு? அவர் எப்படி வந்தாருன்னு ரெண்டு கதை இருக்கு.",
+   "mood": "calm",
+   "screen": "Portrait of Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) seated calmly with his ledger, soft golden light",
+   "chapter": "சித்ரகுப்தன் யார்?"
+  },
+  {
+   "text": "பிரம்மா உலகத்தை படைச்சதுக்கு அப்புறம், யமன் கிட்ட கேட்டாரு. எல்லா உயிர்களோட கணக்கையும் நீ தனியா எப்படி பாப்ப?",
+   "mood": "calm",
+   "screen": "Brahma (four-faced creator god, golden skin, white beard, seated on a lotus) talking to Yama in a cosmic hall of clouds"
+  },
+  {
+   "text": "பிரம்மா கண்ணை மூடி நீண்ட காலம் தியானம் பண்ணாரு. அவரோட உடம்புல இருந்தே ஒருத்தர் வெளிய வந்தாரு. ஒரு கையில எழுதுகோல், இன்னொரு கையில மைக்கூடு.",
+   "mood": "reveal",
+   "screen": "Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) emerging in a burst of light from the meditating Brahma, holding a stylus and an inkpot, cosmic background"
+  },
+  {
+   "text": "உடம்புல இருந்து, அதாவது காயத்துல இருந்து வந்ததால, அவர் வம்சத்தை காயஸ்தர்னு சொல்லுவாங்க. மனசுல சித்திரம் மாதிரி எல்லாம் பதிஞ்சிருக்கிறதால, சித்ரகுப்தன்.",
+   "mood": "calm",
+   "screen": "Close-up of Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) writing on a palm leaf, images of people's lives reflected faintly around him like paintings"
+  },
+  {
+   "text": "தமிழ்நாட்டுல இன்னொரு கதையும் சொல்லுவாங்க. பார்வதி தேவி ஒரு சித்திரம் வரைஞ்சாங்க. சிவன் அதுக்கு உயிர் குடுத்தாரு. அவர் தான் சித்ரகுப்தன்.",
+   "mood": "emotional",
+   "screen": "Parvati (goddess with a gentle smile, green silk saree, golden jewellery) drawing a portrait on a cloth, Shiva (blue-throated, matted hair with the crescent moon, tiger skin) blessing it as light rises from the drawing, Kailash background"
+  },
+  {
+   "text": "அதனால தான் சித்திரை மாசம் பௌர்ணமி அன்னைக்கு, சித்ரா பௌர்ணமியில சித்ரகுப்தனுக்கு பூஜை பண்றாங்க. காஞ்சிபுரத்துல அவருக்கே ஒரு தனி கோவில் இருக்கு.",
+   "mood": "calm",
+   "screen": "A small ancient South Indian stone temple at night under a bright full moon, devotees with lamps, festive but calm"
+  },
+  {
+   "text": "சரி. கோடிக்கணக்கான மனுஷங்க. ஒவ்வொருத்தரும் ஒவ்வொரு நொடியும் ஏதாவது பண்றாங்க. இதை ஒருத்தர் எப்படி எழுத முடியும்?",
+   "mood": "suspense",
+   "screen": "A vast crowded ancient city seen from above, thousands of tiny people, glowing threads rising from each of them into the sky"
+  },
+  {
+   "text": "கருட புராணம் சொல்லுது. சித்ரகுப்தனுக்கு உதவியா, சிரவணர்கள்னு சிலர் இருக்காங்க. பிரம்மாவோட பிள்ளைகள்.",
+   "mood": "calm",
+   "screen": "Mysterious divine messengers in grey-white robes with glowing eyes standing in a row behind Chitragupta, misty hall",
+   "chapter": "பதினாலு சாட்சிகள்"
+  },
+  {
+   "text": "அவங்க வானத்துலயும், பூமியிலயும், பாதாளத்துலயும் சுத்திக்கிட்டே இருப்பாங்க. ரொம்ப தூரத்துல பேசுறதையும் கேப்பாங்க. மறைவா பண்றதையும் பாப்பாங்க.",
+   "mood": "suspense",
+   "screen": "A faint divine figure in grey-white robes standing invisibly on a village rooftop at night, watching the houses below, moonlight"
+  },
+  {
+   "text": "அவங்க மனைவிகள், சிரவணிகள். அவங்க பெண்கள் பண்றதை பாப்பாங்க. எல்லாத்தையும் சித்ரகுப்தன்கிட்ட வந்து சொல்லுவாங்க.",
+   "mood": "reveal",
+   "screen": "Grey-robed divine messengers whispering to Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) as he writes swiftly, soft lamp light"
+  },
+  {
+   "text": "ஆனா அவங்களை விட முக்கியமான சாட்சிகள் இருக்காங்க. அவங்க உங்க பக்கத்துலயே இருக்காங்க. இப்போ கூட.",
+   "mood": "suspense",
+   "screen": "A person sitting alone in a dark room at night, the moonlight through the window, the flame of a lamp, a strange feeling of being watched"
+  },
+  {
+   "text": "மகாபாரதத்துல சகுந்தலை ஒரு அரசன் முன்னாடி நின்னு சொல்றா. நீ தனியா இருக்கேன்னு நினைக்கிறியா? உன்னை பதினாலு பேர் பாக்குறாங்க.",
+   "mood": "reveal",
+   "screen": "Shakuntala (young woman in a simple forest saree, flowers in her hair, brave eyes) standing in a royal court speaking boldly to a king on his throne"
+  },
+  {
+   "text": "சூரியன். சந்திரன். காத்து. நெருப்பு. வானம். பூமி. தண்ணீர்.",
+   "mood": "calm",
+   "screen": "A montage-like single frame: the sun, the moon, wind in trees, a flame, the sky, the earth and a river, arranged in a circle, painterly"
+  },
+  {
+   "text": "உங்க இதயம். யமன். பகல். ராத்திரி. காலை சந்தி, மாலை சந்தி. கடைசியா, தர்மம்.",
+   "mood": "calm",
+   "screen": "A glowing heart-shaped lotus in the centre surrounded by day and night skies, dawn and dusk, a faint figure of Dharma above, symbolic painting"
+  },
+  {
+   "text": "இந்த பதினாலு பேருக்கும் தெரியாம ஒரு மனுஷன் எதுவுமே பண்ண முடியாது. அதனால தான் யமன் சபையில பொய் சொல்ல முடியாது.",
+   "mood": "reveal",
+   "screen": "a translucent glowing soul in the shape of a frightened man wrapped in white cloth standing before Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace), fourteen faint glowing witnesses forming a circle around him, sun and moon above"
+  },
+  {
+   "text": "உங்க இதயமும் ஒரு சாட்சின்னு சொல்றது தான் இதுல பெரிய விஷயம். யாருக்கும் தெரியலன்னாலும், உங்களுக்கு தெரியும் இல்லையா?",
+   "mood": "emotional",
+   "screen": "Close-up of a man's face lit by a small lamp, eyes closed in thought, conscience, quiet night"
+  },
+  {
+   "text": "இப்போ அந்த கதை. யமன் ஒரு தப்பு பண்ணின கதை. மகாபாரதம் ஆதி பர்வத்துல வருது.",
+   "mood": "suspense",
+   "screen": "Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) sitting on his throne with a troubled expression, shadows deepening around him",
+   "chapter": "யமனே தண்டனை அனுபவித்த கதை"
+  },
+  {
+   "text": "மாண்டவ்யர்னு ஒரு முனிவர். மௌன விரதம் இருந்துக்கிட்டு, தன் ஆசிரமத்து வாசல்ல, கையை தூக்கிக்கிட்டு தவம் பண்ணிக்கிட்டு இருந்தாரு.",
+   "mood": "calm",
+   "screen": "sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads) standing in silent meditation with raised arms outside a forest hermitage, morning mist"
+  },
+  {
+   "text": "அப்போ சில திருடர்கள், அரசனோட காவலர்கள் துரத்த, ஓடி வந்து திருடின பொருளை அவர் ஆசிரமத்துல ஒளிச்சு வெச்சாங்க.",
+   "mood": "action",
+   "screen": "Thieves with sacks running into a forest hermitage at dusk, royal guards with torches chasing behind them"
+  },
+  {
+   "text": "காவலர்கள் கேட்டாங்க. திருடர்கள் எங்க போனாங்க? முனிவர் மௌன விரதம். ஒரு வார்த்தை கூட பேசல.",
+   "mood": "suspense",
+   "screen": "Royal guards with spears questioning the silent sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads) who keeps his eyes closed, torchlight"
+  },
+  {
+   "text": "பொருளும் அங்க கிடைச்சுது. இவரும் கூட்டாளின்னு நினைச்சு, அரசன் திருடர்களோட சேர்த்து அவருக்கும் கழுமரம்னு கொடிய தண்டனை குடுத்தான்.",
+   "mood": "action",
+   "screen": "Guards leading the calm sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads) away with the thieves under a darkening sky, the sage still serene, symbolic"
+  },
+  {
+   "text": "ஆனா தவ வலிமையால அவர் உயிர் போகல. நாள் கணக்கா அப்படியே தியானத்துல இருந்தாரு.",
+   "mood": "reveal",
+   "screen": "sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads) seated in deep meditation in a lonely place at night, a soft glow around him, birds-shaped sages gathering around"
+  },
+  {
+   "text": "அவரோட நிலைமையை பாக்க, மத்த முனிவர்கள் எல்லாம் பறவைகள் உருவத்துல ராத்திரி வந்து, முனிவரே, நீங்க என்ன தப்பு பண்ணீங்கன்னு கேட்டாங்க. யாரையும் குத்தம் சொல்லாதீங்க, இது என் வினைன்னு மட்டும் சொன்னாரு.",
+   "mood": "emotional",
+   "screen": "Many small glowing birds gathering around the meditating sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads) under a moonlit sky, gentle and sorrowful mood"
+  },
+  {
+   "text": "விஷயம் தெரிஞ்ச அரசன் ஓடி வந்து கால்ல விழுந்து மன்னிப்பு கேட்டான். முனிவர் மன்னிச்சாரு. ஆனா நேரா யமலோகத்துக்கு போனாரு.",
+   "mood": "emotional",
+   "screen": "A king in royal robes kneeling at the feet of sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads), begging forgiveness, dawn light"
+  },
+  {
+   "text": "தர்மராஜா, நான் என்ன பாவம் பண்ணேன்? எனக்கு ஏன் இந்த தண்டனை?",
+   "mood": "action",
+   "screen": "sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads) standing fearlessly before Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) in the dark court, pointing at him, wind blowing his beard"
+  },
+  {
+   "text": "யமன் சொன்னாரு. சின்ன வயசுல நீங்க ஒரு சின்ன பூச்சியை ஒரு புல்லால குத்தி விளையாடினீங்க. அதோட பலன் தான் இது.",
+   "mood": "reveal",
+   "screen": "Memory scene: a small boy in an ashram garden playfully poking a tiny dragonfly with a blade of grass, soft sepia light"
+  },
+  {
+   "text": "முனிவருக்கு கோபம் வந்துச்சு. ஒரு குழந்தை தெரியாம பண்ணினதுக்கு இவ்வளவு பெரிய தண்டனையா? இது அநியாயம்.",
+   "mood": "action",
+   "screen": "Close-up of the angry face of sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads), eyes blazing, the court trembling"
+  },
+  {
+   "text": "நீ மனுஷனா பூமியில பிறந்து, அந்த வலியை அனுபவின்னு யமனுக்கு சாபம் குடுத்தாரு. அந்த யமன் தான், மகாபாரதத்துல விதுரனா பிறந்தாரு.",
+   "mood": "reveal",
+   "screen": "Vidura (wise elderly minister, white beard, simple white robes, calm intelligent eyes) standing in the Hastinapura court, a faint image of Yama behind him"
+  },
+  {
+   "text": "அதனால தான் விதுரர் மகாபாரதத்துலயே பெரிய நியாயவாதியா இருந்தாரு. அரண்மனையில எல்லாரும் பயந்து அமைதியா இருந்தப்போ கூட, தர்மத்தை நேருக்கு நேர் சொன்னவர் அவர் தான்.",
+   "mood": "emotional",
+   "screen": "Vidura (wise elderly minister, white beard, simple white robes, calm intelligent eyes) speaking firmly to a blind king on a throne, courtiers silent, lamp-lit hall"
+  },
+  {
+   "text": "அதோட ஒரு புது சட்டமும் போட்டாரு. பதினாலு வயசு வரைக்கும் ஒரு குழந்தை பண்றது பாவமா கணக்குல வராது.",
+   "mood": "calm",
+   "screen": "sage Mandavya (lean old sage, long white beard, matted hair, saffron garments, rudraksha beads) raising his hand solemnly as Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) writes a new line in his ledger, golden light"
+  },
+  {
+   "text": "யோசிச்சு பாருங்க. யமனுக்கே தப்பு பண்ணா தண்டனைன்னா, அந்த சபையில நியாயம் எவ்வளவு முக்கியம்னு.",
+   "mood": "emotional",
+   "screen": "Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) bowing his head humbly, a single lamp beside his throne"
+  },
+  {
+   "text": "இப்போ இன்னொரு கதை. இந்த தடவை, ஒரு பத்து வயசு பையன் தானே யமனோட வீட்டுக்கு போனான். கட உபநிஷத்துல வர்ற கதை.",
+   "mood": "calm",
+   "screen": "Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) walking alone on a misty road toward a dark grand palace gate",
+   "chapter": "யமன் வாசலில் ஒரு சிறுவன்"
+  },
+  {
+   "text": "அவன் பேரு நசிகேதன். அவன் அப்பா வாஜஸ்ரவஸ் ஒரு பெரிய யாகம் பண்ணி, எல்லா சொத்தையும் தானம் பண்றாரு.",
+   "mood": "calm",
+   "screen": "A brahmin father (Vajashravas, grey beard, white dhoti) at a yagna fire giving away cows to priests, his young son watching"
+  },
+  {
+   "text": "ஆனா அவர் குடுத்தது பால் வத்தி போன, வயசான மாடுகள். நசிகேதனுக்கு மனசு கேக்கல.",
+   "mood": "suspense",
+   "screen": "Old thin cows being led away from a yagna, Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) watching with a troubled face"
+  },
+  {
+   "text": "அப்பா, என்னை யாருக்கு தானம் குடுக்கப் போறீங்க? ஒரு தடவை, ரெண்டு தடவை, மூணு தடவை கேட்டான். கோபத்துல அப்பா கத்தினாரு. உன்னை யமனுக்கு குடுக்கிறேன்!",
+   "mood": "action",
+   "screen": "The angry father shouting and pointing away, Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) standing still with wide eyes, fire crackling"
+  },
+  {
+   "text": "அப்பாவோட வார்த்தை பொய்யாகக் கூடாதுன்னு, அந்த பையன் நேரா யமலோகத்துக்கு போனான்.",
+   "mood": "emotional",
+   "screen": "Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) standing alone before the closed gates of Yama's palace at dusk, mist all around"
+  },
+  {
+   "text": "யமன் வீட்ல இல்ல. மூணு நாள். சாப்பாடு இல்ல, தண்ணி இல்ல. அந்த பையன் வாசல்லயே உட்கார்ந்திருந்தான்.",
+   "mood": "suspense",
+   "screen": "Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) sitting patiently on the stone steps of a dark palace gate, three days passing shown by moon phases in the sky"
+  },
+  {
+   "text": "திரும்பி வந்த யமன் பதறிப் போனாரு. ஒரு விருந்தாளியை மூணு நாள் காக்க வெச்சுட்டேனே. மூணு வரம் கேளுன்னு சொன்னாரு.",
+   "mood": "reveal",
+   "screen": "Yama as Dharmaraja (four-armed, gentle smiling face, dark blue-green skin, golden crown, red silk garments, soft golden halo) kneeling down respectfully before Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes), offering three glowing lights in his palm"
+  },
+  {
+   "text": "முதல் வரம், என் அப்பா கோபம் போய், என்னை சந்தோஷமா ஏத்துக்கணும். ரெண்டாவது, சொர்க்கத்துக்கு வழி காட்டுற யாக நெருப்போட ரகசியம்.",
+   "mood": "calm",
+   "screen": "Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) speaking with folded hands, a sacred fire glowing between him and Yama"
+  },
+  {
+   "text": "யமன் சந்தோஷமா அந்த யாக நெருப்பை சொல்லிக் குடுத்து, இனிமே இந்த நெருப்பு உன் பேரால நசிகேத அக்னின்னு அழைக்கப்படும்னு ஒரு ரத்தின மாலையும் குடுத்தாரு.",
+   "mood": "calm",
+   "screen": "Yama as Dharmaraja (four-armed, gentle smiling face, dark blue-green skin, golden crown, red silk garments, soft golden halo) placing a jewelled garland around the neck of Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) beside a glowing fire altar, warm light"
+  },
+  {
+   "text": "மூணாவது வரம் கேட்டப்போ, யமனே தயங்கினாரு. மனுஷன் செத்ததுக்கு அப்புறம் என்ன ஆகுறான்? அதை சொல்லுங்க.",
+   "mood": "suspense",
+   "screen": "Close-up of the troubled face of Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace), hesitating, shadows on his face"
+  },
+  {
+   "text": "யமன் சொன்னாரு. இதை தவிர வேற எதாவது கேளு. நூறு வயசு ஆயுள், யானை, குதிரை, தங்கம், ஒரு பெரிய ராஜ்ஜியம். எல்லாம் தரேன்.",
+   "mood": "action",
+   "screen": "Visions of gold, elephants, horses and a grand palace floating in glowing clouds before a small boy, temptation"
+  },
+  {
+   "text": "நசிகேதன் சொன்னான். இதெல்லாம் நாளைக்கே அழிஞ்சு போயிடும். எனக்கு அந்த உண்மை மட்டும் தான் வேணும்.",
+   "mood": "reveal",
+   "screen": "Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) turning away from the visions of gold, his eyes fixed firmly on Yama, golden rim light"
+  },
+  {
+   "text": "யமன் சந்தோஷப்பட்டு சொன்னாரு. ஆத்மா பிறக்கிறதும் இல்ல, சாகிறதும் இல்ல. உடம்பு அழிஞ்சாலும் அது அழியறதில்ல.",
+   "mood": "emotional",
+   "screen": "Yama as Dharmaraja (four-armed, gentle smiling face, dark blue-green skin, golden crown, red silk garments, soft golden halo) teaching Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) seated before him, a radiant flame floating between them, peaceful light"
+  },
+  {
+   "text": "அப்புறம் ஒரு அழகான உதாரணம் சொன்னாரு. உடம்பு ஒரு தேர். புலன்கள் குதிரைகள். மனசு கடிவாளம். புத்தி தேரோட்டி. உள்ள உட்கார்ந்திருக்கிற ஆத்மா தான் தேரோட எஜமான்.",
+   "mood": "calm",
+   "screen": "Symbolic painting of a golden chariot pulled by five white horses, a wise charioteer holding the reins, a glowing radiant figure seated calmly inside, cosmic sky"
+  },
+  {
+   "text": "கடிவாளம் கையில இருந்தா, தேர் சரியான இடத்துக்கு போகும். குதிரை இழுக்கிற பக்கம் போனா, வழி தவறும்.",
+   "mood": "emotional",
+   "screen": "Close-up of strong hands firmly holding the reins of galloping white horses, golden dust, sunrise"
+  },
+  {
+   "text": "பிடிச்சதை தேர்ந்தெடுக்கிறவன் ஒரு வழி போறான். நல்லதை தேர்ந்தெடுக்கிறவன் இன்னொரு வழி போறான். நசிகேதன் நல்லதை தேர்ந்தெடுத்தான்.",
+   "mood": "calm",
+   "screen": "Two paths splitting in a forest, one bright with jewels and flowers, one simple path toward a glowing mountain sunrise"
+  },
+  {
+   "text": "நசிகேதன் வீட்டுக்கு திரும்பி வந்தப்போ, முதல் வரம் சொன்ன மாதிரியே, அப்பா ஓடி வந்து அவனை கட்டிப்பிடிச்சாரு.",
+   "mood": "emotional",
+   "screen": "The father Vajashravas embracing Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) with tears of joy at the doorway of their home, morning sunlight"
+  },
+  {
+   "text": "கடைசி கதை. இந்த தடவை, யமனே நேர்ல வந்தாரு. மகாபாரதத்துல மார்க்கண்டேயர் தர்மனுக்கு சொல்ற சாவித்திரி கதை.",
+   "mood": "calm",
+   "screen": "Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) sitting in a forest clearing beside Satyavan (young prince living as a woodcutter, simple white dhoti, kind face), sunlight through trees",
+   "chapter": "யமனை பின்தொடர்ந்த சாவித்திரி"
+  },
+  {
+   "text": "இளவரசி சாவித்திரி, காட்டுல வாழ்ந்த சத்தியவானை கணவனா தேர்ந்தெடுத்தா. அப்போ நாரதர் சொன்னாரு. அவனுக்கு இன்னும் ஒரு வருஷம் தான் ஆயுசு.",
+   "mood": "suspense",
+   "screen": "Narada (sage with a veena, white beard, saffron robes) speaking gravely to a king and a young princess in a palace hall"
+  },
+  {
+   "text": "கடைசி நாளுக்கு மூணு நாள் முன்னாடி இருந்து, சாவித்திரி சாப்பிடாம, தூங்காம, நின்னுக்கிட்டே விரதம் இருந்தா.",
+   "mood": "emotional",
+   "screen": "Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) standing in prayer before a small lamp in a forest hut at night, tired but determined face"
+  },
+  {
+   "text": "தெரிஞ்சும் அவ மனசு மாறல. அந்த கடைசி நாள் வந்துச்சு. சத்தியவான் விறகு வெட்ட காட்டுக்கு போனான். அவளும் கூட போனா.",
+   "mood": "emotional",
+   "screen": "Satyavan (young prince living as a woodcutter, simple white dhoti, kind face) carrying an axe for firewood walking into the forest, Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) following closely with worried eyes"
+  },
+  {
+   "text": "திடீர்னு தலை வலிக்குதுன்னு சொல்லி, அவள் மடியில தலை வெச்சு படுத்தான்.",
+   "mood": "suspense",
+   "screen": "Satyavan (young prince living as a woodcutter, simple white dhoti, kind face) resting his head on the lap of Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) under a tree, eyes closing, dusk light, peaceful and sad"
+  },
+  {
+   "text": "அப்போ சிவப்பு உடையில, கையில பாசக் கயிறோட ஒருத்தர் வந்து நின்னாரு. யமன். நல்லவனான சத்தியவானுக்காக, அவரே நேர்ல வந்தாரு.",
+   "mood": "reveal",
+   "screen": "Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) appearing in the forest clearing in red light, holding his noose, Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) looking up in shock"
+  },
+  {
+   "text": "சத்தியவான் உடம்புல இருந்து, கட்டை விரல் அளவு ஒரு ஒளி உருவத்தை தன் பாசக் கயிறால மெதுவா வெளிய எடுத்தாரு.",
+   "mood": "suspense",
+   "screen": "Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) gently drawing out a tiny thumb-sized glowing light with his noose from the sleeping Satyavan (young prince living as a woodcutter, simple white dhoti, kind face), soft symbolic light, peaceful"
+  },
+  {
+   "text": "சத்தியவானோட உயிரை எடுத்துக்கிட்டு தெற்கு பக்கம் நடந்தாரு. சாவித்திரி அவர் பின்னாடியே நடந்தா.",
+   "mood": "emotional",
+   "screen": "Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) walking south through a misty forest carrying a tiny glowing light, Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) following behind him barefoot"
+  },
+  {
+   "text": "திரும்பி போம்மான்னு யமன் சொன்னாரு. அவ தர்மத்தை பத்தி அழகா பேசிக்கிட்டே கூடவே நடந்தா. யமன் மனசு இளகிச்சு.",
+   "mood": "action",
+   "screen": "Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) speaking with folded hands while walking beside Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace), who turns to listen, misty twilight"
+  },
+  {
+   "text": "அவ சொன்னா. ஏழு அடி கூட நடந்தாலே நல்லவங்க நண்பர்கள் ஆயிடுவாங்கன்னு சொல்லுவாங்க. நல்லவங்க கூட இருக்கிற நட்பு வீணா போகாது.",
+   "mood": "reveal",
+   "screen": "Close-up of Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) speaking with calm wisdom, tears on her cheeks, misty golden twilight"
+  },
+  {
+   "text": "அவன் உயிரை தவிர வேற வரம் கேளுன்னாரு. மாமனாருக்கு போன கண் பார்வையும் ராஜ்ஜியமும். அப்பாவுக்கு நூறு பிள்ளைகள். எல்லாம் குடுத்தாரு.",
+   "mood": "calm",
+   "screen": "Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) raising his hand in blessing, glowing lights flying away toward distant palaces, Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) bowing"
+  },
+  {
+   "text": "கடைசி வரம். சத்தியவான் மூலமா எனக்கு நூறு பிள்ளைகள் வேணும். யமன் யோசிக்காம ததாஸ்துன்னு சொல்லிட்டாரு.",
+   "mood": "reveal",
+   "screen": "Close-up of Yama (god of dharma and death: dark blue-green skin, tall golden crown, red silk garments, calm stern eyes, holding a noose and a mace) realising his words with a surprised half-smile, Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) looking up with hope"
+  },
+  {
+   "text": "அந்த வரம் நிறைவேறணும்னா, சத்தியவான் உயிரோட இருக்கணும். யமன் சிரிச்சுக்கிட்டே அவன் உயிரை திருப்பிக் குடுத்தாரு.",
+   "mood": "emotional",
+   "screen": "Satyavan (young prince living as a woodcutter, simple white dhoti, kind face) waking up on the lap of Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) at dawn, both smiling with tears, golden sunrise in the forest"
+  },
+  {
+   "text": "இந்த சாவித்திரியோட நினைவா தான், நம்ம வீடுகள்ல பெண்கள் மாசி பங்குனி சந்திக்கிற நாள்ல காரடையான் நோன்பு இருக்காங்க. மஞ்சள் கயிறு கட்டி, கணவனோட நீண்ட ஆயுளுக்கு வேண்டிக்கிறாங்க.",
+   "mood": "calm",
+   "screen": "Tamil women in silk sarees tying yellow threads and offering sweet adai before a lamp at a home altar, festive morning light"
+  },
+  {
+   "text": "இப்போ புரியுதா? யமன் பயமுறுத்துற கடவுள் இல்ல. அவர் பேரே தர்மராஜா. நியாயத்தோட அரசன்.",
+   "mood": "calm",
+   "screen": "Yama as Dharmaraja (four-armed, gentle smiling face, dark blue-green skin, golden crown, red silk garments, soft golden halo) seated calmly on his throne in soft golden light, the hall no longer dark",
+   "chapter": "உங்கள் கணக்கு இன்று"
+  },
+  {
+   "text": "தப்பான தீர்ப்புக்கு அவரே தண்டனை அனுபவிச்சாரு. ஒரு சிறுவனுக்கு பணிஞ்சாரு. ஒரு பெண்ணோட அன்புக்கு தோத்தாரு.",
+   "mood": "emotional",
+   "screen": "Three faint scenes glowing around Yama as Dharmaraja (four-armed, gentle smiling face, dark blue-green skin, golden crown, red silk garments, soft golden halo): the old sage, the young boy, the princess"
+  },
+  {
+   "text": "கருட புராணம் சொல்லுது. செத்த பிறகு நம்ம கூட வர்றது பணமோ வீடோ சொந்தமோ இல்ல. நாம பண்ண செயல்கள் மட்டும் தான்.",
+   "mood": "reveal",
+   "screen": "A soul walking alone on a misty road, behind it a house, gold and family fading away, only a small glowing light walking with it"
+  },
+  {
+   "text": "சித்ரகுப்தனோட சுவடியில இன்னைக்கும் ஒரு பக்கம் எழுதப்படுது. அது உங்க பக்கம். அதுல என்ன எழுதணும்னு முடிவு பண்றது நீங்க தான்.",
+   "mood": "emotional",
+   "screen": "Close-up of the golden stylus of Chitragupta (divine scribe: middle-aged, fair skin, golden crown, white silk garments, holding a palm-leaf ledger and a golden stylus) hovering over a fresh empty palm-leaf page, warm lamp light"
+  },
+  {
+   "text": "நீங்க சொல்லுங்க. நசிகேதனா, சாவித்திரியா? யாரோட தைரியம் உங்களை அதிகமா தொட்டுச்சு? கமெண்ட்ல சொல்லுங்க.",
+   "mood": "calm",
+   "screen": "Nachiketa (ten-year-old boy, shaved head with a small tuft, white dhoti, sacred thread, bright fearless eyes) and Savitri (young princess in a simple ochre saree, long braided hair, determined tearful eyes) standing side by side in soft golden light, a gentle Yama behind them"
+  },
+  {
+   "text": "அடுத்து வெள்ளிக்கிழமை, மகரஜோதி. ஐயப்பன் சபரிமலையில அமர்ந்த கதை. மகர சங்கராந்திக்கு முன்னாடி கண்டிப்பா பாருங்க.",
+   "mood": "suspense",
+   "screen": "A forest hill temple at dusk with a tiny flame glowing on a distant hilltop, devotees in black looking toward it"
+  },
+  {
+   "text": "ஓம் தர்மராஜாய நமஹ.",
+   "mood": "emotional",
+   "screen": "A temple lamp burning steadily in the dark, soft golden glow, peaceful"
+  }
+ ]
+}

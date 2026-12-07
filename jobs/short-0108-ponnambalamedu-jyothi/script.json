@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "series": "ஐயப்பன்",
+ "beats": [
+  {
+   "text": "மகர சங்கராந்தி அன்னைக்கு லட்சக்கணக்கான பேர் ஒரே ஒரு இருட்டு மலையை பாக்குறாங்க. அந்த மலையில என்ன இருக்கு?",
+   "mood": "suspense",
+   "screen": "Thousands of Ayyappa devotees (men in black and blue dhotis, rudraksha malas, sandal paste and vibhuti on their foreheads, irumudi bundles on their heads) on a hillside at dusk all staring at one dark distant hill, tense silence"
+  },
+  {
+   "text": "நிறைய பேருக்கு தெரிஞ்சது, அங்க ஒரு ஜோதி தெரியும்னு மட்டும் தான். அந்த மலையோட பேருக்கே ஒரு அர்த்தம் இருக்கு.",
+   "mood": "calm",
+   "screen": "A dark forested hill under a deep blue twilight sky, a faint golden haze on top"
+  },
+  {
+   "text": "பொன்னம்பலமேடு. பொன் அம்பலம் இருக்கிற மேடு. தங்க கோவில் இருக்கிற மலை.",
+   "mood": "reveal",
+   "screen": "A dreamlike vision of a small golden shrine glowing on a misty forest hilltop at twilight"
+  },
+  {
+   "text": "அங்க ஒரு பழைய கோவில் இருந்ததாகவும் ஒரு நம்பிக்கை உண்டு. அதனால தான் அந்த பேரு.",
+   "mood": "calm",
+   "screen": "Ancient moss-covered stone ruins in a dense forest on a hilltop, golden twilight rays through the trees"
+  },
+  {
+   "text": "சன்னிதானத்துக்கு கிழக்கு பக்கம், அடர்ந்த பாதுகாக்கப்பட்ட காட்டுக்குள்ள இருக்கு. பொதுமக்கள் அங்க போக முடியாது.",
+   "mood": "calm",
+   "screen": "Aerial view of thick untouched forest hills east of a hill temple at dusk, no paths, wild and mysterious"
+  },
+  {
+   "text": "தேவர்களும் ரிஷிகளும் அங்க இருந்து ஐயப்பனுக்கு ஆரத்தி காட்டுறதா பக்தர்கள் காலம் காலமா நம்புறாங்க.",
+   "mood": "emotional",
+   "screen": "Faint glowing sages and devas holding an aarti lamp on a misty hilltop facing a distant temple, dreamlike"
+  },
+  {
+   "text": "அந்த காட்டுல வாழ்ந்த மலைஅரையர் பழங்குடி மக்கள், தலைமுறை தலைமுறையா அங்க தீபம் ஏத்தி பூஜை பண்ணி வந்ததா சொல்லப்படுது.",
+   "mood": "calm",
+   "screen": "Tribal elders in simple white cloth lighting a traditional lamp on a forest hilltop at twilight, solemn"
+  },
+  {
+   "text": "திருவிதாங்கூர் தேவஸ்வம் போர்டே நீதிமன்றத்துல சொல்லியிருக்கு. மகரவிளக்கு மனுஷங்க ஏத்துற ஆரத்தி தீபம். மகர ஜோதி, வானத்துல தெரியுற நட்சத்திரம்.",
+   "mood": "reveal",
+   "screen": "A large brass aarti lamp burning on a dark hilltop, a bright star rising in the sky above it"
+  },
+  {
+   "text": "நம்ம வீட்டு விளக்கும் மனுஷ கை ஏத்துறது தான். அதுல தான் கடவுளை பாக்குறோம். பக்தி அந்த தீபத்துல இல்ல, பாக்குற கண்ணுல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Close-up of an elderly devotee in black with tears of joy and folded hands, a distant flame reflected in his eyes"
+  },
+  {
+   "text": "சுவாமியே சரணம் ஐயப்பா. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "Lord Ayyappan (young god seated in yoga posture with a cloth band around his knees, right hand in chin mudra, golden crown, saffron cloth, serene glowing face, small gold bell on a thread at his neck) glowing in the sanctum with lamps, devotees with folded hands"
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "format": "long",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "series": "தசாவதாரம் • Part 3",
+ "beats": [
+  {
+   "text": "ஒரு வெள்ளை குதிரை. அதன் மேல, கையில மின்னுற வாளோட ஒருத்தர். அவர் இன்னும் வரல. ஆனா கண்டிப்பா வருவாருன்னு புராணம் சொல்லுது.",
+   "mood": "suspense",
+   "screen": "Thumbnail close-up of Kalki (Vishnu's final avatar: blue-skinned warrior in shining golden armour, jewelled crown, a gleaming sword in his raised hand, riding Devadatta, a white horse with a flowing silver mane), fierce determined eyes, the white horse rearing behind him, bright golden rim light on his face and sword, stormy sky, the lower left of the frame dark and empty",
+   "chapter": "வெள்ளை குதிரை இன்னும் வரல"
+  },
+  {
+   "text": "அவர் தான் கல்கி. விஷ்ணுவோட பத்தாவது, கடைசி அவதாரம்.",
+   "mood": "reveal",
+   "screen": "Wide shot of Kalki (Vishnu's final avatar: blue-skinned warrior in shining golden armour, jewelled crown, a gleaming sword in his raised hand, riding Devadatta, a white horse with a flowing silver mane) on a hilltop at dusk, the horse's mane flowing in the wind, a dark world below him"
+  },
+  {
+   "text": "ஆனா அவருக்கு முன்னாடி, விஷ்ணு மூணு தடவை மனுஷனா பிறந்தாரு. ஒரு தடவை அரண்மனையில. இன்னொரு தடவை, பூட்டின சிறைக்குள்ள.",
+   "mood": "suspense",
+   "screen": "A dark stone prison cell at midnight, one oil lamp, heavy iron chains on the wall, a faint divine glow under the door"
+  },
+  {
+   "text": "ஒரு அரசன் வாங்கின வரத்துல இருந்த ஒரு சின்ன ஓட்டை. சிறையில பிறந்த எட்டாவது குழந்தை. நதியையே கலப்பையால இழுத்த ஒரு அண்ணன்.",
+   "mood": "suspense",
+   "screen": "Ravana (ten-headed asura king, dark skin, ten golden crowns, heavy jewelled armour, proud eyes) seated on a golden throne laughing proudly, torch-lit hall, low angle"
+  },
+  {
+   "text": "தசாவதாரம் Part 1-ல மீன், ஆமை, பன்றி. Part 2-ல நரசிம்மர், வாமனர், பரசுராமர். இன்னைக்கு கடைசி நாலு அவதாரம். ராமர், பலராமர், கிருஷ்ணர், கல்கி.",
+   "mood": "calm",
+   "screen": "Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus in his upper hands, serene lotus eyes) reclining on the great serpent Adisesha on the milky ocean, ten faint glowing forms of his avatars in a halo around him"
+  },
+  {
+   "text": "ஆரம்பிப்போம், ஒரு அரக்கன் மறந்து போன ஒரே ஒரு வார்த்தையில இருந்து.",
+   "mood": "suspense",
+   "screen": "An ancient palm-leaf manuscript glowing on a dark wooden stand, one word shining in gold, oil-lamp light"
+  },
+  {
+   "text": "இலங்கை அரசன் ராவணன். பத்து தலை. பத்தாயிரம் வருஷம் பிரம்மாவை நோக்கி கடுமையான தவம் பண்ணான்னு வால்மீகி சொல்றாரு.",
+   "mood": "calm",
+   "screen": "Ravana (ten-headed asura king, dark skin, ten golden crowns, heavy jewelled armour, proud eyes) meditating in a forest clearing surrounded by a ring of fire, smoke rising, night",
+   "chapter": "ராவணன் மறந்த ஒரு வார்த்தை"
+  },
+  {
+   "text": "பிரம்மா நேர்ல வந்தாரு. உனக்கு என்ன வரம் வேணும்னு கேட்டாரு.",
+   "mood": "calm",
+   "screen": "Brahma (four-faced creator god, golden skin, white beard, seated on a lotus, holding the Vedas and a water pot) appearing in a burst of golden light before a kneeling asura king"
+  },
+  {
+   "text": "ராவணன் சொன்னான். தேவர்கள், அசுரர்கள், யக்ஷர்கள், கந்தர்வர்கள், நாகங்கள். இவங்க யாராலயும் எனக்கு சாவு வரக் கூடாது.",
+   "mood": "action",
+   "screen": "Close-up of Ravana (ten-headed asura king, dark skin, ten golden crowns, heavy jewelled armour, proud eyes) speaking boldly with a raised fist, golden light on his crowns"
+  },
+  {
+   "text": "ஆனா அந்த பட்டியல்ல ஒருத்தரை சேர்க்கல. மனுஷன். மனுஷன் என்னை என்ன பண்ண முடியும், அவன் வெறும் புல்லுன்னு சிரிச்சான்.",
+   "mood": "reveal",
+   "screen": "Ravana (ten-headed asura king, dark skin, ten golden crowns, heavy jewelled armour, proud eyes) laughing arrogantly, a tiny human figure far below his feet, dramatic shadows"
+  },
+  {
+   "text": "அந்த சிரிப்பு தான் அவனோட முடிவோட முதல் படி.",
+   "mood": "suspense",
+   "screen": "A single blade of grass in front of a huge dark palace silhouette at dusk, cinematic"
+  },
+  {
+   "text": "வரம் கிடைச்சதும் மூணு உலகத்தையும் நடுங்க வெச்சான். தேவர்கள் எல்லாரும் பாற்கடலுக்கு ஓடினாங்க.",
+   "mood": "action",
+   "screen": "Frightened devas with crowns and silk garments rushing across clouds toward a glowing milky ocean, stormy sky"
+  },
+  {
+   "text": "விஷ்ணு சொன்னாரு. அவன் மனுஷனை மறந்துட்டான் இல்லையா? நான் மனுஷனாவே பிறக்கிறேன்.",
+   "mood": "reveal",
+   "screen": "Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus in his upper hands, serene lotus eyes) on Adisesha smiling calmly at the devas, soft blue and gold light"
+  },
+  {
+   "text": "அயோத்தி. தசரத மகாராஜாவுக்கு மூணு ராணிகள். ஆனா பிள்ளை இல்லாத ஏக்கம்.",
+   "mood": "calm",
+   "screen": "King Dasaratha (elderly king, white beard, golden crown, royal robes) sitting sadly in a grand Ayodhya palace balcony at sunset"
+  },
+  {
+   "text": "ரிஷ்யசிருங்கர் நடத்தின புத்திரகாமேஷ்டி யாகம். யாக நெருப்புல இருந்து ஒரு தெய்வீக உருவம் வந்து, தங்க பாத்திரத்துல பாயசம் குடுத்துச்சு.",
+   "mood": "emotional",
+   "screen": "A glowing divine being rising from a sacred fire altar holding a golden bowl of payasam, sages chanting around the fire, Dasaratha with folded hands"
+  },
+  {
+   "text": "அதை மூணு ராணிகளுக்கும் பங்கு போட்டாரு. கௌசல்யைக்கு ராமர். கைகேயிக்கு பரதன். சுமித்ரைக்கு லட்சுமணனும் சத்ருக்னனும்.",
+   "mood": "calm",
+   "screen": "Three queens in silk sarees each holding a newborn baby in a lamp-lit palace room, Dasaratha smiling with tears of joy"
+  },
+  {
+   "text": "ராமர் தான் கடவுள்னு காட்டிக்கவே இல்ல. ஒரு நல்ல மகனா, நல்ல சீடனா, நல்ல கணவனா, ஒரு மனுஷனா வாழ்ந்தாரு.",
+   "mood": "emotional",
+   "screen": "Young Rama (blue-skinned prince, calm lotus eyes, golden crown, Kodanda bow on his shoulder, yellow silk dhoti) touching the feet of his father in a palace hall, warm morning light",
+   "chapter": "மனுஷனா வாழ்ந்த கடவுள்"
+  },
+  {
+   "text": "சின்ன வயசுலயே விஸ்வாமித்திரர் கூட காட்டுக்கு போய், ரிஷிகளோட யாகத்தை அரக்கர்கள்கிட்ட இருந்து காப்பாத்தினாரு.",
+   "mood": "action",
+   "screen": "Young Rama (blue-skinned prince, calm lotus eyes, golden crown, Kodanda bow on his shoulder, yellow silk dhoti) and his brother Lakshmana with bows standing guard beside sage Vishwamitra's fire altar in a forest, dawn"
+  },
+  {
+   "text": "மிதிலை. ஜனக மகாராஜாவோட சபை. நடுவுல யாராலயும் அசைக்கக் கூட முடியாத சிவ தனுசு.",
+   "mood": "suspense",
+   "screen": "A gigantic ancient bow lying on an ornate iron chariot in the middle of a royal court, kings watching nervously"
+  },
+  {
+   "text": "ராமர் அதை லேசா தூக்கி, நாண் ஏத்தினாரு. இடி மாதிரி சத்தத்தோட வில் ரெண்டா உடைஞ்சுது.",
+   "mood": "action",
+   "screen": "Rama (blue-skinned prince, calm lotus eyes, golden crown, Kodanda bow on his shoulder, yellow silk dhoti) lifting and bending the gigantic bow as it snaps with a flash of light, the court gasping, low angle"
+  },
+  {
+   "text": "சீதை மெதுவா நடந்து வந்து, ராமர் கழுத்துல மாலை போட்டாங்க.",
+   "mood": "emotional",
+   "screen": "Sita (graceful princess, fair face, red silk saree, flowers in her braided hair) placing a flower garland around the neck of Rama (blue-skinned prince, calm lotus eyes, golden crown, Kodanda bow on his shoulder, yellow silk dhoti), shy smiles, petals falling, golden court"
+  },
+  {
+   "text": "பட்டாபிஷேகம் நடக்க வேண்டிய அன்னைக்கு காலையில, கைகேயி தசரதர்கிட்ட பழைய ரெண்டு வரத்தை கேட்டா.",
+   "mood": "suspense",
+   "screen": "Queen Kaikeyi (proud queen, dark green silk saree, stern face) speaking coldly to the old king Dasaratha who holds his head in despair, dim palace chamber"
+  },
+  {
+   "text": "பரதனுக்கு அரசு. ராமருக்கு பதினாலு வருஷம் காடு.",
+   "mood": "reveal",
+   "screen": "Close-up of old King Dasaratha weeping, a lamp flickering beside him"
+  },
+  {
+   "text": "ராமர் ஒரு வார்த்தை கூட எதிர்த்து பேசல. அப்பாவோட வாக்கு காப்பாத்தப்படணும். அவ்வளவு தான்னு சொல்லிட்டு மரவுரி கட்டிக்கிட்டு கிளம்பினாரு.",
+   "mood": "emotional",
+   "screen": "Rama (blue-skinned, calm lotus eyes, matted hair tied up, bark garments, Kodanda bow on his shoulder) walking out of the city gates with Sita (graceful princess, fair face, red silk saree, flowers in her braided hair) and Lakshmana, crowds of weeping citizens behind them"
+  },
+  {
+   "text": "காட்டுல, மாய மான் வழியா ராவணன் சீதையை தூக்கிட்டு போனான். அங்க தான் அனுமன் கதைக்குள்ள வர்றாரு. அவரோட பிறப்பு கதையை ஜனவரி ஒண்ணு அன்னைக்கு பாத்தோம்.",
+   "mood": "suspense",
+   "screen": "A shimmering golden deer with silver spots standing at the edge of a dark forest, a hermitage hut in the distance, eerie dusk light"
+  },
+  {
+   "text": "ஜடாயுங்கற வயசான கழுகு அரசன் ராவணனை தடுக்க போராடினாரு. சிறகு வெட்டப்பட்டு விழுந்தாலும், ராமர் வர்ற வரைக்கும் உயிரை பிடிச்சு வெச்சு, சீதை தெற்கு பக்கம் போனதை சொன்னாரு.",
+   "mood": "action",
+   "screen": "Jatayu (aged giant eagle king, grey-gold feathers, noble eyes) flying bravely toward a flying golden chariot in a stormy sky, symbolic, no injury shown"
+  },
+  {
+   "text": "அனுமன் கடலை தாண்டி, அசோக வனத்துல சீதையை கண்டுபிடிச்சு, ராமரோட மோதிரத்தை குடுத்தாரு. அந்த மோதிரத்தை பாத்ததும் சீதை கண்ணுல தண்ணி.",
+   "mood": "emotional",
+   "screen": "Hanuman (vanara hero, golden-brown fur, red loincloth, golden crown, mace on his shoulder) kneeling humbly before Sita (graceful princess, fair face, red silk saree, flowers in her braided hair) under an Ashoka tree, offering a glowing ring, moonlight"
+  },
+  {
+   "text": "ராவணனோட சொந்த தம்பி விபீஷணன் கூட அவனை விட்டுட்டு ராமர்கிட்ட சரணடைஞ்சான். என்கிட்ட சரணடைஞ்சவனை நான் கைவிட மாட்டேன்னு ராமர் சொன்னாரு.",
+   "mood": "emotional",
+   "screen": "Vibhishana (dignified asura prince, gentle face, white and gold robes) kneeling with folded hands before Rama (blue-skinned, calm lotus eyes, matted hair tied up, bark garments, Kodanda bow on his shoulder) on a sea shore, vanaras watching"
+  },
+  {
+   "text": "கடல் மேல பாலம். லங்கையில பெரும் போர். கடைசியில, மனுஷனா வந்த ராமரோட அம்பு முன்னாடி ராவணனோட வரம் தோத்துப் போச்சு.",
+   "mood": "action",
+   "screen": "Rama (blue-skinned, calm lotus eyes, matted hair tied up, bark garments, Kodanda bow on his shoulder) drawing a glowing divine arrow on his bow, a dark battlefield sky behind, Lanka's golden towers far away, dramatic wind"
+  },
+  {
+   "text": "பிரம்மா குடுத்த வரத்துல எந்த தப்பும் இல்ல. ராவணன் மறந்த அந்த ஒரு வார்த்தை, மனுஷன், அது தான் அவனுக்கு முடிவா வந்துச்சு.",
+   "mood": "reveal",
+   "screen": "A fallen golden crown lying on a dark battlefield at dawn, smoke drifting, first sunlight touching it"
+  },
+  {
+   "text": "ஒரு மனைவி. ஒரு சொல். ஒரு அம்பு. அதனால தான் ராமரை மரியாதா புருஷோத்தமன்னு சொல்றோம்.",
+   "mood": "emotional",
+   "screen": "Rama (blue-skinned prince, calm lotus eyes, golden crown, Kodanda bow on his shoulder, yellow silk dhoti) and Sita (graceful princess, fair face, red silk saree, flowers in her braided hair) seated on the Ayodhya throne, Hanuman kneeling at their feet, flower petals falling, golden light"
+  },
+  {
+   "text": "பதினோராயிரம் வருஷம் ராமர் அயோத்தியை ஆண்டாருன்னு வால்மீகி சொல்றாரு. அந்த காலத்தை தான் இன்னைக்கும் ராம ராஜ்ஜியம்னு சொல்றோம்.",
+   "mood": "calm",
+   "screen": "Ayodhya city in golden morning light, happy citizens, full granaries, children playing by a river, temple bells"
+  },
+  {
+   "text": "இப்போ எட்டாவது அவதாரம். இங்க தான் பலருக்கு குழப்பம் வரும்.",
+   "mood": "suspense",
+   "screen": "Ten small golden avatar icons carved on a temple wall, the eighth one hidden in shadow, lamp light",
+   "chapter": "கலப்பை ஏந்திய அண்ணன்"
+  },
+  {
+   "text": "சில பட்டியல்ல எட்டாவது இடத்துல புத்தர் வருவாரு. ஆனா நம்ம தமிழ் வைணவ மரபுல, பலராமர் தான் எட்டாவது அவதாரம்.",
+   "mood": "calm",
+   "screen": "A carved Dasavatharam panel in a South Indian Vishnu temple corridor, devotees looking at it, soft daylight"
+  },
+  {
+   "text": "பலராமர் கிருஷ்ணரோட அண்ணன். விஷ்ணு படுத்திருக்கிற ஆதிசேஷனோட அம்சம்னு சொல்லுவாங்க.",
+   "mood": "calm",
+   "screen": "Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) standing beside the great thousand-hooded serpent Adisesha glowing in the background, serene light"
+  },
+  {
+   "text": "அவரோட பிறப்பே ஒரு அதிசயம். கம்சனோட சிறையில, தேவகியோட ஏழாவது கர்ப்பம் தான் அவரு.",
+   "mood": "suspense",
+   "screen": "Devaki (young queen, simple pale saree, gentle sad eyes) sitting in a dim prison cell, hands on her belly, worried eyes, a single lamp"
+  },
+  {
+   "text": "கம்சன் கையில சிக்காம இருக்க, யோகமாயா அந்த கர்ப்பத்தை கோகுலத்துல இருந்த வசுதேவரோட இன்னொரு மனைவி ரோகிணிக்கு மாத்தினா.",
+   "mood": "reveal",
+   "screen": "Yogamaya (radiant goddess in white silk, glowing face) moving a ball of soft divine light from a dark prison toward a peaceful village at night"
+  },
+  {
+   "text": "அதனால தான் அவருக்கு சங்கர்ஷணன்னு பேரு. இழுத்து மாத்தப்பட்டவர்னு அர்த்தம்.",
+   "mood": "calm",
+   "screen": "Rohini (gentle village mother, simple orange saree) cradling a fair-skinned baby in a cowherd hut, lamp light"
+  },
+  {
+   "text": "வெள்ளை நிறம். நீல பட்டு. தோள்ல கலப்பை. அதனால தான் ஹலாயுதன், கலப்பையை ஆயுதமா கொண்டவர்.",
+   "mood": "calm",
+   "screen": "Medium shot of Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) smiling confidently in a green field by the river"
+  },
+  {
+   "text": "ஒரு நாள் யமுனை நதியை தன் பக்கம் வரச் சொன்னாரு. யமுனை கேக்கல.",
+   "mood": "action",
+   "screen": "Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) standing on the bank of the Yamuna calling out, the river flowing past, evening light"
+  },
+  {
+   "text": "கலப்பையோட நுனியால நதியையே தன் பக்கம் இழுத்தாரு. யமுனா தேவி நடுங்கிப் போய் சரணடைஞ்சா. இது பாகவதத்துல வர்ற கதை.",
+   "mood": "action",
+   "screen": "Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) pulling the river with the tip of his golden plough, the waters bending toward him, the river goddess Yamuna (dark-skinned goddess in blue silk) rising with folded hands"
+  },
+  {
+   "text": "தாலவனம்ங்கற பனங்காட்டுல, கழுதை உருவத்துல இருந்த தேனுகாசுரன் யாரையும் உள்ள விடல. பலராமர் அவனை ஒரே அடியில தூக்கி பனை மரத்து மேல வீசினாரு. பழம் எல்லாம் கொட்டுச்சு.",
+   "mood": "action",
+   "screen": "Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) in a palm-tree forest swinging a fierce donkey-shaped demon into the tall palm trees, ripe palm fruits raining down, cowherd boys cheering, symbolic, no injury shown"
+  },
+  {
+   "text": "பின்னாடி பீமனுக்கும் துரியோதனனுக்கும் கதாயுதம் சொல்லிக் குடுத்த குருவும் அவர் தான்.",
+   "mood": "calm",
+   "screen": "Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) teaching two young princes to swing heavy maces in a royal training ground, dust in the morning sun"
+  },
+  {
+   "text": "அதனால தான் குருக்ஷேத்திர போர் வந்தப்போ, ரெண்டு சிஷ்யனுக்கு எதிரா ஆயுதம் எடுக்க மாட்டேன்னு சொல்லிட்டு, தீர்த்த யாத்திரைக்கு கிளம்பிட்டாரு.",
+   "mood": "emotional",
+   "screen": "Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) walking away alone toward a river pilgrimage site with a staff, the distant war camp behind him, sunset"
+  },
+  {
+   "text": "ஆனா அந்த பலம் எல்லாம் தம்பிக்காக தான். கிருஷ்ணர் எங்க போனாலும், பக்கத்துல பலராமர் இருப்பாரு.",
+   "mood": "emotional",
+   "screen": "Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) with his arm around young Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile), both laughing among cows in Gokulam at sunset"
+  },
+  {
+   "text": "இப்போ கதை கொஞ்சம் பின்னாடி போகுது. மதுரா. கம்சன் தன் தங்கை தேவகியை வசுதேவருக்கு கல்யாணம் பண்ணி, அவனே தேர் ஓட்டிக்கிட்டு போறான்.",
+   "mood": "calm",
+   "screen": "Kamsa (cruel king of Mathura, heavy black moustache, golden crown, dark red robes) driving a decorated wedding chariot carrying Devaki (young queen, simple pale saree, gentle sad eyes) and Vasudeva (gentle bearded nobleman, white dhoti, worried kind face) through Mathura streets, festive crowds",
+   "chapter": "சிறையில் பிறந்த குழந்தை"
+  },
+  {
+   "text": "திடீர்னு வானத்துல இருந்து ஒரு குரல். முட்டாளே, நீ சுமந்துக்கிட்டு போற இவளோட எட்டாவது பிள்ளை தான் உன்னை கொல்லப் போகுது.",
+   "mood": "suspense",
+   "screen": "Dark storm clouds opening above a wedding chariot, a beam of light from the sky, the crowd frozen in shock"
+  },
+  {
+   "text": "அந்த நிமிஷமே கம்சன் வாளை உருவினான். வசுதேவர் கெஞ்சினாரு. பிறக்கிற ஒவ்வொரு பிள்ளையையும் உன்கிட்டயே கொண்டு வந்து குடுக்கிறேன்.",
+   "mood": "action",
+   "screen": "Kamsa (cruel king of Mathura, heavy black moustache, golden crown, dark red robes) drawing his sword in anger, Vasudeva (gentle bearded nobleman, white dhoti, worried kind face) stepping in front of Devaki (young queen, simple pale saree, gentle sad eyes) with folded hands pleading"
+  },
+  {
+   "text": "தேவகியும் வசுதேவரும் சிறையில. ஒண்ணுக்கு அப்புறம் ஒண்ணா ஆறு குழந்தைகள். ஒண்ணு கூட அவங்க கையில தங்கல.",
+   "mood": "emotional",
+   "screen": "Devaki (young queen, simple pale saree, gentle sad eyes) and Vasudeva (gentle bearded nobleman, white dhoti, worried kind face) sitting in a dark prison cell holding each other in grief, an empty cradle in the lamp light"
+  },
+  {
+   "text": "ஏழாவது, நம்ம பலராமர். எட்டாவது, ஆவணி மாசம், தேய்பிறை அஷ்டமி, ரோகிணி நட்சத்திரம். நடு ராத்திரி.",
+   "mood": "suspense",
+   "screen": "Prison window at midnight showing a waning moon and stars through iron bars, rain clouds gathering"
+  },
+  {
+   "text": "சிறைக்குள்ள திடீர்னு ஒரு பெரிய வெளிச்சம். நாலு கையோட, சங்கு சக்கரத்தோட விஷ்ணு தேவகி முன்னாடி தோன்றினாரு.",
+   "mood": "reveal",
+   "screen": "Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus in his upper hands, serene lotus eyes) appearing in brilliant light inside the dark prison cell, Devaki (young queen, simple pale saree, gentle sad eyes) and Vasudeva (gentle bearded nobleman, white dhoti, worried kind face) bowing in awe"
+  },
+  {
+   "text": "அடுத்த நொடி, ஒரு சாதாரண குழந்தையா மாறினாரு.",
+   "mood": "emotional",
+   "screen": "Close-up of a newborn blue-skinned baby glowing softly in the arms of Devaki (young queen, simple pale saree, gentle sad eyes), tears of joy"
+  },
+  {
+   "text": "காவலர்கள் அப்படியே தூங்கிட்டாங்க. சங்கிலி தானா அவிழ்ந்துச்சு. கதவு தானா திறந்துச்சு.",
+   "mood": "suspense",
+   "screen": "Prison guards asleep against the stone wall, heavy iron doors swinging open by themselves, chains lying loose on the floor"
+  },
+  {
+   "text": "வசுதேவர் குழந்தையை ஒரு கூடையில வெச்சு, தலையில தூக்கிக்கிட்டு, பெரும் மழையில பொங்கி ஓடுற யமுனையில இறங்கினாரு.",
+   "mood": "action",
+   "screen": "Vasudeva (gentle bearded nobleman, white dhoti, worried kind face) wading through the stormy flooded Yamuna at night carrying a basket with a glowing baby on his head, lightning in the sky"
+  },
+  {
+   "text": "பின்னாடி ஆதிசேஷன் வந்து தன் படத்தை குடை மாதிரி விரிச்சு, ஒரு துளி மழை கூட குழந்தை மேல படாம காப்பாத்தினாரு.",
+   "mood": "reveal",
+   "screen": "The great many-hooded serpent Adisesha spreading its hoods like an umbrella over Vasudeva (gentle bearded nobleman, white dhoti, worried kind face) and the baby in the basket, rain all around, river waters parting"
+  },
+  {
+   "text": "கோகுலத்துல யசோதைக்கு அதே ராத்திரி ஒரு பெண் குழந்தை பிறந்திருந்துச்சு. வசுதேவர் ரெண்டு குழந்தைகளையும் மாத்தி வெச்சாரு.",
+   "mood": "calm",
+   "screen": "Vasudeva (gentle bearded nobleman, white dhoti, worried kind face) gently placing the blue baby beside sleeping Yashoda (village mother, simple yellow saree) in a cowherd hut, taking a baby girl, lamp glow"
+  },
+  {
+   "text": "காலையில கம்சன் வந்து அந்த பெண் குழந்தையை பிடுங்கினான். அது அவன் கையில இருந்து நழுவி வானத்துக்கு போய், எட்டு கை தேவியா தெரிஞ்சுது.",
+   "mood": "action",
+   "screen": "A radiant eight-armed goddess rising into the sky in golden light above the prison, Kamsa (cruel king of Mathura, heavy black moustache, golden crown, dark red robes) staring up in shock"
+  },
+  {
+   "text": "உன்னை முடிக்கப் போறவன் வேற எங்கயோ பத்திரமா வளர்றான்னு சொல்லிட்டு மறைஞ்சா.",
+   "mood": "reveal",
+   "screen": "Close-up of Kamsa (cruel king of Mathura, heavy black moustache, golden crown, dark red robes)'s terrified face in torchlight"
+  },
+  {
+   "text": "அன்னைக்கு இருந்து கம்சன் கோகுலத்துக்கு அனுப்பின ஒவ்வொரு அரக்கனும் தோத்துப் போனான். அந்த சின்ன குழந்தையை யாராலயும் தொட முடியல.",
+   "mood": "suspense",
+   "screen": "Silhouettes of shadowy demon figures approaching a peaceful village at night, little Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile) sleeping safely in a cradle with a soft divine glow"
+  },
+  {
+   "text": "கோகுலத்துல கிருஷ்ணர் வளர்ந்தாரு. உரியில இருக்கிற வெண்ணெயை திருடுற குறும்புக்கார பையன்.",
+   "mood": "calm",
+   "screen": "Little Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile) standing on a wooden mortar reaching a pot of butter hanging from the ceiling, his friends laughing, sunny hut",
+   "chapter": "மலையை தூக்கிய சிறுவன்"
+  },
+  {
+   "text": "மண் தின்னான்னு யசோதை அவர் வாயை திறந்து பாத்தாங்க. உள்ள மொத்த பிரபஞ்சமும், சூரியன், நட்சத்திரம், மலை, கடல் எல்லாம் தெரிஞ்சுது.",
+   "mood": "reveal",
+   "screen": "Yashoda (village mother, simple yellow saree) staring in astonishment into the open mouth of little Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile), galaxies and planets glowing inside"
+  },
+  {
+   "text": "யமுனையில விஷத்தை கக்கிக்கிட்டு இருந்தான் காளிங்கன்ங்கற பெரிய பாம்பு. கிருஷ்ணர் அதன் படத்து மேல ஏறி நடனம் ஆடினாரு.",
+   "mood": "action",
+   "screen": "Young Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile) dancing joyfully on the raised hoods of the giant serpent Kaliya in the dark Yamuna river, villagers watching from the bank"
+  },
+  {
+   "text": "காளிங்கன் சரணடைஞ்சான். கிருஷ்ணர் அவனை கொல்லல. இந்த நதியை விட்டு கடலுக்கு போயிடுன்னு அனுப்பி வெச்சாரு.",
+   "mood": "emotional",
+   "screen": "The serpent Kaliya bowing its hoods before smiling Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile), the river turning clear and blue"
+  },
+  {
+   "text": "ஒரு வருஷம் கிருஷ்ணர் சொன்னாரு. இந்திரனுக்கு பூஜை வேண்டாம். நம்ம மாடுகளுக்கு புல்லும் தண்ணியும் தர்ற கோவர்த்தன மலைக்கு பூஜை பண்ணுங்க.",
+   "mood": "calm",
+   "screen": "Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile) pointing to a green Govardhana hill while cowherd villagers carry offerings of food, bright day"
+  },
+  {
+   "text": "இந்திரனுக்கு கோபம் வந்துச்சு. ஏழு நாள் இடைவிடாத பெரும் மழை.",
+   "mood": "action",
+   "screen": "Indra (king of devas, golden crown, riding the white elephant Airavata) in dark storm clouds hurling thunderbolts, torrential rain over a village"
+  },
+  {
+   "text": "மாடுகள் நடுங்குது. குடிசைகள் மிதக்குது. எல்லாரும் கிருஷ்ணா காப்பாத்துன்னு கதறிக்கிட்டு ஓடி வந்தாங்க. அப்போ அவருக்கு வயசு ஏழு தான்னு பாகவதம் சொல்லுது.",
+   "mood": "suspense",
+   "screen": "Frightened villagers and shivering cows gathering around little Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile) in pouring rain, flooded huts behind them, dark sky"
+  },
+  {
+   "text": "கிருஷ்ணர் தன் ஒரு விரலால கோவர்த்தன மலையையே குடை மாதிரி தூக்கினாரு. ஏழு நாள் முழுக்க. மொத்த ஊரும், மாடுகளும் அதுக்கு கீழ பத்திரமா இருந்துச்சு.",
+   "mood": "reveal",
+   "screen": "Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile) lifting the entire Govardhana hill on his little finger like an umbrella, villagers and cows sheltering beneath, rain pouring around, divine glow"
+  },
+  {
+   "text": "இந்திரன் கர்வம் உடைஞ்சு, தலை குனிஞ்சு வந்து மன்னிப்பு கேட்டான்.",
+   "mood": "emotional",
+   "screen": "Indra kneeling with folded hands before smiling Krishna (blue-skinned boy, peacock feather in his crown, yellow silk dhoti, bamboo flute at his waist, gentle smile), clouds clearing, rainbow light"
+  },
+  {
+   "text": "பின்னாடி மதுராவுக்கு போய் கம்சனோட அநியாயத்தை முடிச்சாரு. அப்பா அம்மாவை சிறையில இருந்து விடுவிச்சாரு.",
+   "mood": "action",
+   "screen": "Krishna (blue-skinned, peacock feather in his golden crown, yellow silk dhoti, calm smiling eyes) and Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) opening the prison doors, Devaki (young queen, simple pale saree, gentle sad eyes) and Vasudeva (gentle bearded nobleman, white dhoti, worried kind face) embracing them with tears, morning light"
+  },
+  {
+   "text": "ஆனா கிருஷ்ணரோட மிகப் பெரிய வேலை, ஒரு போர்க்களத்துல, ஒரு தேர் மேல நடந்துச்சு.",
+   "mood": "suspense",
+   "screen": "A golden chariot with white horses standing between two vast armies at dawn, flags fluttering, dust in the air"
+  },
+  {
+   "text": "போருக்கு முன்னாடி துரியோதனனும் அர்ஜுனனும் உதவி கேட்டு வந்தாங்க. ஒரு பக்கம் என் பெரிய படை, இன்னொரு பக்கம் ஆயுதம் எடுக்காத நான் மட்டும்னு கிருஷ்ணர் சொன்னாரு.",
+   "mood": "calm",
+   "screen": "Krishna (blue-skinned, peacock feather in his golden crown, yellow silk dhoti, calm smiling eyes) sitting up on a couch in his palace, Duryodhana (proud prince, dark armour) and Arjuna (warrior prince, white and gold) standing before him, morning light"
+  },
+  {
+   "text": "துரியோதனன் படையை எடுத்துக்கிட்டான். அர்ஜுனன் கேட்டது ஒண்ணே ஒண்ணு தான். கிருஷ்ணா, நீ மட்டும் போதும்.",
+   "mood": "reveal",
+   "screen": "Close-up of Arjuna bowing with folded hands to Krishna (blue-skinned, peacock feather in his golden crown, yellow silk dhoti, calm smiling eyes), who smiles warmly"
+  },
+  {
+   "text": "குருக்ஷேத்திரம். வில்லை கீழ போட்டுட்டு உட்கார்ந்த அர்ஜுனன். அவனுக்கு கிருஷ்ணர் சொன்னது தான் பகவத் கீதை.",
+   "mood": "calm",
+   "screen": "Krishna (blue-skinned, peacock feather in his golden crown, yellow silk dhoti, calm smiling eyes) speaking to Arjuna (warrior prince, bow lowered, sorrowful face) on the chariot, the armies blurred behind, golden light"
+  },
+  {
+   "text": "அந்த கீதையில ஒரு வரி இருக்கு. தசாவதாரத்தோட மொத்த ரகசியமும் அந்த ஒரு வரியில தான் இருக்கு.",
+   "mood": "suspense",
+   "screen": "Close-up of an ancient palm-leaf Gita manuscript with Sanskrit verses glowing, lamp light"
+  },
+  {
+   "text": "எப்போ எல்லாம் தர்மம் குறைஞ்சு, அதர்மம் தலை தூக்குதோ, அப்போ எல்லாம் நான் என்னை வெளிப்படுத்திக்கிறேன்.",
+   "mood": "reveal",
+   "screen": "Krishna (blue-skinned, peacock feather in his golden crown, yellow silk dhoti, calm smiling eyes) revealing a radiant cosmic form behind him, Arjuna bowing, brilliant light"
+  },
+  {
+   "text": "நல்லவங்களை காக்க, தீமையை அழிக்க, தர்மத்தை நிலைநாட்ட, சம்பவாமி யுகே யுகே. யுகம் யுகமா நான் வருவேன்.",
+   "mood": "emotional",
+   "screen": "Close-up of the serene face of Krishna (blue-skinned, peacock feather in his golden crown, yellow silk dhoti, calm smiling eyes), eyes full of compassion, soft halo"
+  },
+  {
+   "text": "யுகம் யுகமா வருவேன்னு சொன்னாரு. அப்போ அடுத்த தடவை எப்போ?",
+   "mood": "suspense",
+   "screen": "Silhouette of Kalki (Vishnu's final avatar: blue-skinned warrior in shining golden armour, jewelled crown, a gleaming sword in his raised hand, riding Devadatta, a white horse with a flowing silver mane) on a distant horizon, faint and misty",
+   "chapter": "கல்கி எப்போது வருவார்?"
+  },
+  {
+   "text": "புராணப்படி நாலு யுகம். கிருத யுகம், திரேதா யுகம், துவாபர யுகம், கலி யுகம்.",
+   "mood": "calm",
+   "screen": "Four great glowing wheels of time turning in a cosmic sky, each a different colour, gold, silver, copper and iron"
+  },
+  {
+   "text": "ராமர் வந்தது திரேதா யுகத்துல. கிருஷ்ணர் வந்தது துவாபர யுகத்தோட கடைசியில.",
+   "mood": "calm",
+   "screen": "Split scene: Rama (blue-skinned prince, calm lotus eyes, golden crown, Kodanda bow on his shoulder, yellow silk dhoti) on one side and Krishna (blue-skinned, peacock feather in his golden crown, yellow silk dhoti, calm smiling eyes) on the other, a glowing river of time between them"
+  },
+  {
+   "text": "கிருஷ்ணர் இந்த பூமியை விட்டு போன அந்த நாள்லயே கலி யுகம் ஆரம்பிச்சதா பாகவதம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "The sea slowly covering a golden city Dwaraka at dusk, a dark shadow spreading across the sky"
+  },
+  {
+   "text": "கலி யுகத்தோட மொத்த காலம், நாலு லட்சத்து முப்பத்திரண்டாயிரம் வருஷம்னு மரபு சொல்லுது. இதுவரைக்கும் போனது ஏறக்குறைய அஞ்சாயிரம் வருஷம் தான்.",
+   "mood": "suspense",
+   "screen": "A giant ancient hourglass in a temple, only a small part of the golden sand has fallen, dark background"
+  },
+  {
+   "text": "கலி யுகத்தோட கடைசி காலம் எப்படி இருக்கும்னு பாகவதம் பன்னிரண்டாவது ஸ்கந்தம் சொல்லுது.",
+   "mood": "calm",
+   "screen": "An old sage reading a palm-leaf manuscript to disciples by a fire in a forest ashram, night"
+  },
+  {
+   "text": "பணம் இருக்கிறவன் தான் நல்லவன்னு ஆகும். பலம் இருக்கிறவன் சொல்றது தான் நியாயம். வாக்குக்கு மதிப்பே இருக்காது.",
+   "mood": "suspense",
+   "screen": "A grey crowded city at dusk with people walking past each other without looking, dim lights, gloomy mood"
+  },
+  {
+   "text": "அந்த நேரத்துல, ஷம்பலான்னு ஒரு கிராமத்துல, விஷ்ணுயசஸ்ங்கற ஒரு நல்ல பிராமணரோட வீட்டுல கல்கி பிறப்பாரு.",
+   "mood": "reveal",
+   "screen": "A peaceful small village called Shambhala at dawn, a simple house with a glowing light above it, a bearded brahmin with folded hands"
+  },
+  {
+   "text": "தேவதத்தம்ங்கற வெள்ளை குதிரை. கையில மின்னுற வாள். அவர் பூமி முழுக்க வலம் வருவாரு.",
+   "mood": "action",
+   "screen": "Kalki (Vishnu's final avatar: blue-skinned warrior in shining golden armour, jewelled crown, a gleaming sword in his raised hand, riding Devadatta, a white horse with a flowing silver mane) galloping across a vast plain, sword raised, golden light breaking through dark clouds"
+  },
+  {
+   "text": "அதர்மத்தை அடக்கி, மறுபடியும் கிருத யுகத்தை, சத்திய யுகத்தை கொண்டு வருவாருன்னு பாகவதம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "A bright new dawn over green fields, temples and rivers, people praying peacefully, golden sunrise"
+  },
+  {
+   "text": "கல்கி புராணம் இன்னும் கொஞ்சம் சொல்லுது. கல்கிக்கு வித்தை சொல்லிக் குடுக்கிறது, இன்னும் சிரஞ்சீவியா இருக்கிற பரசுராமர். குதிரையும் வாளும் சிவன் குடுத்த வரம்.",
+   "mood": "calm",
+   "screen": "Parashurama (sage-warrior, matted hair, axe on his shoulder, saffron garments) teaching young Kalki (Vishnu's final avatar: blue-skinned warrior in shining golden armour, jewelled crown, a gleaming sword in his raised hand, riding Devadatta, a white horse with a flowing silver mane) in a mountain forest, Shiva's blessing glowing above"
+  },
+  {
+   "text": "அதனால கல்கி நாளைக்கே வரப் போறாருன்னு யாராவது சொன்னா, புராணம் அப்படி சொல்லல. காலம் இன்னும் நிறைய இருக்கு.",
+   "mood": "calm",
+   "screen": "A calm temple priest lighting a lamp before a Kalki idol on a white horse, quiet evening"
+  },
+  {
+   "text": "மீனா வந்தாரு. ஆமையா வந்தாரு. பன்றியா, சிங்க மனுஷனா, குள்ளனா, கோடாரி ஏந்தினவரா வந்தாரு.",
+   "mood": "calm",
+   "screen": "Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus in his upper hands, serene lotus eyes) standing in the centre, the forms of fish, tortoise, boar, man-lion, dwarf and axe-bearer glowing around him in a circle",
+   "chapter": "பத்து அவதாரம், ஒரே வாக்கு"
+  },
+  {
+   "text": "ராமனா வந்து மனுஷனோட வலியை தாங்கினாரு. பலராமனா அண்ணனோட அன்பை காட்டினாரு. கிருஷ்ணனா கீதையை குடுத்தாரு.",
+   "mood": "emotional",
+   "screen": "Rama (blue-skinned prince, calm lotus eyes, golden crown, Kodanda bow on his shoulder, yellow silk dhoti), Balarama (fair-skinned strong young man, blue silk garments, golden crown, a golden plough resting on his shoulder) and Krishna (blue-skinned, peacock feather in his golden crown, yellow silk dhoti, calm smiling eyes) standing together in soft golden light, a temple behind them"
+  },
+  {
+   "text": "ஒவ்வொரு தடவையும் வடிவம் மாறுச்சு. ஆனா வாக்கு ஒண்ணு தான். தர்மம் விழுந்தா, நான் வருவேன்.",
+   "mood": "reveal",
+   "screen": "Close-up of the serene face of Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus in his upper hands, serene lotus eyes), a faint image of the white horse reflected in his eyes"
+  },
+  {
+   "text": "கல்கி வர்ற வரைக்கும் காத்திருக்கணும்னு இல்ல. நம்ம மனசுல தர்மம் நிக்கிற ஒவ்வொரு நிமிஷமும், அவர் அங்க இருக்காரு.",
+   "mood": "emotional",
+   "screen": "A mother and child lighting a small lamp at a home altar with a Vishnu picture, warm glow"
+  },
+  {
+   "text": "நீங்க சொல்லுங்க. இந்த பத்து அவதாரத்துல உங்களுக்கு ரொம்ப பிடிச்சது எது? ஏன்? கமெண்ட்ல சொல்லுங்க.",
+   "mood": "calm",
+   "screen": "Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus in his upper hands, serene lotus eyes) smiling on a lotus, ten small avatar forms glowing in a halo behind him, warm light"
+  },
+  {
+   "text": "அடுத்து புதன்கிழமை, கருட புராணம் Part 3. யமனோட சபையில, சித்ரகுப்தன் நம்ம கணக்கை எப்படி எழுதுறாருன்னு பாக்கப் போறோம்.",
+   "mood": "suspense",
+   "screen": "A dark grand court hall with a tall throne in shadow, an open glowing ledger on a desk, misty atmosphere"
+  },
+  {
+   "text": "ஓம் நமோ நாராயணாய.",
+   "mood": "emotional",
+   "screen": "Temple sanctum with rows of lamps glowing before a garlanded Vishnu idol, devotees with folded hands, soft golden light"
+  }
+ ]
+}

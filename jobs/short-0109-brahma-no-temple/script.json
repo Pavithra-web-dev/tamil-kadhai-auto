@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "series": "புராணம்",
+ "beats": [
+  {
+   "text": "உலகத்தையே படைச்ச பிரம்மாவுக்கு ஏன் கோவிலே இல்ல? ஒரு பொய். ஒரு பூ.",
+   "mood": "suspense",
+   "screen": "Close-up of Brahma (four-faced creator god, golden skin, white beard, holding the Vedas and a water pot) looking ashamed with lowered eyes, a single cream-white thazhampoo flower falling before him"
+  },
+  {
+   "text": "நிறைய பேர் நினைக்கிறது, அவர் வேலை முடிஞ்சு போச்சு, அதனால யாரும் கும்பிடலன்னு.",
+   "mood": "calm",
+   "screen": "An empty ancient stone shrine with dust and fallen leaves, soft afternoon light"
+  },
+  {
+   "text": "ஒரு நாள், பிரம்மாவுக்கும் விஷ்ணுவுக்கும் சண்டை. நம்ம ரெண்டு பேர்ல யார் பெரியவன்?",
+   "mood": "action",
+   "screen": "Brahma (four-faced creator god, golden skin, white beard, holding the Vedas and a water pot) and Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus, serene lotus eyes) arguing face to face in a cosmic sky of swirling clouds"
+  },
+  {
+   "text": "அவங்க நடுவுல, அடியும் முடியும் தெரியாத ஒரு பெரிய நெருப்பு தூண் தோன்றுச்சு. சிவன்.",
+   "mood": "reveal",
+   "screen": "A gigantic pillar of fire stretching endlessly from the depths to the heavens between two tiny divine figures, cosmic darkness"
+  },
+  {
+   "text": "இதோட முடியை யார் முதல்ல பாக்குறாங்களோ அவங்க தான் பெரியவன். பிரம்மா அன்னமா மேல பறந்தாரு. விஷ்ணு வராகமா கீழ தோண்டினாரு.",
+   "mood": "action",
+   "screen": "A white swan flying upward along the endless fire pillar and a great boar digging downward into the earth at its base"
+  },
+  {
+   "text": "விஷ்ணு தேடி தேடி களைச்சு, அடி தெரியலன்னு உண்மையை ஒத்துக்கிட்டாரு.",
+   "mood": "emotional",
+   "screen": "Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus, serene lotus eyes) returning with folded hands before the pillar of fire, humble and honest"
+  },
+  {
+   "text": "மேல போன பிரம்மாவுக்கு, சிவன் முடியில இருந்து விழுந்த ஒரு தாழம்பூ கிடைச்சுது. நான் முடியை பாத்தேன்னு நீ சாட்சி சொல்லுன்னாரு.",
+   "mood": "suspense",
+   "screen": "Brahma (four-faced creator god, golden skin, white beard, holding the Vedas and a water pot) high in the sky whispering to a falling cream-white thazhampoo flower, the fire pillar beside him"
+  },
+  {
+   "text": "கீழ இறங்கி வந்து, நான் முடியை பாத்துட்டேன், இதோ சாட்சின்னு சொன்னாரு. தாழம்பூவும் ஆமான்னு சொல்லுச்சு.",
+   "mood": "action",
+   "screen": "Brahma (four-faced creator god, golden skin, white beard, holding the Vedas and a water pot) proudly presenting a thazhampoo flower before the fire pillar, Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus, serene lotus eyes) watching quietly"
+  },
+  {
+   "text": "பொய் சொன்னதும், தூண்ல இருந்து சிவன் கோபத்தோட வெளிய வந்தாரு. பூமியில உனக்கு கோவில் இருக்காதுன்னு சாபம்.",
+   "mood": "reveal",
+   "screen": "Shiva (blue-throated, matted hair with the crescent moon and Ganga, tiger skin, trident, serene eyes) emerging from the pillar of fire with an angry blazing gaze, Brahma (four-faced creator god, golden skin, white beard, holding the Vedas and a water pot) trembling, the flower falling"
+  },
+  {
+   "text": "பொய் சாட்சி சொன்ன தாழம்பூ, அதனால தான் இன்னைக்கும் சிவ பூஜைக்கு வெக்கிறதில்ல.",
+   "mood": "calm",
+   "screen": "A temple priest setting aside a thazhampoo flower while offering bilva leaves and other flowers to a Shiva lingam"
+  },
+  {
+   "text": "அந்த நெருப்பு தூண் தான் திருவண்ணாமலை. கார்த்திகை தீபம். ராஜஸ்தான் புஷ்கர் மாதிரி ஒரு சில இடங்கள்ல தான் பிரம்மாவுக்கு கோவில். முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "The sacred Arunachala hill at night with a huge flame burning on its peak, devotees with lamps at its foot"
+  }
+ ]
+}

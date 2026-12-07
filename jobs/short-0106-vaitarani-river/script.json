@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "series": "கருட புராணம்",
+ "beats": [
+  {
+   "text": "செத்ததுக்கு அப்புறம் ஒவ்வொரு ஆன்மாவும் ஒரு நதியை கடக்கணும். அதை நீந்தி கடக்க முடியாது. ஏன்?",
+   "mood": "suspense",
+   "screen": "A vast dark misty river under a red-violet sky, a lonely soul standing on the near shore, symbolic"
+  },
+  {
+   "text": "நிறைய பேர் நினைக்கிறது, செத்தவுடனே நேரா சொர்க்கம் இல்லன்னா நரகம்னு.",
+   "mood": "calm",
+   "screen": "A simple village funeral lamp burning beside a white cloth at night, relatives with folded hands, symbolic"
+  },
+  {
+   "text": "கருட புராணம் சொல்லுது. யமபுரிக்கு போற வழியில, வைதரணின்னு ஒரு நதி. நூறு யோஜனை அகலம்.",
+   "mood": "calm",
+   "screen": "Wide shot of an immense dark river stretching to the horizon, a fortress city faint on the far shore, mist"
+  },
+  {
+   "text": "பாவம் பண்ணவங்களுக்கு அது கொதிக்கிற, பயங்கரமான நதியா தெரியும். அலை மேல அலை. கரையே தெரியாது.",
+   "mood": "suspense",
+   "screen": "a translucent glowing soul in the shape of a frightened man wrapped in white cloth at the edge of a churning dark river with boiling mist and huge waves, symbolic, frightening atmosphere"
+  },
+  {
+   "text": "நல்லது பண்ணவங்களுக்கு? அதே நதியில ஒரு படகு காத்திருக்கும். அமைதியா கடந்துடுவாங்க.",
+   "mood": "reveal",
+   "screen": "A golden boat waiting on a calm misty river, a peaceful white-robed soul stepping in, soft light"
+  },
+  {
+   "text": "யமதூதர்கள் கூட அந்த கரையில நின்னு பாத்துக்கிட்டு இருப்பாங்க. ஆன்மா தனியா தான் கடக்கணும்.",
+   "mood": "calm",
+   "screen": "Two shadowy messenger figures standing on a misty riverbank watching, a lonely soul at the water's edge, symbolic"
+  },
+  {
+   "text": "ஆனா கருட புராணம் இன்னொரு வழியும் சொல்லுது. ஒரு பசு.",
+   "mood": "suspense",
+   "screen": "A gentle white cow standing on a dark riverbank, glowing softly, mist around"
+  },
+  {
+   "text": "வாழும் போது ஒரு பசுவை தானம் பண்ணவங்களுக்கு, அந்த பசு நதிக்கரையில வந்து நிக்குமாம். அதோட வாலை பிடிச்சுக்கிட்டு நதியை கடக்கலாம்.",
+   "mood": "reveal",
+   "screen": "a translucent glowing soul in the shape of a frightened man wrapped in white cloth holding the tail of a glowing white cow as it swims calmly across a dark river toward a bright shore"
+  },
+  {
+   "text": "அதனால தான் ஒருத்தர் உயிர் போற நேரத்துல, வைதரணி கோ தானம்னு பசு தானம் பண்ற வழக்கம் வந்துச்சு.",
+   "mood": "emotional",
+   "screen": "An elderly family priest guiding a family to donate a decorated cow at a village home, oil lamps, solemn mood"
+  },
+  {
+   "text": "ஆனா கருட புராணம் வலியுறுத்துறது, உயிரோட இருக்கும் போதே உங்க கையால பண்ற தானம் தான் பெரிசுன்னு.",
+   "mood": "calm",
+   "screen": "An elderly man with his own hands giving food and a cow to a poor family at his doorstep, warm morning light"
+  },
+  {
+   "text": "அந்த பசு ஒரு அடையாளம் தான். வாழும் போது பண்ண நல்லது தான், கடைசியில நம்மளை கரை சேர்க்கும். முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "A white-robed soul reaching a bright peaceful shore at dawn, the dark river behind, golden light"
+  }
+ ]
+}

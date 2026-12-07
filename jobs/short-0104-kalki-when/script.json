@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "voice": "ta-IN-ValluvarNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "series": "புராணம்",
+ "beats": [
+  {
+   "text": "கல்கி எப்போ வருவாரு? நாளைக்கே வரப் போறாருன்னு சொல்றாங்க. ஆனா பாகவதம் ஒரு கணக்கு சொல்லுது.",
+   "mood": "suspense",
+   "screen": "Close-up of Kalki (Vishnu's final avatar: blue-skinned warrior in shining golden armour, jewelled crown, a gleaming sword in his raised hand, riding Devadatta, a white horse with a flowing silver mane) on a misty hilltop, eyes fixed on the horizon, dramatic dusk light"
+  },
+  {
+   "text": "நிறைய பேர் நினைக்கிறது, உலகம் கெட்டுப் போச்சு, அதனால கல்கி இப்போ வந்துடுவாருன்னு.",
+   "mood": "calm",
+   "screen": "A crowded grey modern-looking street at dusk with people rushing, gloomy sky, an old man looking up worried"
+  },
+  {
+   "text": "புராணப்படி நாலு யுகம். கிருத, திரேதா, துவாபர, கலி. கல்கி வர்றது கலி யுகத்தோட கடைசியில.",
+   "mood": "calm",
+   "screen": "Four great glowing wheels of time in a cosmic sky, gold, silver, copper and iron coloured"
+  },
+  {
+   "text": "கிருஷ்ணர் பூமியை விட்டு போன அன்னைக்கே கலி யுகம் ஆரம்பிச்சதா பாகவதம் சொல்லுது.",
+   "mood": "reveal",
+   "screen": "The sea slowly covering the golden city of Dwaraka at dusk, a dark shadow spreading across the sky"
+  },
+  {
+   "text": "கலி யுகத்தோட மொத்த காலம், நாலு லட்சத்து முப்பத்திரண்டாயிரம் வருஷம்னு மரபு சொல்லுது.",
+   "mood": "suspense",
+   "screen": "A giant ancient hourglass in a temple hall, golden sand flowing, dark background"
+  },
+  {
+   "text": "இதுவரைக்கும் போனது ஏறக்குறைய அஞ்சாயிரம் வருஷம் தான். அதாவது இது கலி யுகத்தோட ஆரம்பம் தான்.",
+   "mood": "reveal",
+   "screen": "Close-up of the hourglass showing only a thin layer of sand fallen at the bottom, almost all still above"
+  },
+  {
+   "text": "அவர் எங்க பிறப்பாரு? ஷம்பலான்னு ஒரு கிராமத்துல, விஷ்ணுயசஸ்ங்கற ஒரு நல்ல பிராமணரோட மகனா.",
+   "mood": "calm",
+   "screen": "A peaceful small village at dawn with a simple house glowing with divine light, a bearded brahmin with folded hands"
+  },
+  {
+   "text": "கல்கி புராணம் இன்னொன்னும் சொல்லுது. அவருக்கு வித்தை சொல்லிக் குடுக்கிறது, இன்னும் சிரஞ்சீவியா இருக்கிற பரசுராமர்.",
+   "mood": "calm",
+   "screen": "Parashurama (sage-warrior, matted hair, axe on his shoulder, saffron garments) teaching a young blue-skinned boy archery in a mountain forest"
+  },
+  {
+   "text": "தேவதத்தம்ங்கற வெள்ளை குதிரை. கையில மின்னுற வாள். அதர்மத்தை அடக்கி, மறுபடியும் சத்திய யுகத்தை கொண்டு வருவாரு.",
+   "mood": "action",
+   "screen": "Kalki (Vishnu's final avatar: blue-skinned warrior in shining golden armour, jewelled crown, a gleaming sword in his raised hand, riding Devadatta, a white horse with a flowing silver mane) galloping across a vast plain with his sword raised, golden light breaking through dark clouds"
+  },
+  {
+   "text": "அதனால இந்த வருஷமே கல்கி வந்துடுவாருன்னு யாராவது சொன்னா, அது புராணத்துல இல்ல.",
+   "mood": "calm",
+   "screen": "An old temple priest calmly shaking his head while reading a palm-leaf manuscript, lamp light"
+  },
+  {
+   "text": "அதனால கல்கிக்காக காத்திருக்க வேண்டாம். தர்மம் நம்ம கையிலயே இருக்கு. முழு கதை channel-ல இருக்கு.",
+   "mood": "emotional",
+   "screen": "A small boy lighting a lamp before a picture of Vishnu (four-armed, deep blue skin, yellow silk, golden crown, conch and discus, serene lotus eyes) at a home altar, warm glow"
+  }
+ ]
+}

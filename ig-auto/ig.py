@@ -45,11 +45,17 @@ def user_id():
         sys.exit("IG_TOKEN secret is missing - add it in GitHub > Settings > Secrets > Actions")
     if os.environ.get("IG_USER_ID", "").strip():
         return os.environ["IG_USER_ID"].replace("\ufeff", "").strip()
+    if not IG:
+        return "17841472547241565"  # @withlovedigitally's Instagram account id (not secret)
     me = call("GET", "me", {"fields": "user_id,username"})
     return me.get("user_id") or me["id"]
 
 
-def post(video, kind, caption=""):
+def username():
+    return call("GET", user_id(), {"fields": "username"}).get("username", "withlovedigitally")
+
+
+def post(video, kind, caption="", publish=True):
     uid = user_id()
     size = os.path.getsize(video)
     data = {"media_type": "STORIES" if kind == "story" else "REELS", "upload_type": "resumable"}
@@ -70,6 +76,8 @@ def post(video, kind, caption=""):
         time.sleep(10)
     else:
         raise ApiError("Instagram took more than 15 minutes to process the video")
+    if not publish:
+        return cid, "uploaded and processed (not published)"
     m = call("POST", f"{uid}/media_publish", data={"creation_id": cid})
     link = ""
     try:
@@ -149,6 +157,12 @@ if __name__ == "__main__":
                     print("OK ", base.split('/')[2], path, {k: v for k, v in r.items() if k != "id"} or "ok")
                 except ApiError as e:
                     print("NO ", base.split('/')[2], path, str(e)[:160])
+    elif cmd == "testupload":  # full upload path with a 4 s test clip, NOT published
+        import subprocess
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=0xffd60a:s=1080x1920:d=4",
+                        "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest", "-c:v", "libx264",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "/tmp/test.mp4"], check=True)
+        print("upload test:", post("/tmp/test.mp4", "reel", "test", publish=False))
     elif cmd == "post":
         mid, link = post(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")
         print("published", mid, link)

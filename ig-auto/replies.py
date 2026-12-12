@@ -45,7 +45,7 @@ def dm_text(kw, caption):
 def main(dry):
     done = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     uid = ig.user_id()
-    me = ig.call("GET", "me", {"fields": "username"}).get("username", "withlovedigitally")
+    me = ig.username()
     now = dt.datetime.utcnow()
     media = ig.call("GET", f"{uid}/media", {"fields": "id,caption,timestamp", "limit": 30}).get("data", [])
     sent = 0

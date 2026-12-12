@@ -30,7 +30,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
           [ -n "$IG_TOKEN" ] || { echo "IG_TOKEN not set yet - nothing to do"; exit 0; }
-          if [ "${{ inputs.dry }}" = "true" ]; then python ig-auto/ig.py check; python ig-auto/ig.py testupload || true; fi
+          if [ "${{ inputs.dry }}" = "true" ]; then sudo apt-get install -y -qq ffmpeg > /dev/null; python ig-auto/ig.py check; python ig-auto/ig.py testupload || true; fi
           if [ "${{ inputs.dry }}" = "true" ]; then python ig-auto/replies.py --dry-run; else python ig-auto/replies.py; fi
       - name: Save who was answered
         if: always() && inputs.dry != true

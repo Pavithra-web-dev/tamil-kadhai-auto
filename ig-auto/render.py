@@ -93,7 +93,7 @@ def flux(prompt, out):
     if not acct or not token:
         return False
     url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-    body = {"prompt": f"{prompt}. {PHOTO}", "steps": 8, "seed": random.randint(1, 2**31 - 1)}
+    body = {"prompt": f"{prompt}. {PHOTO} Variation {random.randint(1, 99999)}.", "steps": 8}
     for i in range(3):
         try:
             req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",

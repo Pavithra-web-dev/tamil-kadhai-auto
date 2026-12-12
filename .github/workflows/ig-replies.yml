@@ -1,0 +1,42 @@
+name: IG comment auto-DM
+
+# Every hour: DM everyone who commented PROMPT or GROW (free-prompts link / WhatsApp free check).
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "dry run (list only, send nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-replies
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reply to keyword comments
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          [ -n "$IG_TOKEN" ] || { echo "IG_TOKEN not set yet - nothing to do"; exit 0; }
+          if [ "${{ inputs.dry }}" = "true" ]; then python ig-auto/replies.py --dry-run; else python ig-auto/replies.py; fi
+      - name: Save who was answered
+        if: always() && inputs.dry != true
+        run: |
+          git config user.name "rk-ig-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/ig-replied.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -q -m "IG replies $(date -u +%F' '%H:%M)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

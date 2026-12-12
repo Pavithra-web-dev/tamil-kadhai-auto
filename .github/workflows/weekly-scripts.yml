@@ -7,8 +7,6 @@ on:
     - cron: "30 3 * * 3"   # Wednesday 9:00 AM backup: fills any empty days left this week
     # Retries/backups do nothing (and use no Claude usage) when every day is already written.
     - cron: "35 18 * * *"  # 12:05 AM catch-up: writes the first unwritten week up to the month plan's end
-    - cron: "35 23 * * *"  # 5:05 AM catch-up
-    - cron: "35 4 * * *"   # 10:05 AM catch-up (all three stay clear of the 3:17/4:53 PM uploads)
   workflow_dispatch:
     inputs:
       task:

@@ -140,6 +140,31 @@ def notify(title, body):
         log(f"  notification skipped: {e}")
 
 
+LOGIN_TITLE = "🔑 YouTube login expired - run reconnect_youtube.py"
+
+
+def login_issue(open_it):
+    """Keep ONE open issue while the YouTube login is broken (one phone alert, not one per run)."""
+    if not os.environ.get("GH_TOKEN"):
+        return
+    try:
+        nums = subprocess.run(["gh", "issue", "list", "--state", "open", "--search", "YouTube login expired in:title",
+                               "--json", "number", "--jq", ".[].number"],
+                              capture_output=True, text=True).stdout.split()
+        if open_it and not nums:
+            notify_body = ("Uploads are paused because Google ended the YouTube login.\n\n"
+                           "On the PC run:  python D:\\tamil-kadhai\\uploader\\reconnect_youtube.py\n"
+                           "Pick theriyamapoita@gmail.com. Videos catch up automatically after that.")
+            owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
+            subprocess.run(["gh", "issue", "create", "--title", LOGIN_TITLE,
+                            "--body", notify_body + (f"\n\n@{owner}" if owner else "")], capture_output=True)
+        if not open_it:
+            for n in nums:
+                subprocess.run(["gh", "issue", "close", n, "--comment", "Login works again."], capture_output=True)
+    except Exception as e:
+        log(f"  login issue skipped: {e}")
+
+
 class NotReady(Exception):
     pass
 
@@ -456,7 +481,15 @@ def main():
     if not jobs:
         log(f"nothing due today or tomorrow ({upcoming} queued for later)")
         return
-    yt = youtube()
+    try:
+        yt = youtube()
+    except Exception as e:
+        if "invalid_grant" in str(e) or "expired or revoked" in str(e):
+            log("YouTube login expired - nothing uploaded; waiting for reconnect_youtube.py")
+            login_issue(True)
+            return
+        raise
+    login_issue(False)
     failed = done = 0
     started = time.time()
     for _, name, meta in jobs:

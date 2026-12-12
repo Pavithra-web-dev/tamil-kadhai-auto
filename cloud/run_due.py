@@ -95,6 +95,9 @@ def stamp(t):
 def build_compilation(name, meta, out_dir, ledger):
     """Join already-published long videos (kept on release ARCHIVE) into one video."""
     parts, lines, t = [], [], 0.0
+    missing = [x for x in meta["compile"] if x not in ledger]
+    if missing:
+        raise NotReady(f"{name}: parts not uploaded yet: {', '.join(missing)}")
     for slug in meta["compile"]:
         run(["gh", "release", "download", ARCHIVE, "-p", f"{slug}.mp4", "-D", out_dir, "--clobber"])
         p = os.path.join(out_dir, f"{slug}.mp4")
@@ -109,6 +112,11 @@ def build_compilation(name, meta, out_dir, ledger):
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
          "-i", "parts.txt", "-c", "copy", "-movflags", "+faststart", "compilation.mp4"], cwd=out_dir)
     log(f"  {name}: joined {len(parts)} parts, {stamp(t)} long")
+    try:  # thumbnail: a frame from the first part + thumb_text
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "6", "-i", parts[0], "-frames:v", "1", "frame.jpg"], cwd=out_dir)
+        make_thumbnail(None, meta, out_dir, image=os.path.join(out_dir, "frame.jpg"))
+    except Exception as e:
+        log(f"  {name}: thumbnail skipped ({e})")
     return out, "\n".join(lines)
 
 
@@ -322,17 +330,20 @@ def build_video(name, meta, ledger=None):
     return os.path.join(out_dir, "out", "video.mp4"), chapters
 
 
-def make_thumbnail(script_path, meta, out_dir):
+def make_thumbnail(script_path, meta, out_dir, image=None):
     """Long videos only: a 1280x720 thumbnail from the strongest picture + 2-3 big Tamil words.
     meta: "thumb_text" (<=3 words, NOT a copy of the title), optional "thumb_beat" (beat index)."""
-    s = json.load(open(script_path, encoding="utf-8"))
-    if s.get("format") == "short":
-        return
-    beats = s.get("beats", [])
-    idx = int(meta.get("thumb_beat", 0))
-    imgs = [b.get("image") for b in beats if b.get("image") and os.path.exists(b["image"])]
-    pick = beats[idx].get("image") if idx < len(beats) else None
-    pick = pick if pick and os.path.exists(pick) else (imgs[0] if imgs else None)
+    if image:
+        pick = image
+    else:
+        s = json.load(open(script_path, encoding="utf-8"))
+        if s.get("format") == "short":
+            return
+        beats = s.get("beats", [])
+        idx = int(meta.get("thumb_beat", 0))
+        imgs = [b.get("image") for b in beats if b.get("image") and os.path.exists(b["image"])]
+        pick = beats[idx].get("image") if idx < len(beats) else None
+        pick = pick if pick and os.path.exists(pick) else (imgs[0] if imgs else None)
     if not pick:
         return
     text = (meta.get("thumb_text") or "").strip()

@@ -2,6 +2,18 @@
 
 Plan ends: 2027-01-10
 
+## Watch-time plan (added 2026-12-12 - overrides older lines below)
+Data 2026-12-10: 17.8 of 4,000 long-video hours, ~4 h/week; Shorts ~4,250 views/week. Goal checkpoint:
+**50+ long-video hours per week by 2027-01-31.**
+1. **New long videos are 8–10 min** (900–1,100 Tamil words, 5–6 chapters). Jobs already written stay as they are.
+2. **Topics:** prefer deities/avatars our Shorts proved (Parashurama, Vamana, Narasimha, Murugan, Hanuman,
+   Ayyappan, Shiva, Krishna). When replacing a future topic, pick from these.
+3. **Every Short links to a long video:** the 2nd line of every Short's description is
+   `முழு கதை 👉 {link:<long job folder>}` pointing to the related (or newest) long video that goes live
+   on or before the Short's date. Shorts drive 1,000x more views than longs - send them to the long ones.
+4. **Weekly 1-hour compilation on Sundays** (60-min devotional "listen while working/sleeping" videos):
+   queued: Dec 20 Margazhi devotional, Jan 3 Mahabharatham, Jan 10 Dasavatharam full.
+
 ## Why this plan changed (read first)
 Channel data on 2026-12-05 (47 videos):
 - **What worked:** devotional deity stories. Parashurama (20.6K views), Vamana (17.6K), Shiva-Sati (6.1K),
@@ -74,5 +86,5 @@ link the long video published the same day.
 | Sat Jan 9 | | பிரம்மாவுக்கு ஏன் கோவில் இல்லை? (the thazhampoo lie; link long-1211-nataraja-chidambaram) |
 | Sun Jan 10 | | ஐயப்ப பக்தர்கள் ஏன் 41 நாள் விரதம் இருக்கிறார்கள்? (link Jan 8) |
 
-No compilation this month: the Garuda parts aren't strong enough yet, and Part 1 has no pictures.
+Compilations are already queued (jobs/comp-1220, comp-0103, comp-0110) - do not write more this month.
 If GitHub minutes run short, drop the weekend Shorts first, never a long video.

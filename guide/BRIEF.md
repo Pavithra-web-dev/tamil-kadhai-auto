@@ -9,7 +9,7 @@ The channel already has 1,000+ subscribers. What's missing is **4,000 public wat
 and only long videos earn those. Long videos come first. Shorts exist only to send viewers to them.
 
 ## Weekly output (Monday → Sunday of the coming week)
-- **3 long videos**, dated Monday, Wednesday and Friday, **12–15 min** once rendered.
+- **3 long videos**, dated Monday, Wednesday and Friday, **8–10 min** once rendered (changed 2026-12-12: the 9-min video was watched 25% through, the 26-min one 6%).
   (Changed 2026-12-05: our 20–26 min videos got 12–171 views; this channel's audience finishes
   shorter stories. See guide/MONTH-PLAN.md "Why this plan changed".) Every long video needs
   `thumb_text` in meta.json (2–3 Tamil words, not the title) - the Action builds the thumbnail.
@@ -41,7 +41,7 @@ and only long videos earn those. Long videos come first. Shorts exist only to se
   the dead; (c) **Murugan / Shiva / temple origin stories** ("எவ்வாறு தோன்றினார்?", "Untold Story of
   ..."), the format of the 730K–790K reference videos. Tie these to the coming festival when one is
   near (Karthigai Deepam, Thaipusam, Shivaratri, Kandha Sashti, Vaikunta Ekadasi).
-- 1,200–1,600 Tamil words ≈ 12–15 min at rate "+4%". Split into 6–8 chapters.
+- 900–1,100 Tamil words ≈ 8–10 min at rate "+4%". Split into 5–6 chapters.
 - The best-performing videos on this channel are deity stories (Parashurama 20.6K, Vamana 17.6K,
   Shiva-Sati 6.1K, Krishna 6.4K). Prefer those over war politics and death rituals.
 - Titles: Tamil question or "முழு கதை" + English keyword tail, as in

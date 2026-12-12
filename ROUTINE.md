@@ -94,8 +94,8 @@ first place - a stripped prompt can lose its meaning.
   `python tools/hookscore.py <file.txt>` and use the top one.
 - Titles: lint the English version with `python tools/title.py "<title>"`.
 - Validate: every `script.json` and `meta.json` parses as JSON. Every Short is 45–75 s
-  (roughly 110–190 Tamil words at +10%). Every long video is 1,200–1,600 Tamil words
-  (12–15 min), 6–8 chapters, and has `thumb_text` - count the words with a quick script; if short, extend the
+  (roughly 110–190 Tamil words at +10%). Every long video is 900–1,100 Tamil words
+  (8–10 min), 5–6 chapters, and has `thumb_text` - count the words with a quick script; if short, extend the
   story with real detail from the epic, never filler.
 - Retell the epics faithfully: no invented scenes, no fake numbers.
 

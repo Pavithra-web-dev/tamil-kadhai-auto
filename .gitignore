@@ -10,3 +10,4 @@ client_secret.json
 secrets/
 token_en.json
 .playwright-mcp/
+token_shop.json

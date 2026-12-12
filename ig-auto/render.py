@@ -1,4 +1,4 @@
-﻿"""Render an @withlovedigitally reel or story from a job file, in the cloud (no PC, no Claude).
+"""Render an @withlovedigitally reel or story from a job file, in the cloud (no PC, no Claude).
 
     python ig-auto/render.py ig-auto/queue/2026-12-13-reel.json out/
 
@@ -44,7 +44,7 @@ def seconds(path):
 
 # ---------- voice ----------
 def tts(text, out_wav):
-    key = os.environ.get("GEMINI_API_KEY", "").strip().lstrip("ï»¿")
+    key = os.environ.get("GEMINI_API_KEY", "").replace("\ufeff", "").strip()
     if key:
         body = {"contents": [{"parts": [{"text": TTS_STYLE + text + "\n</script>"}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
@@ -89,7 +89,7 @@ def used():
 
 
 def flux(prompt, out):
-    acct, token = (os.environ.get(k, "").replace("ï»¿", "").strip() for k in ("CF_ACCOUNT_ID", "CF_API_TOKEN"))
+    acct, token = (os.environ.get(k, "").replace("\ufeff", "").strip() for k in ("CF_ACCOUNT_ID", "CF_API_TOKEN"))
     if not acct or not token:
         return False
     url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell"

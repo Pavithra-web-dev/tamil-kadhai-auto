@@ -1,4 +1,4 @@
-"""Post today's story (from 10:00 IST) and reel (from 19:30 IST) if they are due and not yet posted.
+"""Post today's reel (from 09:45 IST) and story (from 18:00 IST) if they are due and not yet posted.
 
     python ig-auto/run_daily.py            # what the scheduled workflow runs
     python ig-auto/run_daily.py --render-only 2026-12-13-reel   # test render, no posting
@@ -15,7 +15,7 @@ import ig, render  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 Q, DONE = os.path.join(ROOT, "ig-auto", "queue"), os.path.join(ROOT, "ig-auto", "done")
 LEDGER = os.path.join(ROOT, "state", "ig-posted.json")
-DUE = {"story": dt.time(10, 0), "reel": dt.time(19, 30)}
+DUE = {"reel": dt.time(9, 45), "story": dt.time(18, 0)}  # audience peak 10-11 AM, second peak 6 PM (Metricool)
 
 
 def now_ist():
@@ -36,7 +36,7 @@ def main():
         return
     ledger = json.load(open(LEDGER, encoding="utf-8")) if os.path.exists(LEDGER) else {}
     now = now_ist()
-    for kind in ("story", "reel"):
+    for kind in ("reel", "story"):
         jobs = sorted(glob.glob(os.path.join(Q, f"*-{kind}.json")))
         due = [j for j in jobs if os.path.basename(j)[:10] < now.date().isoformat() or
                (os.path.basename(j)[:10] == now.date().isoformat() and now.time() >= DUE[kind])]

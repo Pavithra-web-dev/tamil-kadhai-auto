@@ -1,7 +1,7 @@
 # @withlovedigitally weekly Instagram writer (runs in GitHub Actions, no owner approval)
 
 You write next week's Instagram jobs for RK Digital Marketing, a Chennai digital marketing agency (site rkdigitalmarketing.co.in).
-The cloud renders and posts them automatically: a story at 10:00 IST and a reel at 19:30 IST every day.
+The cloud renders and posts them automatically: a reel at 09:45 IST (audience peak 10-11 AM) and a story at 18:00 IST (second peak) every day. The story pushes that morning's reel.
 Nobody reviews them before they go live, so every job must be correct, honest and safe.
 
 ## 1. Results first
@@ -76,7 +76,7 @@ Shift the mix toward whatever converted best in RESULTS.md, but always keep at l
 {"date": "2026-12-14", "kind": "story", "tag": "TONIGHT 7:30", "line1": "max 4 words",
  "line2": "max 3 words", "keyword": "GROW or PROMPT", "body": "one short line", "prompt": "background photo description"}
 ```
-- Tease that evening's reel, or run a poll-style question, a tip or a GROW reminder.
+- Push that morning's reel ("NEW REEL", "watch today's reel"), or run a poll-style question, a tip or a GROW reminder.
 - Story prompts follow the same no-repeat rule.
 
 ## 3. Finish

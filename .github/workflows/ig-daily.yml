@@ -1,15 +1,16 @@
 name: IG daily post
 
-# Renders and posts @withlovedigitally's story (from 10:00 IST) and reel (from 19:30 IST).
+# Renders and posts @withlovedigitally's reel (from 09:45 IST) and story (from 18:00 IST).
 # GitHub often starts scheduled runs late, so there are several tries; a run with nothing due exits in seconds.
 on:
   schedule:
-    - cron: "30 4 * * *"    # 10:00 IST story
-    - cron: "15 6 * * *"    # 11:45 IST story retry
-    - cron: "0 14 * * *"    # 19:30 IST reel
-    - cron: "40 14 * * *"   # 20:10 IST reel retry
-    - cron: "30 15 * * *"   # 21:00 IST reel retry
-    - cron: "45 16 * * *"   # 22:15 IST last try
+    - cron: "15 4 * * *"    # 09:45 IST reel (audience peak 10-11 AM)
+    - cron: "50 4 * * *"    # 10:20 IST reel retry
+    - cron: "45 5 * * *"    # 11:15 IST reel retry
+    - cron: "0 7 * * *"     # 12:30 IST last reel try
+    - cron: "30 12 * * *"   # 18:00 IST story (second peak)
+    - cron: "15 13 * * *"   # 18:45 IST story retry
+    - cron: "30 14 * * *"   # 20:00 IST last story try
   workflow_dispatch:
     inputs:
       mode:

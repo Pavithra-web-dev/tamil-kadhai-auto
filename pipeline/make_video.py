@@ -262,7 +262,7 @@ def human_timing(src, beats, work, denoise=True):
 
 
 GEMINI_TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
-GEMINI_STYLE = ("Read this in Tamil like a warm, gripping village storyteller narrating a Hindu "
+GEMINI_STYLE = os.environ.get("GEMINI_STYLE") or ("Read this in Tamil like a warm, gripping village storyteller narrating a Hindu "
                 "mythology story to family at night: natural pauses, emotion, slightly slow, "
                 "dramatic at reveals:\n\n")
 
@@ -339,7 +339,7 @@ def main():
     short = cfg.get("format", "short") == "short"
     W, H = (1080, 1920) if short else (1920, 1080)
     per_chunk = 3 if short else 6
-    voice = cfg.get("voice", "ta-IN-ValluvarNeural")
+    voice = cfg.get("voice", os.environ.get("DEFAULT_VOICE", "ta-IN-ValluvarNeural"))
     rate, pitch = cfg.get("rate", "+0%"), cfg.get("pitch", "+0Hz")
     captions = cfg.get("captions", "words" if short else "none")
     use_sfx = cfg.get("sfx", True)

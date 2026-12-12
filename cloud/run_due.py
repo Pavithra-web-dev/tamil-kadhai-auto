@@ -31,7 +31,7 @@ LEDGER = os.path.join(ROOT, "state", "uploaded.json")
 LOG = os.path.join(ROOT, "state", "publish.log")
 WORK = os.environ.get("RENDER_DIR", os.path.join(ROOT, "_render"))
 MAX_PER_RUN = 4            # today's + tomorrow's videos (a long and a Short each)
-GO_LIVE = {"long": "18:00", "short": "18:15", "comp": "18:00"}   # India time; YouTube publishes them
+GO_LIVE = json.loads(os.environ.get("GO_LIVE_JSON") or '{"long": "18:00", "short": "18:15", "comp": "18:00"}')   # India time; YouTube publishes them
 AHEAD_DAYS = 1             # upload this many days early as private + scheduled
 STOP_STARTING_AFTER = 4 * 3600   # seconds; leave time to finish inside the 340-min job limit
 RELEASE = "queued-videos"
@@ -153,7 +153,7 @@ def login_issue(open_it):
                               capture_output=True, text=True).stdout.split()
         if open_it and not nums:
             notify_body = ("Uploads are paused because Google ended the YouTube login.\n\n"
-                           "On the PC run:  python D:\\tamil-kadhai\\uploader\\reconnect_youtube.py\n"
+                           "On any laptop follow tools/NEW-LAPTOP.md in the Tamil repo (reconnect_youtube.py).\n"
                            "Pick theriyamapoita@gmail.com. Videos catch up automatically after that.")
             owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
             subprocess.run(["gh", "issue", "create", "--title", LOGIN_TITLE,
@@ -390,7 +390,7 @@ def upload(yt, name, meta, video, chapters, ledger):
     body = {
         "snippet": {"title": meta["title"][:100], "description": desc[:5000],
                     "tags": meta.get("tags", []), "categoryId": str(meta.get("category", "24")),
-                    "defaultLanguage": "ta", "defaultAudioLanguage": "ta"},
+                    "defaultLanguage": os.environ.get("VIDEO_LANG", "ta"), "defaultAudioLanguage": os.environ.get("VIDEO_LANG", "ta")},
         "status": {"privacyStatus": meta.get("privacy", "public"),
                    "selfDeclaredMadeForKids": bool(meta.get("made_for_kids", False))},
     }

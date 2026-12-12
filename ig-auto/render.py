@@ -1,4 +1,4 @@
-"""Render an @withlovedigitally reel or story from a job file, in the cloud (no PC, no Claude).
+﻿"""Render an @withlovedigitally reel or story from a job file, in the cloud (no PC, no Claude).
 
     python ig-auto/render.py ig-auto/queue/2026-12-13-reel.json out/
 
@@ -44,7 +44,7 @@ def seconds(path):
 
 # ---------- voice ----------
 def tts(text, out_wav):
-    key = os.environ.get("GEMINI_API_KEY", "").strip().lstrip("﻿")
+    key = os.environ.get("GEMINI_API_KEY", "").strip().lstrip("ï»¿")
     if key:
         body = {"contents": [{"parts": [{"text": TTS_STYLE + text + "\n</script>"}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
@@ -89,7 +89,7 @@ def used():
 
 
 def flux(prompt, out):
-    acct, token = os.environ.get("CF_ACCOUNT_ID", "").strip(), os.environ.get("CF_API_TOKEN", "").strip()
+    acct, token = (os.environ.get(k, "").replace("ï»¿", "").strip() for k in ("CF_ACCOUNT_ID", "CF_API_TOKEN"))
     if not acct or not token:
         return False
     url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell"
@@ -114,7 +114,7 @@ def flux(prompt, out):
 
 
 def pexels(prompt, out, seen):
-    key = os.environ.get("PEXELS_API_KEY", "").strip()
+    key = os.environ.get("PEXELS_API_KEY", "").replace("\ufeff", "").strip()
     if not key:
         return False
     q = urllib.parse.quote(" ".join(re.findall(r"[A-Za-z]+", prompt)[:6]))
@@ -184,7 +184,7 @@ def esc(s):
 
 def chunks(text, total, start=0.15):
     parts = []
-    for sent in re.split(r"(?<=[.!?।])\s+|\n+", text.strip()):
+    for sent in re.split(r"(?<=[.!?à¥¤])\s+|\n+", text.strip()):
         words = sent.split()
         for k in range(0, len(words), 5):
             if words[k:k + 5]:

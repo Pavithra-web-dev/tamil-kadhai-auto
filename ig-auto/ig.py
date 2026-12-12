@@ -1,4 +1,4 @@
-"""Instagram Graph API for @withlovedigitally, used by the cloud workflows (no Metricool, no PC).
+﻿"""Instagram Graph API for @withlovedigitally, used by the cloud workflows (no Metricool, no PC).
 
     python ig-auto/ig.py check                      # token works? which account?
     python ig-auto/ig.py post video.mp4 reel "caption"
@@ -13,7 +13,7 @@ The token is never printed.
 import datetime as dt, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 V = "v23.0"
-TOKEN = os.environ.get("IG_TOKEN", "").strip().lstrip("﻿")
+TOKEN = os.environ.get("IG_TOKEN", "").replace("ï»¿", "").strip()
 IG = TOKEN.startswith("IG")
 BASE = f"https://graph.instagram.com/{V}" if IG else f"https://graph.facebook.com/{V}"
 
@@ -44,7 +44,7 @@ def user_id():
     if not TOKEN:
         sys.exit("IG_TOKEN secret is missing - add it in GitHub > Settings > Secrets > Actions")
     if os.environ.get("IG_USER_ID", "").strip():
-        return os.environ["IG_USER_ID"].strip()
+        return os.environ["IG_USER_ID"].replace("\ufeff", "").strip()
     me = call("GET", "me", {"fields": "user_id,username"})
     return me.get("user_id") or me["id"]
 

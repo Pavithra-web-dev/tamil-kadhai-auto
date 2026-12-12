@@ -1,5 +1,5 @@
 """run_shop.py - daily product Reel: pick the next product, render it, then
- - upload to the shop YouTube channel as a Short (if secret YT_SHOP_TOKEN_JSON is set), and
+ - upload to the main Tamil kadhaaiiii channel as a Short (if secret YT_SHOP_TOKEN_JSON is set), and
  - put the mp4 + caption on GitHub release "shop-reels" and open a phone notification, so it can be
    posted to Instagram from the phone (until the shop Instagram account is connected).
 The RC Stunt Car gets every 3rd slot (owner's priority); other active products rotate."""

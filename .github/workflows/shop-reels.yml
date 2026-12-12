@@ -30,7 +30,7 @@ jobs:
       - name: Make and post today's product reel
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          YT_SHOP_TOKEN_JSON: ${{ secrets.YT_SHOP_TOKEN_JSON }}
+          YT_SHOP_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
           GH_TOKEN: ${{ github.token }}
           CAPTION_FONT: Noto Sans Tamil
           RENDER_DIR: ${{ runner.temp }}/render

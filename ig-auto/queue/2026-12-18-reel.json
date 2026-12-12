@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-18",
+ "kind": "reel",
+ "type": "educational",
+ "keyword": "PROMPT",
+ "tag": "FREE PROMPT #02",
+ "hook": [
+  "1-STAR",
+  "REVIEW?"
+ ],
+ "voice": "ஒரு one-star review வந்துச்சா? கோபப்பட்டு reply பண்ணாதீங்க! New customers உங்க reply-அ தான் படிப்பாங்க. Sorry சொல்லுங்க, என்ன fix பண்ணீங்கனு சொல்லுங்க, திரும்ப invite பண்ணுங்க. AI பத்து seconds-ல எழுதித் தரும். Prompt வேணும்னா PROMPT-னு comment பண்ணுங்க!",
+ "scenes": [
+  {
+   "prompt": "phone notification of a one star review lighting up in a dark restaurant kitchen",
+   "text": "★☆☆☆☆"
+  },
+  {
+   "prompt": "stressed restaurant owner rubbing his forehead at a counter",
+   "text": "DON'T PANIC"
+  },
+  {
+   "prompt": "angry typing on a phone, red tinted close up",
+   "text": "WRONG"
+  },
+  {
+   "prompt": "calm woman writing a polite reply on a laptop in a bright cafe",
+   "text": "RIGHT"
+  },
+  {
+   "prompt": "AI chat on a phone generating a reply, hand holding, soft light",
+   "text": "10 SECONDS"
+  },
+  {
+   "prompt": "new customer reading reviews on her phone and nodding, street outside a restaurant",
+   "text": "TRUST"
+  },
+  {
+   "prompt": "full restaurant with happy families eating dosa, Chennai evening",
+   "text": "MORE CUSTOMERS"
+  },
+  {
+   "prompt": "chef giving a thumbs up in an open kitchen",
+   "text": ""
+  }
+ ],
+ "cta_top": "COMMENT",
+ "share": "Send this to a shop owner",
+ "caption": "Got a 1-star review? Don't reply angry 😬\n\nNew customers read your reply more than the review. Say sorry, explain the fix, invite them back.\n\n💬 Comment \"PROMPT\" for prompt #02\n🚀 Want us to manage your reviews? Comment \"GROW\"\n📲 Send this to a business owner\n\n#googlereviews #customerservice #smallbusinessindia #chennaibusiness #digitalmarketingchennai #tamilreels #localbusiness #withlovedigitally"
+}

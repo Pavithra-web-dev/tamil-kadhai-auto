@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-13",
+ "kind": "reel",
+ "type": "sales",
+ "keyword": "GROW",
+ "tag": "FREE SALES CHECK",
+ "hook": [
+  "VIEWS BUT",
+  "NO SALES?"
+ ],
+ "voice": "Views வருது, ஆனா ஒரு sale கூட வரலையா? மூணு reasons தான். ஒன்னு, உங்க offer clear-ஆ இல்ல. ரெண்டு, price கேட்டா late-ஆ reply பண்றீங்க. மூணு, order பண்ண ஒரு easy button இல்ல. இந்த மூணையும் நாங்க fix பண்ணித் தர்றோம். கீழ GROW-னு comment பண்ணுங்க!",
+ "scenes": [
+  {
+   "prompt": "frustrated Tamil shop owner staring at phone showing many views but zero orders, evening shop counter",
+   "text": "ZERO SALES"
+  },
+  {
+   "prompt": "young woman scrolling Instagram on sofa then swiping away, Chennai apartment living room",
+   "text": "NO CLEAR OFFER"
+  },
+  {
+   "prompt": "phone screen with unanswered customer messages piling up, blurred textile shop background",
+   "text": "LATE REPLY"
+  },
+  {
+   "prompt": "customer walking out of a small Chennai bakery empty-handed, afternoon light",
+   "text": "LOST CUSTOMER"
+  },
+  {
+   "prompt": "hand tapping a green WhatsApp order button on a smartphone, close up, bright light",
+   "text": "EASY ORDER"
+  },
+  {
+   "prompt": "smiling saree shop owner handing a parcel to a happy customer, T Nagar street shop",
+   "text": "SALE!"
+  },
+  {
+   "prompt": "small business owner high-fiving a young marketing consultant over a laptop, modern Chennai office",
+   "text": "WE FIX IT"
+  },
+  {
+   "prompt": "busy Chennai street market at dusk with shoppers and colourful shop lights",
+   "text": ""
+  }
+ ],
+ "cta_top": "COMMENT",
+ "share": "Send this to a shop owner",
+ "caption": "Views but no sales? 👀\n\nIt's usually one of 3 things:\n1️⃣ Your offer isn't clear\n2️⃣ Late replies to \"price?\"\n3️⃣ No easy way to order\n\n💬 Comment \"GROW\" and we'll check your setup for free\n📲 Send this to a business owner who needs it\n\n#salestips #instagramforbusiness #smallbusinessindia #chennaibusiness #digitalmarketingchennai #tamilreels #localbusiness #withlovedigitally"
+}

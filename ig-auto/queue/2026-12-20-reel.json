@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-20",
+ "kind": "reel",
+ "type": "sales",
+ "keyword": "GROW",
+ "tag": "FREE SETUP CHECK",
+ "hook": [
+  "DMs BUT",
+  "NO ORDERS?"
+ ],
+ "voice": "DM வருது, ஆனா order வரலையா? பிரச்சனை உங்க product இல்ல. Price கேட்டு ஒரு மணி நேரம் reply வரலைனா, customer போயிடுவாங்க. Instant auto reply, WhatsApp order button, ஒரு clear offer. இதை நாங்க set up பண்ணித் தர்றோம். Free check-க்கு GROW-னு comment பண்ணுங்க!",
+ "scenes": [
+  {
+   "prompt": "phone flooded with unread price question messages, notification stack, dark room",
+   "text": "100 DMs"
+  },
+  {
+   "prompt": "customer checking the time and leaving a shop, clock on the wall",
+   "text": "1 HOUR LATE"
+  },
+  {
+   "prompt": "instant automatic reply appearing in a chat on a phone, close up",
+   "text": "AUTO REPLY"
+  },
+  {
+   "prompt": "finger pressing a WhatsApp order button on a product page",
+   "text": "ORDER BUTTON"
+  },
+  {
+   "prompt": "bold festive offer banner in a small boutique window",
+   "text": "CLEAR OFFER"
+  },
+  {
+   "prompt": "boutique owner smiling at an order notification on her phone",
+   "text": "ORDER!"
+  },
+  {
+   "prompt": "packed parcels ready for delivery stacked on a shop counter",
+   "text": "MORE SALES"
+  },
+  {
+   "prompt": "young marketer setting up chat automation on a laptop in a cafe",
+   "text": "WE SET IT UP"
+  }
+ ],
+ "cta_top": "COMMENT",
+ "share": "Send this to a shop owner",
+ "caption": "DMs coming but no orders? 📩\n\nSales die in the first hour of silence. Fix it with an instant reply, a WhatsApp order button and one clear offer.\n\n💬 Comment \"GROW\" and we'll check your Instagram + WhatsApp setup for free\n📲 Send this to a shop owner\n\n#whatsappbusiness #instagramforbusiness #smallbusinessindia #chennaibusiness #digitalmarketingchennai #tamilreels #localbusiness #withlovedigitally"
+}

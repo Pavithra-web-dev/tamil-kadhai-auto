@@ -1,0 +1,79 @@
+name: IG daily post
+
+# Renders and posts @withlovedigitally's story (from 10:00 IST) and reel (from 19:30 IST).
+# GitHub often starts scheduled runs late, so there are several tries; a run with nothing due exits in seconds.
+on:
+  schedule:
+    - cron: "30 4 * * *"    # 10:00 IST story
+    - cron: "15 6 * * *"    # 11:45 IST story retry
+    - cron: "0 14 * * *"    # 19:30 IST reel
+    - cron: "40 14 * * *"   # 20:10 IST reel retry
+    - cron: "30 15 * * *"   # 21:00 IST reel retry
+    - cron: "45 16 * * *"   # 22:15 IST last try
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "post = post what is due | render-only = render one job and keep it as an artifact"
+        default: post
+        type: choice
+        options: [post, render-only]
+      job:
+        description: "job name for render-only, e.g. 2026-12-13-reel"
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ig
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          pip install -q edge-tts
+
+      - name: Render and post
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ inputs.mode }}" = "render-only" ]; then
+            python ig-auto/run_daily.py --render-only "${{ inputs.job }}"
+          else
+            python ig-auto/run_daily.py
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ig-video
+          path: |
+            out/*/video.mp4
+            out/*/cover.jpg
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Save ledger and used pictures
+        if: always() && inputs.mode != 'render-only'
+        run: |
+          git config user.name "rk-ig-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/ig-posted.json state/ig-used.json ig-auto/queue ig-auto/done 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "IG posted $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

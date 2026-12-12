@@ -384,6 +384,9 @@ def upload(yt, name, meta, video, chapters, ledger):
         desc = desc.replace("{chapters}", chapters)
     elif chapters and meta.get("add_chapters", True):
         desc = desc.rstrip() + "\n\n" + chapters
+    footer = (os.environ.get("DESC_FOOTER") or "").strip()   # repo variable: affiliate / sponsor lines
+    if footer and footer not in desc:
+        desc = desc.rstrip() + "\n\n" + footer.replace("\\n", "\n")
     if "{link:" in desc:
         log(f"  {name}: a {{link:...}} target isn't uploaded yet; removing that line")
         desc = "\n".join(l for l in desc.splitlines() if "{link:" not in l)

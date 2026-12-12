@@ -137,8 +137,18 @@ def refresh():
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "check":
-        me = call("GET", "me", {"fields": "user_id,username"} if IG else {"fields": "id,name"})
-        print("token OK for", me.get("username") or me.get("name"))
+        raw = os.environ.get("IG_TOKEN", "")
+        print(f"token shape: starts {TOKEN[:4]!r}, {len(TOKEN)} chars, raw {len(raw)} chars, "
+              f"inner spaces/quotes: {any(ch in TOKEN for ch in ' \"' + chr(39))}")
+        for base, fields in ((f"https://graph.instagram.com/{V}", "user_id,username"),
+                             (f"https://graph.facebook.com/{V}", "id,name")):
+            for path in ("me", os.environ.get("IG_USER_ID", "").strip() or "17841472547241565"):
+                try:
+                    f = fields if path == "me" else "id,username"
+                    r = call("GET", "", url=f"{base}/{path}?" + urllib.parse.urlencode({"fields": f, "access_token": TOKEN}))
+                    print("OK ", base.split('/')[2], path, {k: v for k, v in r.items() if k != "id"} or "ok")
+                except ApiError as e:
+                    print("NO ", base.split('/')[2], path, str(e)[:160])
     elif cmd == "post":
         mid, link = post(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")
         print("published", mid, link)

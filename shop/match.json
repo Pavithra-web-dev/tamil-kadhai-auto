@@ -1,0 +1,18 @@
+{
+ "_how": "First rule whose keyword appears in the video's title/tags/folder wins. Keywords are lowercase. 'default' is used when nothing matches.",
+ "rules": [
+  {"keys": ["murugan", "முருக", "om vel", "வேல்", "arupadai", "அறுபடை", "skanda", "kartikeya", "palani", "subramanya"],
+   "asin": "B0HCP293N2", "label": "🪔 முருகன் அருள் பெற வீட்டில் ஓம் வேல் விளக்கு"},
+  {"keys": ["ganesh", "vinayag", "விநாயக", "pillaiyar", "பிள்ளையார்", "ganapati"],
+   "asin": "B0HDSTC9GH", "label": "🙏 பூஜை அறைக்கு விநாயகர் சிலை"},
+  {"keys": ["krishna", "கிருஷ்ண", "dasavatharam", "தசாவதார", "gita", "kannan", "கண்ணன்", "vaikunta", "வைகுண்ட", "andal", "ஆண்டாள்"],
+   "asin": "B0HBQYLV3H", "label": "🙏 பூஜை அறைக்கு குட்டி கிருஷ்ணர் சிலை"},
+  {"keys": ["lakshmi", "லட்சுமி", "லக்ஷ்மி", "kubera", "குபேர", "mahalakshmi"],
+   "asin": "B0HF55PF4R", "label": "🪔 செல்வம் பெருக குபேர விளக்கு (2 செட்)"},
+  {"keys": ["ayyappa", "ஐயப்ப", "sabarimala", "சபரிமலை", "makarajyothi", "மகரஜோதி", "deepam", "தீப"],
+   "asin": "B0HDPH1X9T", "label": "🪔 பூஜைக்கு பித்தளை குபேர விளக்கு"},
+  {"keys": ["shiva", "சிவ", "nataraja", "நடராஜ", "chidambaram", "சிதம்பர"],
+   "asin": "B0H6N2MB3K", "label": "🙏 காருக்கு விநாயகர் - முருகன் சிலை"}
+ ],
+ "default": {"asin": "B0HF55PF4R", "label": "🪔 பூஜை அறைக்கு குபேர விளக்கு (2 செட்)"}
+}

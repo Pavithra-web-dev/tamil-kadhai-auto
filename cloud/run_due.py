@@ -173,6 +173,21 @@ def login_issue(open_it):
         log(f"  login issue skipped: {e}")
 
 
+def shop_line(name, meta):
+    """The owner's own devotional product that matches this video's deity (shop/match.json)."""
+    try:
+        m = json.load(open(os.path.join(ROOT, "shop", "match.json"), encoding="utf-8"))
+        prods = {p["asin"]: p for p in json.load(open(os.path.join(ROOT, "shop", "products.json"), encoding="utf-8"))}
+    except Exception:
+        return ""
+    text = " ".join([name, meta.get("title", ""), " ".join(meta.get("tags", []))]).lower()
+    rule = next((r for r in m["rules"] if any(k in text for k in r["keys"])), m.get("default"))
+    p = prods.get(rule["asin"]) if rule else None
+    if not p:
+        return ""
+    return f"{rule['label']} ₹{p['price']} 👉 {p['url']}"
+
+
 class NotReady(Exception):
     pass
 
@@ -395,6 +410,11 @@ def upload(yt, name, meta, video, chapters, ledger):
         desc = desc.replace("{chapters}", chapters)
     elif chapters and meta.get("add_chapters", True):
         desc = desc.rstrip() + "\n\n" + chapters
+    shop = shop_line(name, meta)
+    if shop and shop not in desc:   # matched devotional product, near the top so it shows without "more"
+        lines = desc.split("\n")
+        lines.insert(min(2, len(lines)), shop)
+        desc = "\n".join(lines)
     footer = (os.environ.get("DESC_FOOTER") or "").strip()   # repo variable: affiliate / sponsor lines
     if footer and footer not in desc:
         desc = desc.rstrip() + "\n\n" + footer.replace("\\n", "\n")

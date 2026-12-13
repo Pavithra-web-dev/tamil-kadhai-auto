@@ -3,6 +3,7 @@ name: Shop reels
 on:
   schedule:
     - cron: "0 12 * * *"    # 5:30 PM India time (evening scrolling peak)
+    - cron: "47 14 * * *"   # backup (runs only if today's reel is not out yet)
   workflow_dispatch:
 
 permissions:

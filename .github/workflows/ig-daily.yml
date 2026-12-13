@@ -46,6 +46,13 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-core
           pip install -q edge-tts
 
+      - name: Reuse videos made in earlier tries today
+        uses: actions/cache@v4
+        with:
+          path: out
+          key: ig-out-${{ github.run_id }}
+          restore-keys: ig-out-
+
       - name: Render and post
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

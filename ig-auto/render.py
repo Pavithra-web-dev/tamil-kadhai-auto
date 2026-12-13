@@ -169,7 +169,7 @@ def pictures(prompts, workdir):
             files.append(f)
             state.setdefault("prompts", []).append(p)
         print(f"picture {i + 1}/{len(prompts)}: {'ok' if ok else 'FAILED'}")
-    if len(files) < max(2, len(prompts) // 2):
+    if len(files) < max(1, len(prompts) // 2):
         sys.exit("not enough pictures (Cloudflare limit?) - nothing posted, the job stays queued")
     os.makedirs(os.path.dirname(USED), exist_ok=True)
     json.dump(state, open(USED, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

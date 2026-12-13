@@ -10,7 +10,10 @@ on:
     - cron: "0 7 * * *"     # 12:30 IST last reel try
     - cron: "30 12 * * *"   # 18:00 IST story (second peak)
     - cron: "15 13 * * *"   # 18:45 IST story retry
-    - cron: "30 14 * * *"   # 20:00 IST last story try
+    - cron: "30 14 * * *"   # 20:00 IST story retry
+    - cron: "10 8 * * *"    # 13:40 IST extra try (GitHub sometimes skips runs)
+    - cron: "20 15 * * *"   # 20:50 IST extra try
+    - cron: "40 16 * * *"   # 22:10 IST last try
   workflow_dispatch:
     inputs:
       mode:

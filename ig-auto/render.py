@@ -113,6 +113,25 @@ def flux(prompt, out):
     return False
 
 
+def pollinations(prompt, out):
+    """Free FLUX images, no key (backup when Cloudflare's daily allowance is used up)."""
+    q = urllib.parse.quote(f"{prompt}. {PHOTO}")
+    url = (f"https://image.pollinations.ai/prompt/{q}?width=1080&height=1920&nologo=true&model=flux"
+           f"&seed={random.randint(1, 999999)}")
+    for i in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            data = urllib.request.urlopen(req, timeout=180).read()
+            if len(data) > 20000 and (data[:2] == b"\xff\xd8" or data[:4] == b"\x89PNG"):
+                open(out, "wb").write(data)
+                return True
+            print(f"  pollinations: unexpected reply ({len(data)} bytes)")
+        except Exception as e:
+            print(f"  pollinations {e}")
+        time.sleep(8 * (i + 1))
+    return False
+
+
 def pexels(prompt, out, seen):
     key = os.environ.get("PEXELS_API_KEY", "").replace("\ufeff", "").strip()
     if not key:
@@ -140,6 +159,8 @@ def pictures(prompts, workdir):
     for i, p in enumerate(prompts):
         f = os.path.join(workdir, f"img{i:02d}.jpg")
         ok = flux(p, f)
+        if not ok:
+            ok = pollinations(p, f)
         if not ok:
             ok = pexels(p, f, seen)
             if ok:

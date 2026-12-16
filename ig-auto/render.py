@@ -4,16 +4,16 @@
 
 Reel job: {"date", "kind": "reel", "type", "keyword", "hook": [line1, line2],
            "voice": "Tanglish script, hook first, CTA last",
-           "scenes": [{"prompt": "photo description", "text": "SHORT ON-SCREEN WORDS"}, ...],
+           "scenes": [{"prompt": "photo description", "text": "SHORT ON-SCREEN WORDS", "at": "exact words of the voice where it starts"}, ...],
            "cta": "Comment GROW", "share": "Send this to a shop owner", "caption": "..."}
 Story job: {"date", "kind": "story", "tag", "line1", "line2", "keyword", "body", "prompt"}
 
-Viral template: hook text + punch zoom in the first second, a cut every ~1.6 s with flashes and
-whooshes, black-on-yellow captions, a CTA end card that loops back to the opening image.
+Viral template: hook text + punch zoom in the first second, each scene starts on the words named in its "at"
+(long scenes are re-framed every ~1.6 s), whooshes, black-on-yellow captions, a CTA end card that loops back to the opening image.
 Pictures are new for every job (Cloudflare FLUX); state/ig-used.json records every prompt used.
 Writes <out>/video.mp4 (and cover.jpg).
 """
-import base64, json, math, os, random, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, wave
+import base64, hashlib, json, math, os, random, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, wave
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USED = os.path.join(ROOT, "state", "ig-used.json")
@@ -153,27 +153,135 @@ def pexels(prompt, out, seen):
 
 
 def pictures(prompts, workdir):
+    """One picture per prompt, in order. If any is missing, stop: a gap would put labels on the wrong scene.
+    Finished pictures stay in workdir, so the next try only makes the missing ones."""
     state = used()
     seen = set(state.get("prompts", [])) | set(state.get("ids", []))
-    files = []
+    files, missing = [], []
     for i, p in enumerate(prompts):
-        f = os.path.join(workdir, f"img{i:02d}.jpg")
-        ok = flux(p, f)
-        if not ok:
-            ok = pollinations(p, f)
+        f = os.path.join(workdir, f"img-{hashlib.sha1(p.encode()).hexdigest()[:12]}.jpg")
+        if os.path.exists(f) and os.path.getsize(f) > 10000:
+            files.append(f)
+            print(f"picture {i + 1}/{len(prompts)}: ok (made earlier)")
+            continue
+        ok = flux(p, f) or pollinations(p, f)
         if not ok:
             ok = pexels(p, f, seen)
             if ok:
                 state.setdefault("ids", []).append(ok)
         if ok:
             files.append(f)
-            state.setdefault("prompts", []).append(p)
+            if p not in state.setdefault("prompts", []):
+                state["prompts"].append(p)
+        else:
+            missing.append(i + 1)
         print(f"picture {i + 1}/{len(prompts)}: {'ok' if ok else 'FAILED'}")
-    if len(files) < max(1, len(prompts) // 2):
-        sys.exit("not enough pictures (Cloudflare limit?) - nothing posted, the job stays queued")
     os.makedirs(os.path.dirname(USED), exist_ok=True)
     json.dump(state, open(USED, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if missing:
+        sys.exit(f"pictures missing for scene(s) {missing} (daily image limit?) - nothing posted, the job stays queued")
     return files
+
+
+# ---------- voice timing ----------
+def weight(text):
+    """Rough speaking length: a Tamil letter is about a syllable, its vowel signs add little."""
+    w = 0.0
+    for ch in text:
+        if "\u0b80" <= ch <= "\u0bff":
+            w += 0.3 if unicodedata.category(ch).startswith("M") else 1.7
+        elif ch.isalnum():
+            w += 1.0
+    return w
+
+
+def pauses(path):
+    """(start, end) of every pause of 0.18 s or more."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", path, "-af", "silencedetect=n=-35dB:d=0.18", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    out = []
+    for kind, t in re.findall(r"silence_(start|end): (-?[\d.]+)", r.stderr):
+        if kind == "start":
+            out.append([max(0.0, float(t)), None])
+        elif out:
+            out[-1][1] = float(t)
+    return [(a, b) for a, b in out if b is not None]
+
+
+def align(text, path):
+    """Return f(character index) -> second in the voice file. Sentence ends are matched to real pauses."""
+    total = seconds(path)
+    gaps = pauses(path)
+    t0 = gaps[0][1] if gaps and gaps[0][0] < 0.05 else 0.0
+    t1 = gaps[-1][0] if gaps and gaps[-1][1] > total - 0.05 else total
+    gaps = [g for g in gaps if g[0] > t0 + 0.1 and g[1] < t1 - 0.1]
+
+    def voiced(a, b):
+        return max(0.01, b - a - sum(max(0, min(b, y) - max(a, x)) for x, y in gaps))
+
+    # sentence starts, then commas are left to interpolation
+    marks = [0] + [m.end() for m in re.finditer(r"[.!?]+\s+", text) if text[m.end():].strip()] + [len(text)]
+    rate = voiced(t0, t1) / max(1.0, weight(text))
+    ends = [(t0, t0)] + gaps + [(t1, t1)]
+    last_m, last_g = len(marks) - 1, len(ends) - 1
+    best = {(0, 0): (0.0, None)}
+    for m in range(1, last_m + 1):
+        for g in range(1, last_g + 1):
+            if (m == last_m) != (g == last_g):
+                continue
+            for pm in range(max(0, m - 3), m):       # a sentence end without a pause may be skipped
+                want = weight(text[marks[pm]:marks[m]]) * rate
+                for pg in range(0, g):
+                    if (pm, pg) not in best:
+                        continue
+                    have = voiced(ends[pg][1], ends[g][0])
+                    cost = (best[(pm, pg)][0] + (have - want) ** 2 / (want + 0.3) + 0.5 * (m - pm - 1)
+                            - 0.6 * min(0.7, ends[g][1] - ends[g][0]))
+                    if (m, g) not in best or cost < best[(m, g)][0]:
+                        best[(m, g)] = (cost, (pm, pg))
+    path_, node = [], (last_m, last_g)
+    while node and node in best:
+        path_.append(node); node = best[node][1]
+    if not path_ or path_[-1] != (0, 0):
+        path_ = [(last_m, last_g), (0, 0)]
+    path_.reverse()
+
+    def at(pos):
+        for (m0, g0), (m1, g1) in zip(path_, path_[1:]):
+            if pos < marks[m1] or m1 == last_m:
+                a, b = ends[g0][1], ends[g1][0]
+                part = weight(text[marks[m0]:pos]) / max(1.0, weight(text[marks[m0]:marks[m1]]))
+                left, t = voiced(a, b) * min(1.0, part), a      # walk the spoken time, stepping over pauses
+                for x, y in [g for g in gaps if g[0] >= a and g[1] <= b]:
+                    if left < x - t:
+                        break
+                    left -= x - t; t = y
+                return min(b, t + left)
+        return t1
+    return at
+
+
+def scene_starts(scenes, text, at, body):
+    """Second at which every scene starts. Scenes without a usable "at" are spread between their neighbours."""
+    pos, starts = 0, [0.0] + [None] * (len(scenes) - 1)
+    for i, s in enumerate(scenes):
+        if i == 0 or not s.get("at"):
+            continue
+        k = text.find(s["at"], pos)
+        if k < 0:
+            print(f"  scene {i + 1}: words {s['at']!r} not found in order in the voice, spacing it evenly")
+            continue
+        starts[i], pos = 0.15 + at(k) - 0.08, k + 1
+    marks = [i for i, t in enumerate(starts) if t is not None] + [len(starts)]
+    full = starts + [body]
+    for a, b in zip(marks, marks[1:]):
+        for i in range(a + 1, b):
+            full[i] = full[a] + (full[b] - full[a]) * (i - a) / (b - a)
+    for i in range(1, len(scenes)):                       # never shorter than 0.6 s
+        full[i] = max(full[i], full[i - 1] + 0.6)
+    for i in range(len(scenes) - 1, 0, -1):
+        full[i] = min(full[i], full[i + 1] - 0.6)
+    return full
 
 
 # ---------- video ----------
@@ -203,19 +311,16 @@ def esc(s):
     return s.replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", " ")
 
 
-def chunks(text, total, start=0.15):
+def chunks(text, at, vdur):
+    """Captions of up to 5 words, each with the time it is spoken."""
     parts = []
-    for sent in re.split(r"(?<=[.!?à¥¤])\s+|\n+", text.strip()):
-        words = sent.split()
+    for sent in re.finditer(r"\S.*?(?:[.!?]+(?=\s|$)|$)", text, re.S):
+        words = list(re.finditer(r"\S+", sent.group()))
         for k in range(0, len(words), 5):
-            if words[k:k + 5]:
-                parts.append(" ".join(words[k:k + 5]))
-    weights = [max(4, len(p.replace(" ", ""))) for p in parts]
-    span, t, out = total - start - 0.1, start, []
-    for p, w in zip(parts, weights):
-        d = span * w / sum(weights)
-        out.append((t, t + d, p)); t += d
-    return out
+            w = words[k:k + 5]
+            parts.append((sent.start() + w[0].start(), " ".join(x.group() for x in w)))
+    starts = [0.15 + at(p) for p, _ in parts] + [0.15 + vdur]
+    return [(starts[i], max(starts[i] + 0.2, starts[i + 1]), t) for i, (_, t) in enumerate(parts)]
 
 
 HEAD = f"""[Script Info]
@@ -291,21 +396,27 @@ def reel(job, out_dir):
     end_card = 2.4
     total = round(0.15 + vdur + 0.25 + end_card, 2)
     imgs = pictures([s["prompt"] for s in job["scenes"]], work)
-    # cuts every ~SEG s over the voice part, cycling pictures with different framings
+    # every scene keeps its own picture and label, and starts on its words in the voice
     body = total - end_card
-    n = max(len(imgs), math.ceil(body / SEG))
-    seg = body / n
-    clips, cuts, ass = [], [], HEAD
-    for k in range(n):
-        img_i = k % len(imgs)
-        c = os.path.join(work, f"c{k:02d}.mp4")
-        clip(imgs[img_i], c, seg, k // len(imgs) + img_i, flash=(k > 0 and k % 3 == 0), punch=(k == 0))
-        clips.append(c)
-        if k:
-            cuts.append(k * seg)
-        txt = job["scenes"][img_i].get("text") if k < len(imgs) else ""
-        if k and txt:
-            ass += ev(k * seg + 0.05, (k + 1) * seg - 0.05, "Text", txt.upper(), r"{\fad(80,60)}")
+    at = align(job["voice"], voice)
+    starts = scene_starts(job["scenes"], job["voice"], at, body)
+    clips, cuts, ass, n = [], [], HEAD, 0
+    for i, scene in enumerate(job["scenes"]):
+        f0, f1 = round(starts[i] * FPS), round(starts[i + 1] * FPS)
+        parts = max(1, round((f1 - f0) / FPS / SEG))      # long scene: same picture, new framing
+        for q in range(parts):
+            a, b = f0 + (f1 - f0) * q // parts, f0 + (f1 - f0) * (q + 1) // parts
+            c = os.path.join(work, f"c{n:02d}.mp4")
+            clip(imgs[i], c, (b - a) / FPS, i + q, flash=(n > 0 and n % 3 == 0), punch=(n == 0))
+            clips.append(c)
+            if n:
+                cuts.append(a / FPS)
+            n += 1
+        a = max(f0 / FPS + 0.05, 2.5)                     # the hook text owns the first 2.4 s
+        b = min(f1 / FPS - 0.05, a + 2.6)
+        print(f"  scene {i + 1}: {f0 / FPS:5.2f}-{f1 / FPS:5.2f}s {scene.get('text', '')}")
+        if scene.get("text") and b - a >= 0.5:
+            ass += ev(a, b, "Text", scene["text"].upper(), r"{\fad(80,60)}")
     # end card over the first picture, so the loop restarts where it began
     c = os.path.join(work, "end.mp4")
     clip(imgs[0], c, end_card, 1, flash=True)
@@ -315,7 +426,7 @@ def reel(job, out_dir):
     ass += ev(0, 2.4, "Tag", job.get("tag", "RK DIGITAL MARKETING"))
     ass += ev(0.1, 2.4, "Hook1", h1, r"{\fad(60,80)\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}")
     ass += ev(0.45, 2.4, "Hook2", h2, r"{\fad(40,80)\fscx160\fscy160\t(0,200,\fscx100\fscy100)}")
-    for a, b, t in chunks(job["voice"], 0.15 + vdur):
+    for a, b, t in chunks(job["voice"], at, vdur):
         if a >= 2.4:
             ass += ev(a, b, "Cap", t)
     kw = job.get("keyword", "GROW")

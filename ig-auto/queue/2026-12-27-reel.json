@@ -16,35 +16,43 @@
   },
   {
    "prompt": "woman on her sofa searching on her phone for a nearby shop, festive lights in the window",
-   "text": "SHE SEARCHES"
+   "text": "SHE SEARCHES",
+   "at": "customer phone-ல"
   },
   {
    "prompt": "phone showing a map with several shop pins, one glowing pin highlighted, held in a crowded market",
-   "text": "WHO'S FIRST?"
-  },
-  {
-   "prompt": "frustrated shop owner standing in his empty shop while the shop across the road is crowded, Purasaiwalkam",
-   "text": "MISSED"
-  },
-  {
-   "prompt": "shop owner answering a ringing phone with a big smile, festive decorations on the counter",
-   "text": "CALLS COME"
-  },
-  {
-   "prompt": "young marketer helping an elderly shop owner set up his phone, both smiling, small electronics shop",
-   "text": "WE SET UP"
-  },
-  {
-   "prompt": "laptop showing a clean simple shop website on a counter beside a cash book, Tambaram",
-   "text": "WEBSITE"
+   "text": "WHO'S FIRST?",
+   "at": "முதல்ல வர்றது"
   },
   {
    "prompt": "queue of happy customers with shopping bags outside a decorated sweet shop at night",
-   "text": "FESTIVAL SALES"
+   "text": "FESTIVAL SALES",
+   "at": "Festival நேரத்துல"
+  },
+  {
+   "prompt": "frustrated shop owner standing in his empty shop while the shop across the road is crowded, Purasaiwalkam",
+   "text": "MISSED",
+   "at": "Google profile சரியா"
+  },
+  {
+   "prompt": "young marketer helping an elderly shop owner set up his phone, both smiling, small electronics shop",
+   "text": "WE SET UP",
+   "at": "நாங்க Google"
+  },
+  {
+   "prompt": "shop owner answering a ringing phone with a big smile, festive decorations on the counter",
+   "text": "CALLS COME",
+   "at": "எல்லாம் set"
+  },
+  {
+   "prompt": "laptop showing a clean simple shop website on a counter beside a cash book, Tambaram",
+   "text": "WEBSITE",
+   "at": "Website two"
   },
   {
    "prompt": "family shop owners waving in front of their shop with sugarcane tied at the door, Pongal morning",
-   "text": "COMMENT GROW"
+   "text": "COMMENT GROW",
+   "at": "Free check"
   }
  ],
  "cta_top": "COMMENT",

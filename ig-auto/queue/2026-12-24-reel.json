@@ -16,35 +16,43 @@
   },
   {
    "prompt": "disappointed jewellery shop owner looking at a post with zero likes on his phone, Sowcarpet shop",
-   "text": "0 LIKES?"
+   "text": "0 LIKES?",
+   "at": "பிரச்சனை முதல்"
   },
   {
    "prompt": "thumb flicking past posts on a phone screen, blurred colourful feed, auto-rickshaw seat background",
-   "text": "SCROLL"
+   "text": "SCROLL",
+   "at": "Customer ஒரு"
   },
   {
    "prompt": "woman at a home bakery in Valasaravakkam pausing to stare at her phone with curiosity",
-   "text": "STOP"
-  },
-  {
-   "prompt": "hands typing on a phone keyboard at a small cafe table in Nungambakkam, filter coffee beside it",
-   "text": "PASTE PROMPT"
-  },
-  {
-   "prompt": "notebook page listing many handwritten one-line ideas with one circled in yellow highlighter",
-   "text": "10 HOOKS"
-  },
-  {
-   "prompt": "young florist in Mylapore taking a photo of fresh flower garlands for a post",
-   "text": "PICK ONE"
-  },
-  {
-   "prompt": "phone screen showing a stream of heart notifications, florist smiling in the background",
-   "text": "THEY STOP"
+   "text": "STOP",
+   "at": "Price-ஓட"
   },
   {
    "prompt": "two women at a bus stop showing each other a post on a phone and laughing, Tambaram evening",
-   "text": "THEY READ"
+   "text": "THEY READ",
+   "at": "அவங்க problem-ஓட"
+  },
+  {
+   "prompt": "hands typing on a phone keyboard at a small cafe table in Nungambakkam, filter coffee beside it",
+   "text": "PASTE PROMPT",
+   "at": "Free prompt-ல"
+  },
+  {
+   "prompt": "notebook page listing many handwritten one-line ideas with one circled in yellow highlighter",
+   "text": "10 HOOKS",
+   "at": "AI பத்து"
+  },
+  {
+   "prompt": "young florist in Mylapore taking a photo of fresh flower garlands for a post",
+   "text": "PICK ONE",
+   "at": "Best"
+  },
+  {
+   "prompt": "phone screen showing a stream of heart notifications, florist smiling in the background",
+   "text": "",
+   "at": "Prompt free-ஆ"
   }
  ],
  "cta_top": "COMMENT",

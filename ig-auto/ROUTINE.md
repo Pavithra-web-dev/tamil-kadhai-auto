@@ -30,7 +30,7 @@ Shift the mix toward whatever converted best in RESULTS.md, but always keep at l
  "keyword": "GROW or PROMPT", "tag": "FREE PROMPT",
  "hook": ["LINE 1 (max 4 words)", "LINE 2 (max 3 words)"],
  "voice": "Tanglish script...",
- "scenes": [{"prompt": "photo description", "text": "MAX 3 WORDS"}],
+ "scenes": [{"prompt": "photo description", "text": "MAX 3 WORDS", "at": "exact words from voice"}],
  "cta_top": "COMMENT", "share": "Send this to a shop owner",
  "caption": "..."}
 ```
@@ -48,6 +48,8 @@ Shift the mix toward whatever converted best in RESULTS.md, but always keep at l
   - Never repeat or lightly reword a prompt listed in `state/ig-used.json`; vary people, places, angles and times of day.
   - No text in the pictures, and no real brands or celebrities.
   - `text` holds 1–3 punchy on-screen words for that moment (optional).
+  - `at` is required on every scene except the first: copy the exact words of `voice` (2–3 words, same spelling) where that scene must appear. The robot cuts to the scene when those words are spoken.
+  - Keep the scenes in the order of the voice. Picture, `text` and the spoken words must be about the same thing. Leave `text` empty for a scene that only covers the CTA.
 - **caption:** English with a little Tanglish.
   - Line 1 restates the hook.
   - Then 2–4 short lines of value, then "💬 Comment \"KEYWORD\" ...".

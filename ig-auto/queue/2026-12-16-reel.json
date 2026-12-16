@@ -15,32 +15,39 @@
    "text": "RANK HIGHER"
   },
   {
+   "prompt": "happy salon owner receiving a phone call at the reception desk",
+   "text": "MORE CALLS",
+   "at": "Google active-ஆ"
+  },
+  {
    "prompt": "tea shop owner posting a photo update on his phone, steam from tea glasses",
-   "text": "WEEKLY POST"
-  },
-  {
-   "prompt": "aerial view of a busy Chennai neighbourhood with shops at golden hour",
-   "text": "SAY YOUR AREA"
-  },
-  {
-   "prompt": "customer calling a shop from a map listing on her phone while walking",
-   "text": "CALL NOW"
-  },
-  {
-   "prompt": "laptop screen with an AI chat writing a short post, coffee mug beside it",
-   "text": "AI WRITES IT"
+   "text": "WEEKLY POST",
+   "at": "வாரத்துக்கு"
   },
   {
    "prompt": "wall calendar with every Monday circled in yellow marker",
-   "text": "EVERY MONDAY"
+   "text": "EVERY MONDAY",
+   "at": "Google post போடுங்க"
   },
   {
-   "prompt": "happy salon owner receiving a phone call at the reception desk",
-   "text": "MORE CALLS"
+   "prompt": "aerial view of a busy Chennai neighbourhood with shops at golden hour",
+   "text": "SAY YOUR AREA",
+   "at": "Area பேர்"
+  },
+  {
+   "prompt": "customer calling a shop from a map listing on her phone while walking",
+   "text": "CALL NOW",
+   "at": "last-ல"
+  },
+  {
+   "prompt": "laptop screen with an AI chat writing a short post, coffee mug beside it",
+   "text": "AI WRITES IT",
+   "at": "AI-யே"
   },
   {
    "prompt": "young woman tapping follow on a phone, close up, colourful background",
-   "text": "FOLLOW"
+   "text": "FOLLOW",
+   "at": "Part three-க்கு"
   }
  ],
  "cta_top": "COMMENT",

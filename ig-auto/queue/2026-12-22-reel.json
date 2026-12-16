@@ -16,35 +16,43 @@
   },
   {
    "prompt": "man staring at a blank phone screen late at night in a small Tambaram mobile accessories shop, tube light glow",
-   "text": "BLANK?"
+   "text": "BLANK?",
+   "at": "Caption எழுத"
   },
   {
    "prompt": "mess owner photographing a plate of fresh idli and sambar on a steel table, early morning steam",
-   "text": "WHAT YOU SELL"
+   "text": "WHAT YOU SELL",
+   "at": "உங்க shop என்ன"
   },
   {
    "prompt": "overhead view of a busy Chennai junction with buses and auto-rickshaws, late afternoon haze",
-   "text": "YOUR AREA"
+   "text": "YOUR AREA",
+   "at": "உங்க area"
   },
   {
    "prompt": "fruit vendor arranging a festive discount basket of oranges and grapes at a Koyambedu market stall",
-   "text": "WEEK'S OFFER"
+   "text": "WEEK'S OFFER",
+   "at": "இந்த வார"
   },
   {
    "prompt": "tea stall owner smiling at his phone, kettle steaming, narrow Triplicane lane at dawn",
-   "text": "AI WRITES"
+   "text": "AI WRITES",
+   "at": "AI ஏழு"
   },
   {
    "prompt": "open weekly planner with seven coloured sticky notes on a wooden desk beside a string of jasmine",
-   "text": "MON → SUN"
-  },
-  {
-   "prompt": "two college friends showing each other something on their phones at Besant Nagar beach, evening breeze",
-   "text": "PART 3"
+   "text": "MON → SUN",
+   "at": "Tanglish-லயே"
   },
   {
    "prompt": "tailor holding his phone and tapping the screen, rolls of colourful fabric behind him, Purasaiwalkam shop",
-   "text": "FOLLOW"
+   "text": "FOLLOW",
+   "at": "Part four-க்கு"
+  },
+  {
+   "prompt": "two college friends showing each other something on their phones at Besant Nagar beach, evening breeze",
+   "text": "",
+   "at": "prompt வேணும்னா"
   }
  ],
  "cta_top": "COMMENT",

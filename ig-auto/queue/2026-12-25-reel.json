@@ -16,35 +16,43 @@
   },
   {
    "prompt": "shop owner updating opening hours on her phone at the counter of a stationery shop, Royapettah",
-   "text": "1 TIMINGS"
+   "text": "1 TIMINGS",
+   "at": "ஒண்ணு,"
   },
   {
    "prompt": "sugarcane bundles and clay pongal pots stacked at a market stall in Koyambedu, early morning",
-   "text": "2 PONGAL OFFER"
+   "text": "2 PONGAL OFFER",
+   "at": "ரெண்டு,"
   },
   {
    "prompt": "elderly sweets shop owner sending a message on his phone, trays of mysore pak behind him",
-   "text": "3 WHATSAPP"
+   "text": "3 WHATSAPP",
+   "at": "மூணு,"
   },
   {
    "prompt": "young man photographing a freshly decorated shop front with marigold garlands, Vadapalani",
-   "text": "4 NEW PHOTOS"
+   "text": "4 NEW PHOTOS",
+   "at": "நாலு,"
   },
   {
    "prompt": "woman typing a reply to a five star review on her phone at a beauty salon in Anna Nagar",
-   "text": "5 REPLY"
-  },
-  {
-   "prompt": "wall calendar with January 2027 page and a yellow sticky note on day one, steel tumbler on desk",
-   "text": "CHECKLIST"
+   "text": "5 REPLY",
+   "at": "அஞ்சு, pending"
   },
   {
    "prompt": "hand tapping a bookmark icon area on a phone screen, warm evening lamp light",
-   "text": "SAVE THIS"
+   "text": "SAVE THIS",
+   "at": "இத save"
+  },
+  {
+   "prompt": "wall calendar with January 2027 page and a yellow sticky note on day one, steel tumbler on desk",
+   "text": "CHECKLIST",
+   "at": "நாங்க check"
   },
   {
    "prompt": "busy happy customers at a decorated textile shop counter during festival season, T Nagar",
-   "text": "READY"
+   "text": "",
+   "at": "GROW-னு"
   }
  ],
  "cta_top": "COMMENT",

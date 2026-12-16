@@ -16,31 +16,38 @@
   },
   {
    "prompt": "stressed restaurant owner rubbing his forehead at a counter",
-   "text": "DON'T PANIC"
+   "text": "DON'T PANIC",
+   "at": "கோபப்பட்டு"
   },
   {
    "prompt": "angry typing on a phone, red tinted close up",
-   "text": "WRONG"
-  },
-  {
-   "prompt": "calm woman writing a polite reply on a laptop in a bright cafe",
-   "text": "RIGHT"
-  },
-  {
-   "prompt": "AI chat on a phone generating a reply, hand holding, soft light",
-   "text": "10 SECONDS"
+   "text": "WRONG",
+   "at": "reply பண்ணாதீங்க"
   },
   {
    "prompt": "new customer reading reviews on her phone and nodding, street outside a restaurant",
-   "text": "TRUST"
+   "text": "TRUST",
+   "at": "New customers"
+  },
+  {
+   "prompt": "calm woman writing a polite reply on a laptop in a bright cafe",
+   "text": "RIGHT",
+   "at": "Sorry"
   },
   {
    "prompt": "full restaurant with happy families eating dosa, Chennai evening",
-   "text": "MORE CUSTOMERS"
+   "text": "MORE CUSTOMERS",
+   "at": "திரும்ப invite"
+  },
+  {
+   "prompt": "AI chat on a phone generating a reply, hand holding, soft light",
+   "text": "10 SECONDS",
+   "at": "AI பத்து"
   },
   {
    "prompt": "chef giving a thumbs up in an open kitchen",
-   "text": ""
+   "text": "",
+   "at": "Prompt வேணும்னா"
   }
  ],
  "cta_top": "COMMENT",

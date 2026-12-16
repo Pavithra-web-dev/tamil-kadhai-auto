@@ -7,7 +7,7 @@ Jobs: ig-auto/queue/<date>-reel.json and <date>-story.json. Posted jobs move to 
 Ledger: state/ig-posted.json. A job from an earlier day that was never posted is posted too
 (late is better than missing), at most one reel and one story per run.
 """
-import datetime as dt, glob, json, os, shutil, subprocess, sys
+import datetime as dt, glob, hashlib, json, os, shutil, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ig, render  # noqa: E402
@@ -57,10 +57,23 @@ def clear_alert(name, link):
         subprocess.run(["gh", "issue", "close", n, "--comment", f"✅ Posted after a retry: {link}"], capture_output=True)
 
 
+def make_video(job_path, out):
+    """Render, or reuse the video of an earlier try if neither the job nor the renderer has changed."""
+    h = hashlib.sha1()
+    for p in (job_path, render.__file__):
+        h.update(open(p, "rb").read())
+    video, stamp = os.path.join(out, "video.mp4"), os.path.join(out, "made-from.txt")
+    if os.path.exists(video) and os.path.exists(stamp) and open(stamp).read() == h.hexdigest():
+        return video
+    video = render.render(job_path, out)
+    open(stamp, "w").write(h.hexdigest())
+    return video
+
+
 def main():
     if "--render-only" in sys.argv:
         name = sys.argv[-1]
-        render.render(os.path.join(Q, name + ".json"), os.path.join(ROOT, "out", name))
+        make_video(os.path.join(Q, name + ".json"), os.path.join(ROOT, "out", name))
         return
     ledger = json.load(open(LEDGER, encoding="utf-8")) if os.path.exists(LEDGER) else {}
     now = now_ist()
@@ -77,8 +90,7 @@ def main():
         job = json.load(open(job_path, encoding="utf-8-sig"))
         out = os.path.join(ROOT, "out", name)
         try:
-            cached = os.path.join(out, "video.mp4")
-            video = cached if os.path.exists(cached) else render.render(job_path, out)  # retries reuse the video
+            video = make_video(job_path, out)
             mid, link = ig.post(video, kind, job.get("caption", ""))
         except (SystemExit, Exception) as e:
             print(f"{name}: FAILED {e}")

@@ -91,6 +91,12 @@ jobs:
                   need = ["voice", "scenes", "hook", "caption", "keyword"] if j["kind"] == "reel" else ["line1", "prompt"]
                   miss = [k for k in need if not j.get(k)]
                   if miss: print("MISSING", miss, p); bad += 1
+                  pos = 0
+                  for n, s in enumerate(j.get("scenes", []) if j["kind"] == "reel" else []):
+                      if n == 0: continue
+                      k = j["voice"].find(s["at"], pos) if s.get("at") else -1
+                      if k < 0: print("SCENE", n + 1, "has no words from the voice, or is out of order:", s.get("at"), p); bad += 1
+                      else: pos = k + 1
               except Exception as e:
                   print("BAD", p, e); bad += 1
           print(len(glob.glob("ig-auto/queue/*.json")), "jobs queued")

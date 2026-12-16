@@ -16,31 +16,38 @@
   },
   {
    "prompt": "customer checking the time and leaving a shop, clock on the wall",
-   "text": "1 HOUR LATE"
+   "text": "1 HOUR LATE",
+   "at": "ஒரு மணி நேரம்"
   },
   {
    "prompt": "instant automatic reply appearing in a chat on a phone, close up",
-   "text": "AUTO REPLY"
+   "text": "AUTO REPLY",
+   "at": "Instant"
   },
   {
    "prompt": "finger pressing a WhatsApp order button on a product page",
-   "text": "ORDER BUTTON"
+   "text": "ORDER BUTTON",
+   "at": "WhatsApp order"
   },
   {
    "prompt": "bold festive offer banner in a small boutique window",
-   "text": "CLEAR OFFER"
-  },
-  {
-   "prompt": "boutique owner smiling at an order notification on her phone",
-   "text": "ORDER!"
-  },
-  {
-   "prompt": "packed parcels ready for delivery stacked on a shop counter",
-   "text": "MORE SALES"
+   "text": "CLEAR OFFER",
+   "at": "ஒரு clear"
   },
   {
    "prompt": "young marketer setting up chat automation on a laptop in a cafe",
-   "text": "WE SET IT UP"
+   "text": "WE SET IT UP",
+   "at": "இதை நாங்க"
+  },
+  {
+   "prompt": "boutique owner smiling at an order notification on her phone",
+   "text": "",
+   "at": "Free check"
+  },
+  {
+   "prompt": "packed parcels ready for delivery stacked on a shop counter",
+   "text": "",
+   "at": "GROW-னு"
   }
  ],
  "cta_top": "COMMENT",

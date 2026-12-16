@@ -16,31 +16,38 @@
   },
   {
    "prompt": "florist taking a single photo of her shop counter with a phone",
-   "text": "1 PHOTO"
+   "text": "1 PHOTO",
+   "at": "உங்க shop photo"
   },
   {
    "prompt": "clean studio shot of a bouquet on a white background",
-   "text": "STUDIO"
+   "text": "STUDIO",
+   "at": "Studio shot"
   },
   {
    "prompt": "lifestyle shot of a woman holding a bouquet on a Chennai beach at sunset",
-   "text": "LIFESTYLE"
+   "text": "LIFESTYLE",
+   "at": "lifestyle shot"
   },
   {
    "prompt": "festive version of a bouquet with Christmas lights and ornaments",
-   "text": "FESTIVE"
+   "text": "FESTIVE",
+   "at": "festive version"
   },
   {
    "prompt": "phone screen scrolling through a week of captions, close up",
-   "text": "7 CAPTIONS"
-  },
-  {
-   "prompt": "relaxed shop owner sipping coffee while posts are scheduled on a laptop",
-   "text": "DONE"
+   "text": "7 CAPTIONS",
+   "at": "கூடவே"
   },
   {
    "prompt": "busy flower market in Chennai early morning with jasmine garlands",
-   "text": ""
+   "text": "",
+   "at": "Prompt வேணும்னா"
+  },
+  {
+   "prompt": "relaxed shop owner sipping coffee while posts are scheduled on a laptop",
+   "text": "DONE",
+   "at": "Post பண்ணவே"
   }
  ],
  "cta_top": "COMMENT",

@@ -16,35 +16,43 @@
   },
   {
    "prompt": "elderly Tamil provision store owner squinting up at his sun-faded painted signboard, harsh noon light, West Mambalam",
-   "text": "10 YEARS OLD?"
-  },
-  {
-   "prompt": "young daughter photographing her father's worn rubber-stamp emblem on a paper bill with her phone, wooden shop counter",
-   "text": "1 PHOTO"
-  },
-  {
-   "prompt": "close up of a thumb pasting into an AI chat app on a phone, auto-rickshaw blurred in the background",
-   "text": "PASTE PROMPT"
-  },
-  {
-   "prompt": "laptop on a Kodambakkam cafe table showing a clean minimal emblem design on a white canvas, steel tumbler of filter coffee beside it",
-   "text": "GLOW-UP"
-  },
-  {
-   "prompt": "freshly printed visiting cards with a neat emblem fanned out beside a printing machine, Parrys Corner print shop",
-   "text": "CARDS"
-  },
-  {
-   "prompt": "two workers on a ladder fixing a new backlit board above a sweet shop, evening, Anna Nagar",
-   "text": "NEW BOARD"
+   "text": "10 YEARS OLD?",
+   "at": "பத்து வருஷம்"
   },
   {
    "prompt": "proud father and daughter standing under their new shop board, New Year string lights across the street at night",
-   "text": "NEW YEAR"
+   "text": "NEW YEAR",
+   "at": "New year-க்கு"
+  },
+  {
+   "prompt": "young daughter photographing her father's worn rubber-stamp emblem on a paper bill with her phone, wooden shop counter",
+   "text": "1 PHOTO",
+   "at": "பழைய logo"
+  },
+  {
+   "prompt": "close up of a thumb pasting into an AI chat app on a phone, auto-rickshaw blurred in the background",
+   "text": "PASTE PROMPT",
+   "at": "AI-ல upload"
+  },
+  {
+   "prompt": "laptop on a Kodambakkam cafe table showing a clean minimal emblem design on a white canvas, steel tumbler of filter coffee beside it",
+   "text": "GLOW-UP",
+   "at": "அதே பேர்"
+  },
+  {
+   "prompt": "two workers on a ladder fixing a new backlit board above a sweet shop, evening, Anna Nagar",
+   "text": "NEW BOARD",
+   "at": "Board,"
+  },
+  {
+   "prompt": "freshly printed visiting cards with a neat emblem fanned out beside a printing machine, Parrys Corner print shop",
+   "text": "CARDS",
+   "at": "visiting card"
   },
   {
    "prompt": "customer on a two-wheeler slowing down to look at a bright new shop front, Velachery evening traffic",
-   "text": "THEY NOTICE"
+   "text": "",
+   "at": "Prompt free-ஆ"
   }
  ],
  "cta_top": "COMMENT",

@@ -11,40 +11,48 @@
  "voice": "January முழுக்க என்ன post பண்றதுன்னு தெரியலையா? ஒரே நிமிஷத்துல முப்பது நாள் plan ready. உங்க business என்ன, உங்க customer யாரு, இந்த மாச offer என்ன, இந்த மூணும் prompt-ல போடுங்க. AI தினமும் ஒரு idea தரும், Pongal special-ஓட. Plan இருந்தா post மிஸ் ஆகாது. Free prompt வேணும்னா PROMPT-னு comment பண்ணுங்க!",
  "scenes": [
   {
-   "prompt": "relieved gym owner holding up a phone showing a neat calendar grid, bright gym in Velachery",
-   "text": "30 DAYS READY"
-  },
-  {
    "prompt": "confused cafe owner staring at an empty notebook page, cups of coffee around, Besant Nagar",
    "text": "WHAT TO POST?"
   },
   {
-   "prompt": "hands typing on a laptop on a wooden table with a kolam pattern rangoli visible on the floor nearby",
-   "text": "PASTE PROMPT"
+   "prompt": "relieved gym owner holding up a phone showing a neat calendar grid, bright gym in Velachery",
+   "text": "30 DAYS READY",
+   "at": "ஒரே நிமிஷத்துல"
   },
   {
    "prompt": "woman running a home tiffin business packing steel lunch boxes in her kitchen, Chromepet",
-   "text": "YOUR BUSINESS"
+   "text": "YOUR BUSINESS",
+   "at": "உங்க business"
   },
   {
    "prompt": "office workers queueing at a tiffin counter during lunch hour, OMR IT corridor",
-   "text": "YOUR CUSTOMER"
+   "text": "YOUR CUSTOMER",
+   "at": "உங்க customer"
   },
   {
-   "prompt": "festive pongal pot overflowing with rice on a firewood stove outside a village-style house in Chennai outskirts",
-   "text": "PONGAL SPECIAL"
+   "prompt": "hands typing on a laptop on a wooden table with a kolam pattern rangoli visible on the floor nearby",
+   "text": "PASTE PROMPT",
+   "at": "இந்த மூணும்"
   },
   {
    "prompt": "printed monthly planner pinned on a cork board with yellow sticky notes on each day",
-   "text": "1 IDEA A DAY"
+   "text": "1 IDEA A DAY",
+   "at": "AI தினமும்"
+  },
+  {
+   "prompt": "festive pongal pot overflowing with rice on a firewood stove outside a village-style house in Chennai outskirts",
+   "text": "PONGAL SPECIAL",
+   "at": "Pongal special"
   },
   {
    "prompt": "tiffin business owner posting a photo from her phone while her son watches, evening kitchen light",
-   "text": "NEVER MISS"
+   "text": "NEVER MISS",
+   "at": "Plan இருந்தா"
   },
   {
    "prompt": "smiling couple running a small juice shop looking at their phone together, Egmore street",
-   "text": "FREE PROMPT"
+   "text": "FREE PROMPT",
+   "at": "Free prompt"
   }
  ],
  "cta_top": "COMMENT",

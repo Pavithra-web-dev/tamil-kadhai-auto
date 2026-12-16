@@ -16,31 +16,38 @@
   },
   {
    "prompt": "thumb typing a shop name into a search bar on a phone, close up",
-   "text": "SEARCH IT"
+   "text": "SEARCH IT",
+   "at": "search பண்ணுங்க"
   },
   {
    "prompt": "customer on a sofa calling a different shop from her phone",
-   "text": "THEY CALL HIM"
+   "text": "THEY CALL HIM",
+   "at": "customer அவங்களுக்கு"
   },
   {
    "prompt": "designer showing a simple clean business website on a laptop to a shop owner",
-   "text": "WEBSITE"
+   "text": "WEBSITE",
+   "at": "website two"
   },
   {
    "prompt": "marketing team planning Instagram posts on a whiteboard, Chennai office",
-   "text": "INSTAGRAM"
+   "text": "INSTAGRAM",
+   "at": "Instagram,"
   },
   {
    "prompt": "ads dashboard with rising graph on a monitor, office desk at night",
-   "text": "ADS"
+   "text": "ADS",
+   "at": "ads,"
   },
   {
    "prompt": "busy sweet shop counter with phone ringing and customers waiting",
-   "text": "PHONE RINGS"
+   "text": "PHONE RINGS",
+   "at": "எல்லாமே"
   },
   {
    "prompt": "shop owner and consultant shaking hands in front of a small store",
-   "text": "FREE CHECK"
+   "text": "FREE CHECK",
+   "at": "Free check"
   }
  ],
  "cta_top": "COMMENT",

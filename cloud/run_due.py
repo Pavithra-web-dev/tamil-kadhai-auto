@@ -348,6 +348,12 @@ def build_video(name, meta, ledger=None):
 def make_thumbnail(script_path, meta, out_dir, image=None):
     """Long videos only: a 1280x720 thumbnail from the strongest picture + 2-3 big Tamil words.
     meta: "thumb_text" (<=3 words, NOT a copy of the title), optional "thumb_beat" (beat index)."""
+    # A thumbnail made by hand in Adobe Express wins: save it as jobs/<job>/thumb.jpg
+    custom = os.path.join(JOBS, os.path.basename(os.path.normpath(out_dir)), "thumb.jpg")
+    if os.path.exists(custom):
+        shutil.copy(custom, os.path.join(out_dir, "thumb.jpg"))
+        log(f"  {os.path.basename(out_dir)}: using the Adobe thumbnail from the job folder")
+        return
     if image:
         pick = image
     else:

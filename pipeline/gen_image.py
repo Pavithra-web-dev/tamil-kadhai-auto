@@ -10,7 +10,7 @@ API key: env GEMINI_API_KEY, or the first line of D:\\tamil-kadhai\\secrets\\gem
 Model:   env GEMINI_IMAGE_MODEL (default gemini-2.5-flash-image)
 Only the prompt text is sent to Google. Images already made are reused.
 """
-import argparse, re, base64, json, os, sys, time, urllib.error, urllib.request
+import argparse, re, base64, json, os, sys, time, urllib.error, urllib.request, uuid
 from pathlib import Path
 
 KEY_FILE = Path(r"D:\tamil-kadhai\secrets\gemini_key.txt")
@@ -18,7 +18,10 @@ MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
 # Free option: Cloudflare Workers AI. Used whenever this file exists (line 1 account ID,
 # line 2 API token), unless IMAGE_PROVIDER=gemini.
 CF_FILE = Path(r"D:\tamil-kadhai\secrets\cloudflare.txt")
-CF_MODEL = os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnell")
+CF_MODEL = os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
+# FLUX.2 Klein 4B (tested 20 Dec 2026): far sharper than FLUX.1 schnell and drawn in the video's own
+# shape, ~156 free neurons per 1280x720 picture (10,000/day). schnell stays as the backup.
+CF_BACKUP_MODEL = "@cf/black-forest-labs/flux-1-schnell"
 STYLE = ("Cinematic digital painting in the style of Indian devotional epic art. Warm golden "
          "lamp-light and volumetric sun rays, rich saffron, maroon and gold tones, misty temple "
          "or mountain backdrop, traditional Indian clothing, jewellery and ornaments, expressive "
@@ -50,18 +53,28 @@ def cf_creds():
     return (lines[0], lines[1]) if len(lines) >= 2 else None
 
 
-def generate_cf(out, prompt, aspect, creds, tries=4):
+def generate_cf(out, prompt, aspect, creds, tries=4, model=None):
     """Cloudflare Workers AI, FLUX.1 schnell (free daily allowance). Makes a square image;
     make_video.py crops it to the video's shape, so the subject is asked to stay centred."""
     acct, token = creds
-    url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{CF_MODEL}"
+    model = model or CF_MODEL
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}"
     framing = ("Subject centred in the middle of the frame, full figure visible in the centre."
                if aspect == "9:16" else "Wide cinematic framing.")
-    body = {"prompt": f"{prompt}\n\n{framing} {STYLE}", "steps": 8}
+    text = f"{prompt}\n\n{framing} {STYLE}"
+    if "flux-2" in model:   # FLUX.2 takes a form and draws the exact video shape
+        w, h = ("720", "1280") if aspect == "9:16" else ("1280", "720")
+        bnd = uuid.uuid4().hex
+        data = "".join(f'--{bnd}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'
+                       for k, v in {"prompt": text, "width": w, "height": h}.items())
+        data = (data + f"--{bnd}--\r\n").encode()
+        ctype = f"multipart/form-data; boundary={bnd}"
+    else:
+        data, ctype = json.dumps({"prompt": text, "steps": 8}).encode(), "application/json"
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                         headers={"Content-Type": "application/json",
+            req = urllib.request.Request(url, data=data, method="POST",
+                                         headers={"Content-Type": ctype,
                                                   "Authorization": f"Bearer {token}"})
             r = json.loads(urllib.request.urlopen(req, timeout=180).read())
             img = (r.get("result") or {}).get("image")
@@ -163,7 +176,13 @@ def generate(out, prompt, aspect="9:16", tries=4):
             sys.exit(f"No Cloudflare details. Run D:\\tamil-kadhai\\secrets\\save_cloudflare.ps1")
         if not _CF_DEAD:
             try:
-                return generate_cf(out, prompt, aspect, creds, tries)
+                try:
+                    return generate_cf(out, prompt, aspect, creds, tries)
+                except (RuntimeError, SystemExit) as e:
+                    if isinstance(e, (ContentRejected, QuotaUsedUp)) or CF_MODEL == CF_BACKUP_MODEL:
+                        raise
+                    print(f"  main picture model failed ({str(e)[:60]}); trying FLUX.1 schnell")
+                    return generate_cf(out, prompt, aspect, creds, 2, model=CF_BACKUP_MODEL)
             except ContentRejected:
                 print("  safety filter refused this scene; retrying a gentler version")
                 prompt = soften(prompt)
@@ -228,9 +247,9 @@ def fill(script_path):
     use_cf = os.environ.get("IMAGE_PROVIDER", "").lower() != "gemini" and cf_creds()
     ext = "jpg" if use_cf else "png"   # Cloudflare returns JPEG, Gemini PNG
     beats = s["beats"]
-    # Cloudflare's free plan makes ~89 pictures a day. Long videos share one picture across a few
+    # Cloudflare's free plan makes ~64 FLUX.2 Klein pictures a day (45 for a long + a Short). Long videos share one picture across a few
     # consecutive beats (each beat still gets its own motion and effect), capped at MAX_IMAGES.
-    cap = int(os.environ.get("MAX_IMAGES") or (60 if s.get("format") == "long" else 999))
+    cap = int(os.environ.get("MAX_IMAGES") or (45 if s.get("format") == "long" else 999))
     group = max(1, -(-len(beats) // cap))
     have = []       # pictures available so far, in order
     failed = None

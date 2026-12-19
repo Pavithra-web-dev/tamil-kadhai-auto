@@ -22,7 +22,9 @@ CF_MODEL = os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnel
 STYLE = ("Cinematic digital painting in the style of Indian devotional epic art. Warm golden "
          "lamp-light and volumetric sun rays, rich saffron, maroon and gold tones, misty temple "
          "or mountain backdrop, traditional Indian clothing, jewellery and ornaments, expressive "
-         "faces, epic composition, highly detailed. Respectful depiction of Hindu deities. "
+         "faces, epic composition, highly detailed, sharp focus, crisp clean lines, vivid saturated "
+         "colours, strong contrast between a bright subject and a darker background, one clear "
+         "main subject large in frame. Respectful depiction of Hindu deities. "
          "No text, no letters, no watermark, no logo. "
          # YouTube advertiser-friendly: nothing graphic, ever
          "Family-friendly and advertiser-friendly: no blood, no gore, no wounds, no torture, "

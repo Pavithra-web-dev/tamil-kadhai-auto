@@ -463,7 +463,7 @@ def main():
             break
         cf = f"cap{k:03d}.mp4"
         ff(["-ss", f"{start}", "-t", "60", "-i", "bg.mp4", "-an",
-            "-vf", f"setpts=PTS+{start}/TB,ass=subs.ass,setpts=PTS-STARTPTS",
+            "-vf", f"setpts=PTS+{start}/TB,ass=subs.ass:shaping=complex,setpts=PTS-STARTPTS",
             "-threads", "2", "-c:v", "libx264", "-preset", "fast", "-crf", "19",
             "-pix_fmt", "yuv420p", "-r", str(FPS), cf], cwd=work)
         chunk_files.append(cf)

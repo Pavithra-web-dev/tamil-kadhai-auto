@@ -365,19 +365,26 @@ def make_thumbnail(script_path, meta, out_dir, image=None):
     font = os.environ.get("CAPTION_FONT", "Noto Sans Tamil")
     ass = os.path.join(out_dir, "thumb.ass")
     lines = text.replace("\\n", "\n").split("\n")
-    body = "\\N".join(l.strip() for l in lines if l.strip())
+    lines = [l.strip() for l in lines if l.strip()]
+    # Like the top channels: line 1 yellow, the rest white, thick black edge.
+    colours = ["{\\c&H0000E1FF&}"] + ["{\\c&H00FFFFFF&}"] * 3
+    body = "\\N".join(colours[min(i, 3)] + l for i, l in enumerate(lines))
     with open(ass, "w", encoding="utf-8") as f:
         f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1280\nPlayResY: 720\n\n"
                 "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, "
                 "BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
-                f"Style: T,{font},118,&H0000F0FF,&H00000000,&H96000000,1,1,9,4,1,40,40,46\n\n"
+                f"Style: T,{font},132,&H0000E1FF,&H00000000,&HB4000000,1,1,12,5,1,48,48,40\n\n"
                 "[Events]\nFormat: Layer, Start, End, Style, Text\n"
                 f"Dialogue: 0,0:00:00.00,0:00:05.00,T,{body}\n")
     out = os.path.join(out_dir, "thumb.jpg")
     vf = ("scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,"
-          "eq=contrast=1.12:saturation=1.25,vignette=PI/5")
+          "eq=contrast=1.18:saturation=1.35:brightness=0.02,unsharp=5:5:0.8,vignette=PI/5")
     if body:
-        vf += ",subtitles=thumb.ass"
+        # darken the bottom so the words stand out; shaping=complex joins Tamil letters
+        # correctly (without it, letters like கொ / மோ / மு came out broken).
+        vf += (",format=yuv444p,geq=lum='lum(X,Y)*(1-0.6*max(0,(Y/H-0.4)/0.6))'"
+               ":cb='cb(X,Y)':cr='cr(X,Y)'"
+               ",subtitles=thumb.ass:shaping=complex")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.abspath(pick), "-vf", vf,
          "-frames:v", "1", "-q:v", "3", "thumb.jpg"], cwd=out_dir)
 

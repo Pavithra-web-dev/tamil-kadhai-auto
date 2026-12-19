@@ -94,7 +94,7 @@ def main():
                  f"Style: Price,{FONT},86,&H00000000,&H0000D6FF,&H0000D6FF,1,3,14,0,2,40,40,250\n"
                  f"Style: Small,{FONT},48,&H00FFFFFF,&H00000000,&H80000000,1,1,4,2,2,40,40,150\n\n"
                  "[Events]\nFormat: Layer, Start, End, Style, Text\n" + "\n".join(ev) + "\n")
-    filters.append("[vid]subtitles=t.ass[outv]")
+    filters.append("[vid]subtitles=t.ass:shaping=complex[outv]")
     run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", "voice.mp3",
          "-filter_complex", ";".join(filters), "-map", "[outv]", "-map", f"{n}:a",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",

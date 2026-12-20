@@ -3,12 +3,12 @@
  "kind": "reel",
  "type": "sales",
  "keyword": "GROW",
- "tag": "FREE CHECK",
+ "tag": "MOBILE SHOP OWNERS",
  "hook": [
-  "COMMENT GROW",
-  "SEE WHAT HAPPENS"
+  "\"PRICE?\" ... THEN GONE",
+  "HAPPENS TO YOU TOO?"
  ],
- "voice": "GROW-னு comment பண்ணா என்ன நடக்கும் தெரியுமா? நாங்க உங்க shop-ஐ free-ஆ check பண்ணுவோம். முதல்ல Google Maps profile, photos, timing, reviews. அடுத்து உங்க website phone-ல fast-ஆ open ஆகுதா. கடைசியா Instagram, customer DM-க்கு reply வருதா. மூணு fixes-ஓட ஒரு simple report உங்க WhatsApp-க்கு வரும். ஒரு rupee கூட இல்ல. இப்போவே GROW-னு comment பண்ணுங்க!",
+ "voice": "Price-னு DM வரும். Reply பண்ணா, அப்புறம் ஒரு பதிலும் வராது. உங்களுக்கும் இப்படி நடக்குதா? பிரச்சனை price இல்ல. Reply பண்ற விதம் தான். ஒண்ணு, அஞ்சு நிமிஷத்துக்குள்ள reply பண்ணுங்க. Quick replies set பண்ணுங்க. ரெண்டு, price கூட photo-um, இன்னைக்கு offer-um சேர்த்து அனுப்புங்க. மூணு, கடைசில ஒரு question கேளுங்க. உங்களுக்கு ஒண்ணு எடுத்து வைக்கட்டுமா? இப்போ chat, shop visit-ஆ மாறும். உங்களுக்கு நடந்தத comment-ல சொல்லுங்க. Setup check வேணும்னா GROW. நாளைக்கு beauty parlour-க்கு!",
  "scenes": [
   {
    "prompt": "young saree shop owner reading a message on her phone and breaking into a wide smile, T Nagar shop with silk sarees stacked behind",
@@ -57,5 +57,6 @@
  ],
  "cta_top": "COMMENT",
  "share": "Send this to a shop owner",
- "caption": "Comment GROW and here's exactly what happens 👇\n\nWe check 3 things for your shop, free:\n1️⃣ Your Google Maps profile (photos, timing, reviews)\n2️⃣ Your website on a phone\n3️⃣ Your Instagram and DM replies\nYou get 3 simple fixes on WhatsApp. No cost, no pressure.\n\n💬 Comment \"GROW\" to get your free check\n📲 Send this to a business owner who needs it\n\n#freeaudit #googlebusinessprofile #websitedesign #smallbusinessindia #chennaibusiness #digitalmarketingchennai #tamilreels #localbusiness #withlovedigitally"
+ "caption": "\"Price?\" DM vandhu, reply pannina... silence 😶 Ungalukkum nadakkudha?\n\nThe problem is not your price, it's the reply:\n1️⃣ Reply within 5 minutes (set quick replies)\n2️⃣ Send price + photo + today's offer together\n3️⃣ End with a question: \"Shall I keep one for you?\"\n\n💬 Tell us your story in the comments\n🚀 Comment \"GROW\" for a free WhatsApp + Instagram setup check\n👉 Follow: tomorrow is for beauty parlours\n📲 Send this to a shop owner\n\n#mobileshop #whatsappbusiness #salestips #smallbusinessindia #chennaibusiness #digitalmarketingchennai #tamilreels #localbusiness #withlovedigitally",
+ "format": "viral-w52 (D:/rk-ig/viralreel.py, video in D:/rk-ig/ready)"
 }

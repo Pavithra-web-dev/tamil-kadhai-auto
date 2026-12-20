@@ -112,3 +112,4 @@ BrokenPipeError: [Errno 32] Broken pipe
 2026-12-20 02:02 IST    long-1221-dasavatharam-part1: custom thumbnail set
 2026-12-20 12:31 IST  UPLOADED short-1221-matsya-fish -> https://youtu.be/HZ1YGuDftK0 (goes live Mon 21 Dec, 06:15 PM IST)
 2026-12-20 15:32 IST    long-1211-nataraja-chidambaram: thumbnail not changed (Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/home/runner/work/_temp/render/long-1211-nataraja-chidambaram/frame.jpg', '-vf', "scale=1280:720:force_or)
+2026-12-20 15:37 IST    long-1211-nataraja-chidambaram: new thumbnail set

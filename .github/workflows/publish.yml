@@ -11,10 +11,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "publish = upload what's due | dry-run = list only | render-only = render one job, no upload"
+        description: "publish = upload what's due | dry-run = list only | render-only = render one job, no upload | rethumb = remake old long thumbnails (job = optional names)"
         default: publish
         type: choice
-        options: [publish, dry-run, render-only]
+        options: [publish, dry-run, render-only, rethumb]
       job:
         description: "job folder name (render-only)"
         default: ""
@@ -80,6 +80,7 @@ jobs:
           MODE="${{ inputs.mode || 'publish' }}"
           if [ "$MODE" = "dry-run" ]; then python cloud/run_due.py --dry-run
           elif [ "$MODE" = "render-only" ]; then python cloud/run_due.py --render-only "${{ inputs.job }}"
+          elif [ "$MODE" = "rethumb" ]; then python cloud/run_due.py --rethumb ${{ inputs.job }}
           else python cloud/run_due.py; fi
 
       - name: Keep the test render

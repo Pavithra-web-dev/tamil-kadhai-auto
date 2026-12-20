@@ -349,8 +349,10 @@ def make_thumbnail(script_path, meta, out_dir, image=None):
     """Long videos only: a 1280x720 thumbnail from the strongest picture + 2-3 big Tamil words.
     meta: "thumb_text" (<=3 words, NOT a copy of the title), optional "thumb_beat" (beat index)."""
     # A thumbnail made by hand in Adobe Express wins: save it as jobs/<job>/thumb.jpg
-    custom = os.path.join(JOBS, os.path.basename(os.path.normpath(out_dir)), "thumb.jpg")
-    if os.path.exists(custom):
+    job = os.path.basename(os.path.normpath(out_dir))
+    custom = next((c for c in (os.path.join(JOBS, job, "thumb.jpg"), os.path.join(DONE, job, "thumb.jpg"))
+                   if os.path.exists(c)), "")
+    if custom:
         shutil.copy(custom, os.path.join(out_dir, "thumb.jpg"))
         log(f"  {os.path.basename(out_dir)}: using the Adobe thumbnail from the job folder")
         return
@@ -393,6 +395,35 @@ def make_thumbnail(script_path, meta, out_dir, image=None):
                ",subtitles=thumb.ass:shaping=complex")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.abspath(pick), "-vf", vf,
          "-frames:v", "1", "-q:v", "3", "thumb.jpg"], cwd=out_dir)
+
+
+def rethumb(only=None):
+    """Remake the thumbnails of already-published long videos (fixed Tamil letters, new style).
+    Picture = a frame from the archived video (or done/<job>/thumb.jpg if one was made in Adobe)."""
+    ledger = load(LEDGER, {})
+    yt = youtube()
+    from googleapiclient.http import MediaFileUpload as MFU
+    for name, rec in ledger.items():
+        if not name.startswith("long") or (only and name not in only):
+            continue
+        meta = load(os.path.join(DONE, name, "meta.json"), {})
+        if not meta.get("thumb_text") and not os.path.exists(os.path.join(DONE, name, "thumb.jpg")):
+            log(f"  {name}: no thumb_text - left as it is")
+            continue
+        out_dir = os.path.join(WORK, name)
+        os.makedirs(out_dir, exist_ok=True)
+        try:
+            if not os.path.exists(os.path.join(DONE, name, "thumb.jpg")):
+                run(["gh", "release", "download", ARCHIVE, "-p", f"{name}.mp4", "-D", out_dir, "--clobber"])
+                run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "3", "-i", f"{name}.mp4",
+                     "-frames:v", "1", "frame.jpg"], cwd=out_dir)
+            make_thumbnail(None, meta, out_dir, image=os.path.join(out_dir, "frame.jpg"))
+            yt.thumbnails().set(videoId=rec["id"], media_body=MFU(os.path.join(out_dir, "thumb.jpg"),
+                                mimetype="image/jpeg")).execute()
+            log(f"  {name}: new thumbnail set")
+        except Exception as e:
+            log(f"  {name}: thumbnail not changed ({str(e)[:160]})")
+        shutil.rmtree(out_dir, ignore_errors=True)
 
 
 def youtube():
@@ -499,6 +530,9 @@ def main():
     args = sys.argv[1:]
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
     ledger = load(LEDGER, {})
+    if "--rethumb" in args:
+        rethumb([a for a in args if a != "--rethumb"] or None)
+        return
     if "--render-only" in args:
         name = args[args.index("--render-only") + 1]
         video, chapters = build_video(name, load(os.path.join(JOBS, name, "meta.json"), {}))

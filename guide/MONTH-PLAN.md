@@ -66,7 +66,7 @@ link the long video published the same day.
 | Sun Dec 20 | | வாமனர் ஏன் மூன்றடி மண் மட்டும் கேட்டார்? (link Dec 18) |
 | Mon Dec 21 | தசாவதாரம் Part 1: மத்ஸ்ய, கூர்ம, வராக அவதாரம் முழு கதை | விஷ்ணு ஏன் மீனாக அவதரித்தார்? |
 | Tue Dec 22 | | பாற்கடல் கடைந்தபோது சிவன் ஏன் விஷம் குடித்தார்? (link Dec 21) |
-| Wed Dec 23 | காந்தாரி முழு கதை (the blindfold, 100 sons, the curse on Krishna) | காந்தாரி ஏன் கண்ணை கட்டிக்கொண்டாள்? |
+| Wed Dec 23 | கருட புராணம் Part 3: யமனின் சபை, சித்ரகுப்தன் கணக்கு (swapped in 20 Dec: Garuda Puranam is the niche's biggest outlier) | ஆன்மா ஏன் வைதரணி நதியை கடக்க வேண்டும்? |
 | Thu Dec 24 | | திருவாதிரை அன்று ஏன் களி? (Sendanar's story; link long-1211-nataraja-chidambaram) - check Arudra date |
 | Fri Dec 25 | அறுபடை வீடு முழு கதை: முருகனின் 6 வீடுகள் எப்படி தோன்றின? | முருகன் ஏன் மயிலை வாகனமாக கொண்டார்? |
 | Sat Dec 26 | | அனுமன் வாலில் வைத்த தீ ஏன் அவரை சுடவில்லை? (link Dec 25) |
@@ -80,11 +80,30 @@ link the long video published the same day.
 | Sun Jan 3 | | ராமர் பாலம் கட்டியபோது அணில் செய்தது என்ன? (link Jan 1) |
 | Mon Jan 4 | தசாவதாரம் Part 3: ராமர், பலராமர், கிருஷ்ணர், கல்கி | கல்கி அவதாரம் எப்போது வரும்? |
 | Tue Jan 5 | | கிருஷ்ணர் ஏன் நீல நிறத்தில் இருக்கிறார்? (link Jan 4) |
-| Wed Jan 6 | கருட புராணம் Part 3: யமனின் சபை, சித்ரகுப்தன் கணக்கு | ஆன்மா ஏன் வைதரணி நதியை கடக்க வேண்டும்? |
+| Wed Jan 6 | காந்தாரி முழு கதை (the blindfold, 100 sons, the curse on Krishna) - swapped from Dec 23 | காந்தாரி ஏன் கண்ணை கட்டிக்கொண்டாள்? |
 | Thu Jan 7 | | சித்ரகுப்தன் யார்? எப்படி கணக்கு எழுதுகிறார்? (link Jan 6) |
 | Fri Jan 8 | மகரஜோதி: ஐயப்பன் சபரிமலையில் அமர்ந்த கதை (before Jan 14) | மகரஜோதி ஏன் பொன்னம்பலமேட்டில் தெரிகிறது? |
 | Sat Jan 9 | | பிரம்மாவுக்கு ஏன் கோவில் இல்லை? (the thazhampoo lie; link long-1211-nataraja-chidambaram) |
 | Sun Jan 10 | | ஐயப்ப பக்தர்கள் ஏன் 41 நாள் விரதம் இருக்கிறார்கள்? (link Jan 8) |
 
-Compilations are already queued (jobs/comp-1220, comp-0103, comp-0110) - do not write more this month.
+Compilations are already queued (jobs/comp-1220, comp-0103 now uses Shakuni instead of Gandhari, comp-0110) - do not write more this month.
 If GitHub minutes run short, drop the weekend Shorts first, never a long video.
+
+## Growth plan from 11 Jan 2027 (owner approved 20 Dec 2026) - use this for the next month plan
+
+Data behind it (checked 20 Dec): our best long is the 21-min "Untold Story of Chidambaram Nataraja"
+(32 watch h, 35% watched); in the niche the biggest outliers are Kathai Thooral's Garuda Puranam
+parts (2.4M / 438K / 168K views, 14-16 min) and temple-mystery videos ("why can't anyone enter
+this temple?"). Goal: ~170 long-video watch hours a week to reach 4,000 h by end of May 2027.
+
+Every week (Tamil):
+- **Mon:** a proven-deity long (Vishnu avatars, Murugan, Hanuman, Ayyappan, Shiva), 8-10 min.
+- **Wed:** **Garuda Puranam** - the next part every week, 12-16 min.
+- **Fri:** **untold temple story**, 18-22 min (1,900-2,300 words, 8-10 chapters): how a famous Tamil
+  temple began and its mysteries, told from the sthala puranam (e.g. Thiruvannamalai, Madurai
+  Meenakshi, Palani, Thiruchendur, Srirangam, Rameswaram, Kanchi Kamakshi, Sabarimala,
+  Karuppasamy/Azhagar Kovil). Title: "<temple> ... ரகசியம் / Untold Story of <temple>".
+- **Daily Short:** standalone "<famous character/temple> ஏன் ...?" mystery that links the newest long.
+- Thumbnails: made in Adobe Express by the owner's Claude (saved as jobs/<job>/thumb.jpg); `thumb_text`
+  should be a 2-line PROMISE or MYSTERY (e.g. "யாரும் உள்ளே\nபோக முடியாது!", "இதை கேட்டாலே\nபாவம் தீரும்").
+- Checkpoint 31 Jan: under 100 long-video hours a week -> change approach (ask the owner first).

@@ -392,7 +392,7 @@ def make_thumbnail(script_path, meta, out_dir, image=None):
         # correctly (without it, letters like கொ / மோ / மு came out broken).
         vf += (",format=yuv444p,geq=lum='lum(X,Y)*(1-0.6*max(0,(Y/H-0.4)/0.6))'"
                ":cb='cb(X,Y)':cr='cr(X,Y)'"
-               ",subtitles=thumb.ass:shaping=complex")
+               ",ass=thumb.ass:shaping=complex")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.abspath(pick), "-vf", vf,
          "-frames:v", "1", "-q:v", "3", "thumb.jpg"], cwd=out_dir)
 

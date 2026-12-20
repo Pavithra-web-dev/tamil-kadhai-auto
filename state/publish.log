@@ -113,3 +113,13 @@ BrokenPipeError: [Errno 32] Broken pipe
 2026-12-20 12:31 IST  UPLOADED short-1221-matsya-fish -> https://youtu.be/HZ1YGuDftK0 (goes live Mon 21 Dec, 06:15 PM IST)
 2026-12-20 15:32 IST    long-1211-nataraja-chidambaram: thumbnail not changed (Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/home/runner/work/_temp/render/long-1211-nataraja-chidambaram/frame.jpg', '-vf', "scale=1280:720:force_or)
 2026-12-20 15:37 IST    long-1211-nataraja-chidambaram: new thumbnail set
+2026-12-20 15:40 IST    long01-amba: no thumb_text - left as it is
+2026-12-20 15:40 IST    long-1202-shakuni: no thumb_text - left as it is
+2026-12-20 15:40 IST    long02-garuda-soul-journey: no thumb_text - left as it is
+2026-12-20 15:40 IST    long-1207-garuda-28-narakas: new thumbnail set
+2026-12-20 15:41 IST    long-1209-dhritarashtra-blind-birth: new thumbnail set
+2026-12-20 15:41 IST    long-1211-nataraja-chidambaram: new thumbnail set
+2026-12-20 15:41 IST    long-1214-ayyappan-birth: new thumbnail set
+2026-12-20 15:41 IST    long-1216-andal-story: new thumbnail set
+2026-12-20 15:41 IST    long-1218-vaikunta-ekadasi: new thumbnail set
+2026-12-20 15:42 IST    long-1221-dasavatharam-part1: new thumbnail set

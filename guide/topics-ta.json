@@ -1,0 +1,42 @@
+{
+ "_note": "Used by cloud/write_ta.py (free Gemini writer). Topics are used top to bottom; used ones are recorded in state/topics-ta-used.json. Add more at the end of a list any time. Growth plan: guide/MONTH-PLAN.md.",
+ "mon": [
+  "Murugan and Soorapadman full story: the six sparks from Shiva's third eye, Saravana poigai, the six Karthigai mothers, the Vel from Parvati, Soorasamharam at Thiruchendur, the mango tree split into peacock and rooster (Kandha Puranam)",
+  "Hanuman and Sanjeevani: Lakshmana falls to Indrajit's shakti, Sushena names the herb, Kalanemi's trap, Hanuman lifts the whole Dronagiri mountain, Bharata's arrow at Ayodhya (Valmiki Ramayana)",
+  "Ganesha's birth and the elephant head: Parvati makes a son from turmeric paste, he stops Shiva at the door, Shiva's anger, the elephant head, first worship (Shiva Purana)",
+  "Krishna lifts Govardhana: Indra's pride, the seven-day storm, the little finger, Indra's surrender, Annakoot (Bhagavata Purana)",
+  "Ayyappan and Mahishi: Mahishi's boon, Manikandan found by King Rajasekhara, the tigress milk, the battle at Azhutha river, why Ayyappan sits at Sabarimala (Bhuthanatha Upakhyanam / temple tradition)",
+  "Shiva and Parvati: Sati's sacrifice, Parvati's tapas, Shiva disguised as an old brahmin testing her, the wedding, Agasthya sent south (Shiva Purana / Kandha Puranam)",
+  "Rama and Shabari: the old woman waiting for years, the tasted berries, Navavidha bhakti, how she showed the way to Sugriva (Valmiki / Adhyatma Ramayana)",
+  "Krishna and Kuchela (Sudama): the beaten rice, the walk to Dwaraka, Krishna washing his feet, the house turned to a palace (Bhagavata Purana)",
+  "Markandeya full story: the boy given only 16 years, his Shiva puja, Yama's noose around the linga, Shiva kills Yama (Kalantaka) and makes Markandeya forever 16 - Thirukadaiyur (Shiva Purana / sthala puranam)",
+  "Kannappa Nayanar: the hunter Thinnan, offering meat and water from his mouth, the bleeding eye of the linga, giving his own eyes, Shiva stops him - Kalahasti (Periya Puranam)",
+  "Nandanar: the devotee who was not allowed into Chidambaram temple, Nandi moving aside at Thiruppunkur, the fire and Nataraja's darshan (Periya Puranam)",
+  "Karaikal Ammaiyar: Punithavathi and the two mangoes, her husband's fear, asking Shiva for a ghost form, walking on her head up Kailash, Shiva calling her 'Amma' (Periya Puranam)"
+ ],
+ "wed": [
+  "Garuda Puranam Part 4: which sin leads to which next birth (karma and rebirth as the Garuda Purana lists them), why some are born poor, sick or blessed, and how good deeds change it",
+  "Garuda Puranam Part 5: the soul's 16 stops on the Yama road (Yama marga) over the year after death, the monthly offerings, why families do the 1st-year rites",
+  "Garuda Puranam Part 6: Pitru loka - why we do tharpanam and thithi, Amavasya, what the ancestors receive, the story of Karna returning to earth for Mahalaya (Garuda Purana / Mahabharata tradition)",
+  "Garuda Puranam Part 7: the signs that come before death according to the Garuda Purana, what the dying should hear and do, why Vishnu's name at the end matters (Ajamila's story)",
+  "Garuda Puranam Part 8: how the Garuda Purana began - Garuda's birth from Vinata, the slavery to Kadru and the serpents, bringing the amrita, becoming Vishnu's vahana and asking him about death",
+  "Garuda Puranam Part 9: which daanam (donations) help the soul - cow, lamp, food, water, land - and the stories behind them",
+  "Garuda Puranam Part 10: what happens to good souls - Swarga, Vaikuntha, Kailasa, and the path of light (Devayana) versus the path of smoke (Pitruyana)",
+  "Garuda Puranam Part 11: preta janmam - why some souls stay restless (family-friendly, no horror), what the Garuda Purana says families can do",
+  "Garuda Puranam Part 12: moksha - the Garuda Purana's final teaching on how to be free of rebirth, with Nachiketa and Yama's lesson"
+ ],
+ "fri": [
+  "Untold story of Thiruvannamalai: Brahma and Vishnu search for the end of the column of fire (Lingodbhava), the thazhampoo lie, Annamalaiyar, Karthigai Deepam on the hill, Girivalam, Ramana Maharshi (temple sthala puranam)",
+  "Untold story of Madurai Meenakshi: Thadathagai the three-breasted warrior princess conquering the world, meeting Shiva at Kailash, Sundareswarar's wedding, Vishnu gives the bride away, Chithirai festival and Azhagar entering the Vaigai (sthala puranam)",
+  "Untold story of Palani: the jnana pazham, Murugan leaving Kailash as Dandayudhapani, Idumban carrying the two hills (kavadi), Bogar's navapashanam idol, why the abhishekam panchamirtham is famous (temple tradition)",
+  "Untold story of Srirangam: the Ranganathar idol from Brahma to Ikshvaku to Rama, Vibhishana carrying it to Lanka, Ganesha's trick at the Kaveri, why Ranganathar faces south, the Muslim raid and the 48 years the idol was hidden (temple history)",
+  "Untold story of Rameswaram: Rama's prayer for the brahmahatya of killing Ravana, Hanuman sent to Kailash for a linga, Sita's sand linga, why both lingams are worshipped, the 22 theerthams, Dhanushkodi (sthala puranam)",
+  "Untold story of Tirupati: why Venkateswara came to the Seven Hills, Bhrigu kicking Vishnu, Lakshmi leaving Vaikuntha, Padmavathi's wedding, the loan from Kubera and why devotees give to the hundi (sthala puranam)",
+  "Untold story of Azhagar Kovil and Karuppasamy: the 18 steps (Pathinettampadi) nobody opens, why Karuppasamy guards them, Kallazhagar's journey to Madurai (temple tradition, family-friendly)",
+  "Untold story of Kanchi Kamakshi: Parvati's penance under the mango tree at Kanchipuram, the flood and holding the sand linga (Ekambareswarar), Adi Shankara and the Sri Chakra (sthala puranam)",
+  "Untold story of Thanjavur Big Temple: Raja Raja Chola's dream, the 80-ton capstone, how the vimana was built, Karuvur Thevar, the stories about its shadow and the Nandi (history + temple tradition; say clearly which parts are legend)",
+  "Untold story of Kanyakumari: Devi Kanya's penance to marry Shiva, the wedding that never happened at dawn (the rooster call), the uncooked wedding rice turned to colored sand, Vivekananda's rock (sthala puranam)",
+  "Untold story of Guruvayur: the Krishna idol Vasudeva worshipped in Dwaraka, saved from the flood by Guru and Vayu, Narayaneeyam and Melpathur, Kururamma's devotion (sthala puranam)",
+  "Untold story of Thiruchendur: Murugan's victory over Soorapadman on the shore, the Panchalinga cave, the Dutch who stole the idol in 1648 and the storm that made them throw it into the sea, how it came back (temple history)"
+ ]
+}

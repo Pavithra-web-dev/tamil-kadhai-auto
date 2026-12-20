@@ -1,16 +1,16 @@
 name: Weekly scripts
 
+# Free Gemini writer (cloud/write_ta.py) - no Claude token needed (owner decision 20 Dec 2026).
+# Writes any empty day up to 8 days ahead, following the growth plan in guide/MONTH-PLAN.md.
 on:
   schedule:
-    - cron: "30 3 * * 0"   # Sunday 9:00 AM India time (main run)
-    - cron: "0 10 * * 0"   # Sunday 3:30 PM retry (Claude usage refills in a few hours)
-    - cron: "30 3 * * 3"   # Wednesday 9:00 AM backup: fills any empty days left this week
-    # Retries/backups do nothing (and use no Claude usage) when every day is already written.
-    - cron: "35 18 * * *"  # 12:05 AM catch-up: writes the first unwritten week up to the month plan's end
+    - cron: "30 3 * * 0"   # Sunday 9:00 AM India time
+    - cron: "35 18 * * *"  # 12:05 AM daily catch-up (does nothing when every day is written)
+    - cron: "0 10 * * *"   # 3:30 PM daily retry (free Gemini limit resets daily)
   workflow_dispatch:
     inputs:
-      task:
-        description: "One-off writing task (leave empty for the normal weekly run)"
+      dates:
+        description: "Optional: only these dates (YYYY-MM-DD, space separated)"
         required: false
         default: ""
 
@@ -32,14 +32,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-
-      - name: Install Claude Code
-        run: npm install -g @anthropic-ai/claude-code
-
-      - name: Fresh channel results for the writer (guide/RESULTS.md)
+      - name: Fresh channel results (guide/RESULTS.md)
         continue-on-error: true
         env:
           ANALYTICS_TOKEN_JSON: ${{ secrets.ANALYTICS_TOKEN_JSON }}
@@ -47,94 +40,15 @@ jobs:
           pip install -q google-api-python-client google-auth
           python cloud/weekly_report.py > /dev/null && echo "results updated"
 
-      - name: Find days that still need a script
-        id: gap
+      - name: Write empty days (free Gemini)
         env:
-          CATCHUP: ${{ contains(fromJSON('["35 18 * * *","35 23 * * *","35 4 * * *"]'), github.event.schedule) }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ONLY_DATES: ${{ inputs.dates }}
         run: |
           export TZ=Asia/Kolkata
-          python - <<'EOF' >> "$GITHUB_OUTPUT"
-          import datetime as dt, glob, json, os, re
-          today = dt.date.today()
-          kinds = {}   # date -> {"long","short","comp"}
-          for p in glob.glob("jobs/*/meta.json") + glob.glob("done/*/meta.json"):
-              try:
-                  d = json.load(open(p, encoding="utf-8-sig")).get("date")
-                  kinds.setdefault(d, set()).add(os.path.basename(os.path.dirname(p)).split("-")[0])
-              except Exception: pass
-          def done(day):   # every day needs a Short (or compilation); Mon/Wed/Fri also a long
-              k = kinds.get(day.isoformat(), set())
-              return bool(k & {"short", "comp"}) and (day.isoweekday() not in (1, 3, 5) or bool(k & {"long", "long01", "long02"}))
-          if os.environ.get("CATCHUP") == "true":
-              # first week (Mon-Sun) up to the month plan's end that still has an unwritten day
-              m = re.search(r"Plan ends: (\d{4}-\d{2}-\d{2})", open("guide/MONTH-PLAN.md", encoding="utf-8").read())
-              plan_end = dt.date.fromisoformat(m.group(1)) if m else today
-              first = next((today + dt.timedelta(days=i) for i in range(1, (plan_end - today).days + 1)
-                            if not done(today + dt.timedelta(days=i))), None)
-              if first is None:
-                  days = [today + dt.timedelta(days=1)]
-                  end = days[0]
-              else:
-                  end = first + dt.timedelta(days=7 - first.isoweekday())
-                  days = [first + dt.timedelta(days=i) for i in range((end - first).days + 1)]
-          else:
-              # Sunday: the whole coming week. Other days: tomorrow up to this Sunday.
-              end = today + dt.timedelta(days=7 if today.isoweekday() == 7 else 7 - today.isoweekday())
-              days = [today + dt.timedelta(days=i) for i in range(1, (end - today).days + 1)]
-          missing = [d.isoformat() for d in days if not done(d)]
-          print("start=" + days[0].isoformat())
-          print("end=" + end.isoformat())
-          print("missing=" + " ".join(missing))
-          EOF
-          cat "$GITHUB_OUTPUT"
+          python cloud/write_ta.py
 
-      - name: Write next week's scripts (Claude, on the Pro plan)
-        if: steps.gap.outputs.missing != '' || inputs.task != ''
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          TASK: ${{ inputs.task }}
-        run: |
-          set -o pipefail
-          # tidy the token (stray spaces/newlines/BOM) and check its shape without printing it
-          CLAUDE_CODE_OAUTH_TOKEN="$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | sed 's/^\xEF\xBB\xBF//' | tr -d ' \r\n\t')"
-          export CLAUDE_CODE_OAUTH_TOKEN
-          case "$CLAUDE_CODE_OAUTH_TOKEN" in
-            sk-ant-oat*) echo "token shape OK (${#CLAUDE_CODE_OAUTH_TOKEN} chars)";;
-            *) echo "token WRONG: ${#CLAUDE_CODE_OAUTH_TOKEN} chars, does not start with sk-ant-oat"; exit 1;;
-          esac
-          git config user.name "tamil-kadhai-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          export TZ=Asia/Kolkata
-          if [ -n "$TASK" ]; then
-            PROMPT="Today is $(date +%F) (India time). Read ROUTINE.md and the guides it lists, and follow all their rules for format, length, validation and pushing. Your only task this run: $TASK"
-          else
-            PROMPT="Today is $(date +%F) (India time). $(cat ROUTINE-PROMPT.txt) IMPORTANT: this run covers ${{ steps.gap.outputs.start }} to ${{ steps.gap.outputs.end }} only, and must write jobs ONLY for these empty dates: ${{ steps.gap.outputs.missing }}. Keep the formats: a Short EVERY day, plus a long video on Mon/Wed/Fri; follow the month plan. Never rewrite a job that already exists."
-          fi
-          claude -p "$PROMPT" \
-            --model claude-opus-5-5 \
-            --allowedTools "Bash,Read,Write,Edit,Glob,Grep" \
-            --permission-mode acceptEdits \
-            --max-turns 200 2>&1 | tee claude-report.txt && rc=0 || rc=$?
-          if grep -qiE "hit your (5-hour|weekly|usage) limit|usage limit" claude-report.txt; then
-            echo "::warning::Claude usage limit reached - this is a pause, not an error. The next catch-up run continues after the reset."
-            # keep any job folders that were fully written before the limit hit
-            python - <<'PY'
-          import json, glob, os, shutil
-          for d in glob.glob("jobs/*/"):
-              try:
-                  meta = json.load(open(os.path.join(d, "meta.json"), encoding="utf-8-sig"))
-                  if not meta.get("compile"):
-                      json.load(open(os.path.join(d, "script.json"), encoding="utf-8-sig"))
-              except Exception:
-                  print("removing unfinished", d); shutil.rmtree(d)
-          PY
-            git add jobs guide/episodes.json 2>/dev/null || true
-            git diff --cached --quiet || { git commit -m "partial week (Claude limit): finished scripts only" && (git pull --rebase -q && git push -q || true); }
-            exit 0
-          fi
-          exit $rc
-
-      - name: Check the new jobs
+      - name: Check and save the new jobs
         run: |
           python - <<'EOF'
           import json, glob, sys
@@ -145,4 +59,10 @@ jobs:
           print(len(glob.glob("jobs/*/meta.json")), "jobs queued")
           sys.exit(1 if bad else 0)
           EOF
+          git config user.name "tamil-kadhai-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs guide/episodes.json guide/RESULTS.md state 2>/dev/null || true
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -q -m "new scripts (free Gemini writer)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 10; done
           git log --oneline -3

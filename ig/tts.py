@@ -37,6 +37,7 @@ def log(line):
 arg = sys.argv[1]
 if os.path.isdir(arg):  # a folder of scripts: one voice each, ig/out/<script>.wav
     VOICES = os.environ.get("TTS_VOICES", "Aoede").split(",")
+    MODELS = [MODELS[1], MODELS[0], MODELS[2]]  # 3.1 keeps the brisk pace; 3.8 often reads slowly
     jobs = [(os.path.join(arg, f), os.path.splitext(f)[0]) for f in sorted(os.listdir(arg)) if f.endswith(".txt")]
 else:
     jobs = [(arg, None)]

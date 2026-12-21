@@ -73,11 +73,8 @@ def tts(text, out_wav):
                 except Exception as e:
                     print(f"voice {model}: {e}")
                     break
-    # free fallback
-    mp3 = out_wav[:-4] + ".mp3"
-    run(["edge-tts", "--voice", "ta-IN-PallaviNeural", "--rate", "+8%", "--text", text, "--write-media", mp3])
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ar", "24000", "-ac", "1", out_wav])
-    print("voice: edge-tts fallback")
+    # No other voice: the owner approved only this one (2026-12-21). Better no reel than a changed voice.
+    sys.exit("the approved Gemini voice is not available now - nothing posted, the job stays queued")
 
 
 # ---------- pictures ----------

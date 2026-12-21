@@ -85,3 +85,7 @@ Shift the mix toward whatever converted best in RESULTS.md, but always keep at l
 1. Validate every new JSON file (python -c "import json,sys; json.load(open(sys.argv[1]))" <file>).
 2. Update `ig-auto/series.md` if you continued a series.
 3. `git add ig-auto && git commit -m "IG week <dates>" && git pull --rebase && git push`.
+
+
+## Voice rule (owner, 2026-12-21)
+Reels use ONLY the approved natural voice: Gemini TTS, voice Aoede, at the brisk pace of the 22 Dec 2026 reel. Never use edge-tts, ElevenLabs or any other voice, and never change the voice, without the owner's permission. If the voice is not available, wait and tell the owner; do not post with another voice.

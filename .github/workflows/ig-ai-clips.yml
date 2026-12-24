@@ -9,7 +9,7 @@ on:
         description: "list = show models | video = Veo clips | image = Gemini images | cloudflare = free FLUX images"
         default: video
         type: choice
-        options: [list, video, image, cloudflare, local, tts]
+        options: [list, video, image, cloudflare, local, tts, pexels]
       shots:
         description: "shots file in the repo"
         default: ig/shots.json
@@ -35,8 +35,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 ig/tts.py ${{ inputs.shots }} || echo "tts exited $?"
+      - name: Free stock video (Pexels)
+        if: inputs.mode == 'pexels'
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python3 ig/pexels_find.py ${{ inputs.shots }}
       - name: Generate
-        if: inputs.mode != 'local' && inputs.mode != 'tts'
+        if: inputs.mode != 'local' && inputs.mode != 'tts' && inputs.mode != 'pexels'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}

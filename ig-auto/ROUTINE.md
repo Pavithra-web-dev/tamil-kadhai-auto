@@ -12,6 +12,8 @@ Write `ig-auto/reports/<YYYY-Www>.md` (the ISO week just ended). Keep it to 15 l
 - the type mix you are choosing for next week, and why.
 
 ## 2. Jobs to write
+**Festivals (owner rule): always read `ig-auto/FESTIVALS.md` first and follow it.** Every festival in the dates you write gets a greeting story, and big ones get a reel 7 to 10 days before.
+
 For each date the prompt names, write `ig-auto/queue/<date>-reel.json` and `ig-auto/queue/<date>-story.json`. Never overwrite a file that already exists.
 
 **Weekly mix (7 reels):**

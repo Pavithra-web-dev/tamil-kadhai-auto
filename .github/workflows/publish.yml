@@ -71,6 +71,9 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_TOKEN: ${{ github.token }}
+          FB_TOKEN: ${{ secrets.FB_TOKEN }}      # Facebook copy: off until variable FB_PAGE_ID is set
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
           CAPTION_FONT: Noto Sans Tamil
           DESC_FOOTER: ${{ vars.DESC_FOOTER }}
           RENDER_DIR: ${{ runner.temp }}/render

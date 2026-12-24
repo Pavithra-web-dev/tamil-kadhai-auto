@@ -518,6 +518,21 @@ def upload(yt, name, meta, video, chapters, ledger):
     shutil.move(os.path.join(JOBS, name), dest)
 
 
+def facebook_copy(name, meta, video, ledger):
+    """Same video on the Facebook Page. Off until FB_PAGE_ID is set; never stops YouTube."""
+    try:
+        import fb
+        if not fb.enabled():
+            return
+        publish_at, label = go_live_at(name, meta)
+        vid = fb.publish(meta, video, probe_seconds(video), name.startswith("short"), publish_at)
+        ledger[name]["facebook"] = vid
+        json.dump(ledger, open(LEDGER, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        log(f"  {name}: Facebook video {vid} ({label})")
+    except Exception as e:
+        log(f"  {name}: Facebook skipped ({str(e)[:200]})")
+
+
 def clean_secrets():
     """Secrets set from Windows PowerShell arrive with a BOM / newline; strip them for all steps."""
     for k in ("YT_TOKEN_JSON", "CF_ACCOUNT_ID", "CF_API_TOKEN", "GEMINI_API_KEY"):
@@ -579,6 +594,7 @@ def main():
         try:
             video, chapters = build_video(name, meta, ledger)
             upload(yt, name, meta, video, chapters, ledger)
+            facebook_copy(name, meta, video, ledger)
             done += 1
             if name.startswith("long") and not meta.get("compile"):
                 archive_long(name, video)

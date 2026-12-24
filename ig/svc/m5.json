@@ -1,0 +1,18 @@
+[
+ {
+  "id": "m5a",
+  "prompt": "solo, one stylish modern Indian woman, 25, fashion model, glossy makeup, talking to camera, confident smile, waist-up, long layered hair, pastel lavender blazer and white high-neck top, bright modern studio with plants,",
+  "neg": "bindi, traditional, saree, two people, twins, collage, tired, old, dull skin",
+  "seed": 11,
+  "w": 576,
+  "h": 832
+ },
+ {
+  "id": "m5b",
+  "prompt": "solo, one stylish modern Indian woman, 25, fashion model, glossy makeup, talking to camera, confident smile, waist-up, long layered hair, pastel lavender blazer and white high-neck top, bright modern studio with plants,",
+  "neg": "bindi, traditional, saree, two people, twins, collage, tired, old, dull skin",
+  "seed": 58,
+  "w": 576,
+  "h": 832
+ }
+]

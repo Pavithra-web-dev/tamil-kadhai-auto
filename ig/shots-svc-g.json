@@ -1,0 +1,21 @@
+[
+ {
+  "id": "26-5",
+  "prompt": "the same presenter: a beautiful confident 28-year-old Tamil woman with warm brown skin, shoulder-length wavy black hair, small black bindi and tiny nose stud, wearing a mustard-yellow blazer over a black t-shirt, waist-up in front of a plain bright yellow wall, pointing down with both index fingers, big excited smile at camera. Photorealistic photo, natural skin texture."
+ },
+ {
+  "id": "26-0",
+  "ref": "26-5",
+  "prompt": "Keep the woman's face, hair and clothes from this photo exactly the same. New photorealistic photo: the same presenter: a beautiful confident 28-year-old Tamil woman with warm brown skin, shoulder-length wavy black hair, small black bindi and tiny nose stud, wearing a mustard-yellow blazer over a black t-shirt, standing on a busy Chennai shopping street, holding up a smartphone with one raised eyebrow, looking straight into the camera"
+ },
+ {
+  "id": "26-2",
+  "ref": "26-5",
+  "prompt": "Keep the woman's face, hair and clothes from this photo exactly the same. New photorealistic photo: the same presenter: a beautiful confident 28-year-old Tamil woman with warm brown skin, shoulder-length wavy black hair, small black bindi and tiny nose stud, wearing a mustard-yellow blazer over a black t-shirt, walking through a lively T Nagar style market street with shoppers behind her, gesturing around with an open hand, smiling at camera"
+ },
+ {
+  "id": "26-4",
+  "ref": "26-5",
+  "prompt": "Keep the woman's face, hair and clothes from this photo exactly the same. New photorealistic photo: the same presenter: a beautiful confident 28-year-old Tamil woman with warm brown skin, shoulder-length wavy black hair, small black bindi and tiny nose stud, wearing a mustard-yellow blazer over a black t-shirt, sitting at a modern office desk with an open laptop, proud smile at camera"
+ }
+]

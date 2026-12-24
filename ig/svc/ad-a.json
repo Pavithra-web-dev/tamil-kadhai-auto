@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ad-a1",
+  "prompt": "solo, Tamil man, 45, short moustache, white shirt, saree shop owner, alone behind the counter of an empty saree shop at dusk, head resting on hand, bored, sad, shelves of colourful silk sarees, cinematic,",
+  "neg": "two people, customers, smile",
+  "seed": 31,
+  "w": 576,
+  "h": 832
+ },
+ {
+  "id": "ad-a2",
+  "prompt": "solo, Tamil man, 45, short moustache, white shirt, saree shop owner, alone behind the counter of an empty saree shop at dusk, head resting on hand, bored, sad, shelves of colourful silk sarees, cinematic,",
+  "neg": "two people, customers, smile",
+  "seed": 77,
+  "w": 576,
+  "h": 832
+ }
+]

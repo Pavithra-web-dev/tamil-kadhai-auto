@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ad-b1",
+  "prompt": "solo, Tamil man, 45, short moustache, white shirt, saree shop owner, behind shop counter, delighted big smile looking at the smartphone in his hand, colourful silk sarees on shelves, warm light,",
+  "neg": "two people, sad, serious",
+  "seed": 31,
+  "w": 576,
+  "h": 832
+ },
+ {
+  "id": "ad-b2",
+  "prompt": "solo, Tamil man, 45, short moustache, white shirt, saree shop owner, behind shop counter, delighted big smile looking at the smartphone in his hand, colourful silk sarees on shelves, warm light,",
+  "neg": "two people, sad, serious",
+  "seed": 77,
+  "w": 576,
+  "h": 832
+ }
+]

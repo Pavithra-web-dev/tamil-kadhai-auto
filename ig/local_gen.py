@@ -34,7 +34,7 @@ pipe.enable_attention_slicing()
 for n, s in enumerate(json.load(open(sys.argv[1], encoding="utf-8"))):
     t = time.time()
     g = torch.Generator().manual_seed(s.get("seed", 1000 + n))
-    img = pipe(prompt=f"{s['prompt']} {REAL}", negative_prompt=NEG + ", " + s.get("neg", ""), width=W, height=H,
+    img = pipe(prompt=f"{s['prompt']} {REAL}", negative_prompt=NEG + ", " + s.get("neg", ""), width=s.get('w', W), height=s.get('h', H),
                num_inference_steps=STEPS, guidance_scale=5.5, generator=g).images[0]
     img.save(os.path.join(OUT, f"{s['id']}.jpg"), quality=94)
     log(f"{s['id']}: OK {time.time() - t:.0f}s")

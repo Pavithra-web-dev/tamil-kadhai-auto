@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ad-c1",
+  "prompt": "Tamil man, 45, short moustache, white shirt, saree shop owner, smiling, showing a colourful silk saree to two happy Tamil women customers at the counter of a bright busy saree shop,",
+  "neg": "empty shop, sad, deformed hands",
+  "seed": 31,
+  "w": 576,
+  "h": 832
+ },
+ {
+  "id": "ad-c2",
+  "prompt": "Tamil man, 45, short moustache, white shirt, saree shop owner, smiling, showing a colourful silk saree to two happy Tamil women customers at the counter of a bright busy saree shop,",
+  "neg": "empty shop, sad, deformed hands",
+  "seed": 77,
+  "w": 576,
+  "h": 832
+ }
+]

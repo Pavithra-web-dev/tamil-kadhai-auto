@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ad-d1",
+  "prompt": "solo, happy Tamil woman, 26, pink kurti, sitting on sofa at home, smiling at her smartphone, warm evening light,",
+  "neg": "two people, twins",
+  "seed": 31,
+  "w": 576,
+  "h": 832
+ },
+ {
+  "id": "ad-d2",
+  "prompt": "solo, happy Tamil woman, 26, pink kurti, sitting on sofa at home, smiling at her smartphone, warm evening light,",
+  "neg": "two people, twins",
+  "seed": 77,
+  "w": 576,
+  "h": 832
+ }
+]

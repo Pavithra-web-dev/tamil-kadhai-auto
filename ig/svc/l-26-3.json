@@ -1,0 +1,14 @@
+[
+ {
+  "id": "26-3a",
+  "prompt": "solo, one happy Tamil woman, 24, pink kurti with high neck, in a cafe, looking at her smartphone with delighted smile,",
+  "neg": "two people, two women, twins, collage",
+  "seed": 1000
+ },
+ {
+  "id": "26-3b",
+  "prompt": "solo, one happy Tamil woman, 24, pink kurti with high neck, in a cafe, looking at her smartphone with delighted smile,",
+  "neg": "two people, two women, twins, collage",
+  "seed": 2024
+ }
+]

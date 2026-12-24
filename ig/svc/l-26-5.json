@@ -1,0 +1,14 @@
+[
+ {
+  "id": "26-5a",
+  "prompt": "solo, one Tamil woman, 28, shoulder-length wavy black hair, bindi, buttoned mustard-yellow blazer over black turtleneck, waist-up, big smile at camera, arms folded, plain bright yellow wall background,",
+  "neg": "two people, two women, twins, collage",
+  "seed": 1000
+ },
+ {
+  "id": "26-5b",
+  "prompt": "solo, one Tamil woman, 28, shoulder-length wavy black hair, bindi, buttoned mustard-yellow blazer over black turtleneck, waist-up, big smile at camera, arms folded, plain bright yellow wall background,",
+  "neg": "two people, two women, twins, collage",
+  "seed": 2024
+ }
+]

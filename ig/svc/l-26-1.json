@@ -1,0 +1,14 @@
+[
+ {
+  "id": "26-1a",
+  "prompt": "solo, one worried Tamil man, 45, saree shop owner, white shirt, sitting at shop counter looking down at his phone, silk sarees on shelves behind,",
+  "neg": "two people, smile, customers",
+  "seed": 1000
+ },
+ {
+  "id": "26-1b",
+  "prompt": "solo, one worried Tamil man, 45, saree shop owner, white shirt, sitting at shop counter looking down at his phone, silk sarees on shelves behind,",
+  "neg": "two people, smile, customers",
+  "seed": 2024
+ }
+]

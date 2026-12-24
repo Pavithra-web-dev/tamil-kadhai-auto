@@ -1,0 +1,14 @@
+[
+ {
+  "id": "26-2a",
+  "prompt": "solo, one Tamil woman, 28, shoulder-length wavy black hair, bindi, buttoned mustard-yellow blazer over black turtleneck, smiling at camera, open hand gesture, walking in a lively Indian market street, shoppers blurred behind,",
+  "neg": "twins, collage",
+  "seed": 1000
+ },
+ {
+  "id": "26-2b",
+  "prompt": "solo, one Tamil woman, 28, shoulder-length wavy black hair, bindi, buttoned mustard-yellow blazer over black turtleneck, smiling at camera, open hand gesture, walking in a lively Indian market street, shoppers blurred behind,",
+  "neg": "twins, collage",
+  "seed": 2024
+ }
+]

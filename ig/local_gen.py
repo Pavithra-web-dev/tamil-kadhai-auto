@@ -9,11 +9,11 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 os.makedirs(OUT, exist_ok=True)
 MODEL = os.environ.get("LOCAL_MODEL", "SG161222/Realistic_Vision_V5.1_noVAE")
 STEPS = int(os.environ.get("LOCAL_STEPS", "22"))
-W, H = 576, 1024
-REAL = ("RAW photo, real person, 35mm film, photorealistic, detailed skin texture, natural light, "
-        "shallow depth of field, cinematic colour grade, sharp focus on the face")
+W, H = 640, 704  # near-square: tall frames made the model draw the person twice
+REAL = ("RAW photo, photorealistic, detailed skin texture, natural light, sharp focus on the face")
 NEG = ("cartoon, anime, painting, illustration, 3d render, cgi, deformed face, extra fingers, bad hands, "
-       "blurry, lowres, text, watermark, logo, duplicate person, plastic skin")
+       "blurry, lowres, text, watermark, logo, duplicate person, plastic skin, "
+       "cleavage, crop top, bare midriff, navel, low neckline")
 
 
 def log(line):
@@ -33,8 +33,8 @@ pipe.enable_attention_slicing()
 
 for n, s in enumerate(json.load(open(sys.argv[1], encoding="utf-8"))):
     t = time.time()
-    g = torch.Generator().manual_seed(1000 + n)
-    img = pipe(prompt=f"{s['prompt']} {REAL}", negative_prompt=NEG, width=W, height=H,
+    g = torch.Generator().manual_seed(s.get("seed", 1000 + n))
+    img = pipe(prompt=f"{s['prompt']} {REAL}", negative_prompt=NEG + ", " + s.get("neg", ""), width=W, height=H,
                num_inference_steps=STEPS, guidance_scale=5.5, generator=g).images[0]
     img.save(os.path.join(OUT, f"{s['id']}.jpg"), quality=94)
     log(f"{s['id']}: OK {time.time() - t:.0f}s")

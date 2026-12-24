@@ -1,0 +1,14 @@
+[
+ {
+  "id": "26-0a",
+  "prompt": "solo, one Tamil woman, 28, shoulder-length wavy black hair, bindi, buttoned mustard-yellow blazer over black turtleneck, holding up a smartphone, raised eyebrow, looking at camera, busy Chennai shopping street,",
+  "neg": "two people, two women, twins, collage",
+  "seed": 1000
+ },
+ {
+  "id": "26-0b",
+  "prompt": "solo, one Tamil woman, 28, shoulder-length wavy black hair, bindi, buttoned mustard-yellow blazer over black turtleneck, holding up a smartphone, raised eyebrow, looking at camera, busy Chennai shopping street,",
+  "neg": "two people, two women, twins, collage",
+  "seed": 2024
+ }
+]

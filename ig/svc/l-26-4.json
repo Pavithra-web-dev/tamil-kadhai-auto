@@ -1,0 +1,14 @@
+[
+ {
+  "id": "26-4a",
+  "prompt": "solo, one Tamil woman, 28, shoulder-length wavy black hair, bindi, buttoned mustard-yellow blazer over black turtleneck, sitting at modern office desk with open laptop, proud smile at camera,",
+  "neg": "two people, two women, twins, collage",
+  "seed": 1000
+ },
+ {
+  "id": "26-4b",
+  "prompt": "solo, one Tamil woman, 28, shoulder-length wavy black hair, bindi, buttoned mustard-yellow blazer over black turtleneck, sitting at modern office desk with open laptop, proud smile at camera,",
+  "neg": "two people, two women, twins, collage",
+  "seed": 2024
+ }
+]

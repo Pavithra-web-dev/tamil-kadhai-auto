@@ -1,20 +1,20 @@
-# Weekly results - data to 2026-12-21 (written 2026-12-23)
+# Weekly results - data to 2026-12-22 (written 2026-12-24)
 
 ## Goal: YouTube Partner Program
 
 | | Need | Now |
 |---|---|---|
-| Subscribers | 1,000 | **2,450** ✅ |
+| Subscribers | 1,000 | **2,460** ✅ |
 | Long-video watch hours (365 days) | 4,000 | **117.5** (2.9%) |
-| Or Shorts views (90 days) | 10,000,000 | 34,133 |
+| Or Shorts views (90 days) | 10,000,000 | 33,972 |
 
-At last week's pace (9.0 h/day) the 4,000 h goal is **432 days** away.
+At last week's pace (7.5 h/day) the 4,000 h goal is **515 days** away.
 
 ## Last 7 days vs the 7 before
 
-- Long-video watch time: **62.9 h** ▲ (was 37.3 h); long views 945 (was 628)
-- Shorts views: **7,338** ▼ (was 11,211)
-- Subscribers: +18 / -2
+- Long-video watch time: **52.8 h** ▲ (was 46.9 h); long views 739 (was 821)
+- Shorts views: **4,182** ▼ (was 13,847)
+- Subscribers: +16 / -2
 
 ## Long videos (last 28 days)
 
@@ -37,7 +37,7 @@ At last week's pace (9.0 h/day) the 4,000 h goal is **432 days** away.
 |---|---|---|---|---|
 | நடராஜர் ஏன் ஒரு குள்ளனை காலால் மிதிக்கிறார்? 🔥 / Puranam sho | 3,236 | 61% | 9 | 159 |
 | திருதராஷ்டிரன் ஏன் குருடனாக பிறந்தான்? 😳 / Mahabharatham sho | 2,199 | 87% | 1 | 24 |
-| பரசுராமர் - விஷ்ணுவின் ஆறாவது அவதாரம் / வீர நாயகன் 🌿⚔️ / Par | 1,957 | 31% | 7 | 32 |
+| பரசுராமர் - விஷ்ணுவின் ஆறாவது அவதாரம் / வீர நாயகன் 🌿⚔️ / Par | 1,878 | 31% | 7 | 33 |
 | கும்பகர்ணன் ஏன் 6 மாதம் தூங்கினான்? 😳 / Ramayanam shorts | 1,809 | 77% | 1 | 27 |
 | சபரிமலை 18 படிகளின் ரகசியம் என்ன? 😳 / Ayyappan shorts | 1,536 | 59% | 1 | 51 |
 | நடராஜர் ஏன் ஒரு காலை தூக்கி ஆடுகிறார்? 🔥 / Puranam shorts | 1,386 | 60% | 6 | 39 |
@@ -46,7 +46,7 @@ At last week's pace (9.0 h/day) the 4,000 h goal is **432 days** away.
 | RC Stunt Car for Kids #shorts | 1,135 | 105% | 1 | 4 |
 | சொர்க்கவாசல் ஏன் ஏகாதசி அன்று மட்டும் திறக்கிறது? 🙏 / Purana | 1,063 | 67% | 2 | 28 |
 | அர்ஜுனன் ஏன் 1 வருடம் பெண்ணாக வாழ்ந்தான்? 😳 / Mahabharatham  | 1,056 | 79% | 1 | 21 |
-| 🪔 வாமன அவதாரம் - மகாபலியின் தானத்தின் பேரொளி / Vishnu's Vama | 925 | 45% | 2 | 20 |
+| 🪔 வாமன அவதாரம் - மகாபலியின் தானத்தின் பேரொளி / Vishnu's Vama | 892 | 44% | 2 | 18 |
 | திருதராஷ்டிரன் ஏன் குருடனாக பிறந்தான்? 😳 / Mahabharatham sho | 758 | 73% | 1 | 9 |
 | தர்மன் ஏன் நாய்க்காக சொர்க்கத்தை மறுத்தார்? 😳 / Mahabharatha | 712 | 73% | 0 | 10 |
 | ராவணன் ஏன் சீதையை தொடவே இல்லை? 😳 / Ramayanam shorts | 621 | 79% | 1 | 12 |

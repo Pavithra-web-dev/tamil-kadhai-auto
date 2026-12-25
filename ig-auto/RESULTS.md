@@ -1,7 +1,10 @@
-# Instagram results, last 35 days (made 2026-12-24)
+# Instagram results, last 35 days (made 2026-12-25)
 
 | Date (UTC) | Type | Reach | Views | Saves | Shares | Likes | Avg watch s | GROW | PROMPT | Caption start |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-25 04:16 | REELS |  |  |  |  | 0 |  | 0 | 0 | Bakery & sweet shop owners: Jan 1-ku munnadi indha 5 pannung |
+| 2026-12-25 02:30 | FEED |  |  |  |  | 0 |  | 0 | 0 | Merry Christmas from RK Digital Marketing! 🎄✨ |
+| 2026-12-24 17:48 | REELS |  |  |  |  | 1 |  | 0 | 0 | Boost பண்ணீங்க, likes வந்துச்சு. ஆனா customer வந்தாங்களா? |
 | 2026-12-24 04:16 | REELS |  |  |  |  | 0 |  | 0 | 0 | Parlour owners: unga post-a yaarume padikkalaiya? Problem is |
 | 2026-12-23 04:16 | REELS |  |  |  |  | 1 |  | 0 | 0 | "Price?" DM vandhu, reply pannina... silence 😶 Ungalukkum na |
 | 2026-12-22 12:31 | REELS |  |  |  |  | 2 |  | 0 | 0 | Unga business-ku ippadi oru website irundha? 💻📱 |
@@ -34,6 +37,4 @@
 | 2026-11-30 14:00 | REELS |  |  |  |  | 3 |  | 0 | 0 | Customers-a kondu varra website venuma? 🚀 Fast, premium, SEO |
 | 2026-11-22 17:24 | REELS |  |  |  |  | 2 |  | 0 | 0 | Is your business making these 3 SEO mistakes? 😬 |
 | 2026-11-20 22:10 | REELS |  |  |  |  | 2 |  | 0 | 0 |  |
-| 2026-11-20 11:50 | REELS |  |  |  |  | 1 |  | 0 | 0 |  |
-| 2026-11-20 05:46 | REELS |  |  |  |  | 1 |  | 0 | 0 | Most small businesses are invisible on Google, and they don' |
 

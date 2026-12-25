@@ -22,7 +22,7 @@ def now_ist():
     return dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)
 
 
-OWNER = "@Pavithra-web-dev"  # the mention makes GitHub email the owner
+OWNER = "@rkdigitalmarketing06"  # the mention makes GitHub email the owner
 
 
 def notify(title, body):

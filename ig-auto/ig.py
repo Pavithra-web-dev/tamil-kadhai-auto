@@ -58,7 +58,7 @@ def username():
 def post(video, kind, caption="", publish=True):
     uid = user_id()
     size = os.path.getsize(video)
-    data = {"media_type": "STORIES" if kind == "story" else "REELS", "upload_type": "resumable"}
+    data = {"media_type": "STORIES" if kind == "story" else "REELS", "upload_type": "resumable", "is_ai_generated": "true"}
     if kind != "story":
         data.update(caption=caption, share_to_feed="true", thumb_offset="1200")
     c = call("POST", f"{uid}/media", data=data)

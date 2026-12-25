@@ -59,6 +59,10 @@ def clear_alert(name, link):
 
 def make_video(job_path, out):
     """Render, or reuse the video of an earlier try if neither the job nor the renderer has changed."""
+    ready = json.load(open(job_path, encoding="utf-8-sig")).get("video")
+    if ready:  # a finished reel, e.g. "ig-auto/ready/2027-01-02-reel.mp4": post it as it is
+        os.makedirs(out, exist_ok=True)
+        return shutil.copy(os.path.join(ROOT, ready), os.path.join(out, "video.mp4"))
     h = hashlib.sha1()
     for p in (job_path, render.__file__):
         h.update(open(p, "rb").read())
@@ -91,7 +95,7 @@ def main():
         out = os.path.join(ROOT, "out", name)
         try:
             video = make_video(job_path, out)
-            mid, link = ig.post(video, kind, job.get("caption", ""))
+            mid, link = ig.post(video, kind, job.get("caption", ""), thumb=job.get("thumb_ms", 1200))
         except (SystemExit, Exception) as e:
             print(f"{name}: FAILED {e}")
             alert(name, kind, e)

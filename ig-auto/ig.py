@@ -55,12 +55,12 @@ def username():
     return call("GET", user_id(), {"fields": "username"}).get("username", "withlovedigitally")
 
 
-def post(video, kind, caption="", publish=True):
+def post(video, kind, caption="", publish=True, thumb=1200):
     uid = user_id()
     size = os.path.getsize(video)
     data = {"media_type": "STORIES" if kind == "story" else "REELS", "upload_type": "resumable", "is_ai_generated": "true"}
     if kind != "story":
-        data.update(caption=caption, share_to_feed="true", thumb_offset="1200")
+        data.update(caption=caption, share_to_feed="true", thumb_offset=str(thumb))
     c = call("POST", f"{uid}/media", data=data)
     cid = c["id"]
     up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{V}/{cid}"

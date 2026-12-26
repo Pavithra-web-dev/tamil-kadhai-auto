@@ -1,4 +1,4 @@
-# Weekly results - data to 2026-12-23 (written 2026-12-25)
+# Weekly results - data to 2026-12-24 (written 2026-12-26)
 
 ## Goal: YouTube Partner Program
 
@@ -6,15 +6,15 @@
 |---|---|---|
 | Subscribers | 1,000 | **2,470** ✅ |
 | Long-video watch hours (365 days) | 4,000 | **128.0** (3.2%) |
-| Or Shorts views (90 days) | 10,000,000 | 36,283 |
+| Or Shorts views (90 days) | 10,000,000 | 36,101 |
 
-At last week's pace (8.2 h/day) the 4,000 h goal is **474 days** away.
+At last week's pace (7.4 h/day) the 4,000 h goal is **521 days** away.
 
 ## Last 7 days vs the 7 before
 
-- Long-video watch time: **57.2 h** ▲ (was 53.0 h); long views 795 (was 897)
-- Shorts views: **6,077** ▼ (was 14,160)
-- Subscribers: +19 / -1
+- Long-video watch time: **52.0 h** ▼ (was 58.2 h); long views 740 (was 950)
+- Shorts views: **5,887** ▼ (was 14,163)
+- Subscribers: +19 / -0
 
 ## Long videos (last 28 days)
 
@@ -36,7 +36,7 @@ At last week's pace (8.2 h/day) the 4,000 h goal is **474 days** away.
 |---|---|---|---|---|
 | நடராஜர் ஏன் ஒரு குள்ளனை காலால் மிதிக்கிறார்? 🔥 / Puranam sho | 3,243 | 61% | 9 | 159 |
 | திருதராஷ்டிரன் ஏன் குருடனாக பிறந்தான்? 😳 / Mahabharatham sho | 2,200 | 87% | 1 | 24 |
-| பரசுராமர் - விஷ்ணுவின் ஆறாவது அவதாரம் / வீர நாயகன் 🌿⚔️ / Par | 1,916 | 33% | 7 | 36 |
+| பரசுராமர் - விஷ்ணுவின் ஆறாவது அவதாரம் / வீர நாயகன் 🌿⚔️ / Par | 1,824 | 33% | 6 | 34 |
 | கும்பகர்ணன் ஏன் 6 மாதம் தூங்கினான்? 😳 / Ramayanam shorts | 1,810 | 77% | 1 | 27 |
 | சபரிமலை 18 படிகளின் ரகசியம் என்ன? 😳 / Ayyappan shorts | 1,536 | 59% | 1 | 51 |
 | நடராஜர் ஏன் ஒரு காலை தூக்கி ஆடுகிறார்? 🔥 / Puranam shorts | 1,412 | 60% | 6 | 39 |
@@ -46,7 +46,7 @@ At last week's pace (8.2 h/day) the 4,000 h goal is **474 days** away.
 | சொர்க்கவாசல் ஏன் ஏகாதசி அன்று மட்டும் திறக்கிறது? 🙏 / Purana | 1,063 | 67% | 2 | 28 |
 | ஆன்மா ஏன் வைதரணி நதியை கடக்க வேண்டும்? 🌊 / Puranam shorts | 1,058 | 90% | 2 | 27 |
 | அர்ஜுனன் ஏன் 1 வருடம் பெண்ணாக வாழ்ந்தான்? 😳 / Mahabharatham  | 1,056 | 79% | 1 | 21 |
-| 🪔 வாமன அவதாரம் - மகாபலியின் தானத்தின் பேரொளி / Vishnu's Vama | 919 | 44% | 2 | 17 |
+| 🪔 வாமன அவதாரம் - மகாபலியின் தானத்தின் பேரொளி / Vishnu's Vama | 871 | 45% | 2 | 17 |
 | திருதராஷ்டிரன் ஏன் குருடனாக பிறந்தான்? 😳 / Mahabharatham sho | 759 | 73% | 1 | 9 |
 | விஷ்ணு ஏன் மீனாக அவதரித்தார்? 🐟 / Puranam shorts | 724 | 78% | 2 | 29 |
 
@@ -56,10 +56,10 @@ At last week's pace (8.2 h/day) the 4,000 h goal is **474 days** away.
 - SUBSCRIBER: 856
 - YT_OTHER_PAGE: 40
 - YT_SEARCH: 38
-- EXT_URL: 14
+- EXT_URL: 13
 - NO_LINK_OTHER: 8
 - SHORTS_CONTENT_LINKS: 8
-- YT_CHANNEL: 6
+- YT_CHANNEL: 5
 - NOTIFICATION: 2
 - PLAYLIST: 1
 
